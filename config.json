@@ -20,6 +20,7 @@
     },
     "minRr": 3,
     "superGridGate": true,
+    "includeFollow": false,
     "measureStart": 1766707200000,
     "measureEnd": 1798243200000
   },
@@ -52,6 +53,7 @@
       },
       "minRr": 3,
       "superGridGate": true,
+      "includeFollow": false,
       "measureStart": 1766707200000,
       "measureEnd": 1798243200000
     },
