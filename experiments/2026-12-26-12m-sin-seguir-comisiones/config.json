@@ -1,0 +1,67 @@
+{
+  "cfg": {
+    "macro": {
+      "n": 400,
+      "multBase": 10.63,
+      "levels": 6,
+      "atrLen": 233
+    },
+    "super": {
+      "n": 1200,
+      "multBase": 25,
+      "levels": 6,
+      "atrLen": 500
+    },
+    "micro": {
+      "n": 41,
+      "multBase": 1.7,
+      "levels": 6,
+      "atrLen": 34
+    },
+    "minRr": 3,
+    "superGridGate": true,
+    "includeFollow": false,
+    "measureStart": 1766707200000,
+    "measureEnd": 1798243200000
+  },
+  "meta": {
+    "root": "C:\\Users\\usuario\\Desktop\\trading-backtest",
+    "snapshotId": "manual-20261226T152957Z",
+    "measureStart": "2025-12-26T00:00:00.000Z",
+    "measureEnd": "2026-12-26T00:00:00.000Z",
+    "measureStartMs": 1766707200000,
+    "measureEndMs": 1798243200000,
+    "days": 365,
+    "config": {
+      "macro": {
+        "n": 400,
+        "multBase": 10.63,
+        "levels": 6,
+        "atrLen": 233
+      },
+      "super": {
+        "n": 1200,
+        "multBase": 25,
+        "levels": 6,
+        "atrLen": 500
+      },
+      "micro": {
+        "n": 41,
+        "multBase": 1.7,
+        "levels": 6,
+        "atrLen": 34
+      },
+      "minRr": 3,
+      "superGridGate": true,
+      "includeFollow": false,
+      "measureStart": 1766707200000,
+      "measureEnd": 1798243200000
+    },
+    "symbolsInSnapshot": 520,
+    "symbolsReplayed": 520,
+    "symbolsWithSignals": 0,
+    "symbolsMissingData": [],
+    "totalCandles": 60046691,
+    "anchorMode": "primera vela disponible del símbolo (índice 1; todas las estructuras en la misma ancla)"
+  }
+}
