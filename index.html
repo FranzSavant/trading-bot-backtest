@@ -40,6 +40,8 @@
   .card.ultra { border-left:3px solid #6c8cbf; }
   .card.risk .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .card.risk { border-left:3px solid #b23a2a; }
+  .card.cascade .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .card.cascade { border-left:3px solid #7a5f9d; }
   .metric { border-top:1px solid #e4dccd; padding-top:8px; }
   .ml { font-family:var(--mono); font-size:9px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
   .mv { font-family:var(--mono); font-size:14px; margin-top:3px; font-variant-numeric:tabular-nums; }
@@ -61,7 +63,17 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card risk" href="experiments/2026-12-27-riesgo-drawdown-lhs18-ultra3x/index.html">
+    <a class="card cascade" href="experiments/2026-12-27-cascada-estatica-anclas/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Cascada</span><span class="tag">Anclas</span><span class="tag">30 meses</span><span class="tag">Comisiones reales</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Cascada estática de anclas por cambio de pendiente</h2>
+      <p class="desc">Ultra anclada al inicio; súper en el último cambio de pendiente de la ultra; macro en el de la súper; micro en el de la macro, sin mirar el futuro. Contra el ancla fija empeora: ultra 3× pasa de +0,200 R / $29.579 a +0,160 R / $23.092. No se pasa a la dinámica.</p>
+      <div class="metrics"><div class="m"><div class="ml">Ultra 3× fijo</div><div class="mv">+0.200 R · $29,579</div></div><div class="m"><div class="ml">Ultra 3× cascada</div><div class="mv">+0.160 R · $23,092</div></div><div class="m"><div class="ml">Ultra 10× fijo</div><div class="mv">+0.205 R · $24,219</div></div><div class="m"><div class="ml">Ultra 10× cascada</div><div class="mv">+0.168 R · $21,522</div></div><div class="m"><div class="ml">DD 3× fijo → cascada</div><div class="mv">81.1% → 75.8%</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-27-riesgo-drawdown-lhs18-ultra3x/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
         <div class="badges"><span class="tag">Riesgo</span><span class="tag">Drawdown</span><span class="tag">Monte Carlo</span><span class="tag">30 meses</span><span class="tag hot">Vigente</span></div>
@@ -163,7 +175,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T15:59:38.060Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T17:35:06.786Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
