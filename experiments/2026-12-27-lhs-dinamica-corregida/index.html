@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hipercubo latino · 36 combinaciones + control</title>
+<style>
+  :root { --paper:#f4f0e8; --ink:#15211c; --muted:#6f685c; --line:#d8d1c2; --card:#fbf8f1; --good:#1f7a56; --bad:#b23a2a; --accent:#bc4e2a; --mono:ui-monospace,SFMono-Regular,"Cascadia Mono",Menlo,Consolas,monospace; --serif:Georgia,"Times New Roman",serif; --sans:"Segoe UI",system-ui,-apple-system,sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  main { max-width:1220px; margin:0 auto; padding:34px 20px 60px; }
+  a { color:var(--ink); }
+  .back { font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; color:var(--accent); }
+  .kicker { font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin:20px 0 8px; }
+  h1 { font-family:var(--serif); font-weight:500; font-size:clamp(34px,5vw,58px); line-height:1.03; letter-spacing:-.025em; margin:0 0 10px; }
+  .lede { font-size:17px; max-width:860px; color:#334039; margin:0; }
+  .meta { margin-top:16px; display:flex; flex-wrap:wrap; gap:8px 18px; font-family:var(--mono); font-size:11px; color:var(--muted); }
+  h2 { font-family:var(--serif); font-weight:500; font-size:clamp(24px,3vw,34px); margin:42px 0 8px; }
+  h3 { font-size:14px; text-transform:uppercase; letter-spacing:.08em; margin:24px 0 8px; }
+  .grid { display:grid; gap:12px; }
+  .kpis { grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:22px; }
+  .kpi { background:var(--card); border:1px solid var(--line); padding:14px 15px; min-height:100px; }
+  .kpi .l { font-family:var(--mono); font-size:10px; letter-spacing:.09em; text-transform:uppercase; color:var(--muted); }
+  .kpi .v { font-family:var(--serif); font-size:clamp(24px,2.8vw,34px); line-height:1.05; margin:7px 0 3px; }
+  .kpi .n { font-size:12px; color:var(--muted); }
+  .panel { background:var(--card); border:1px solid var(--line); padding:18px; margin-top:18px; }
+  .two { grid-template-columns:1.25fr .75fr; gap:18px; }
+  .scatter { width:100%; height:auto; display:block; }
+  .legend { display:flex; flex-wrap:wrap; gap:10px 16px; font-size:12px; color:var(--muted); margin-top:8px; }
+  .dot { display:inline-block; width:10px; height:10px; margin-right:5px; border-radius:50%; vertical-align:middle; }
+  .a { background:#d97757; } .f { background:#4f9d7a; } .o { background:#6c8cbf; }
+  .pos { color:var(--good); } .neg { color:var(--bad); } .muted { color:var(--muted); }
+  .box { background:var(--card); border:1px solid var(--line); padding:16px 18px; margin-top:10px; }
+  .box ul { margin:8px 0 0; padding-left:20px; }
+  .box li { margin:4px 0; font-size:14px; }
+  .filters { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:12px 0 8px; }
+  .seg { display:inline-flex; border:1px solid var(--line); background:var(--card); }
+  .seg button { border:0; background:transparent; padding:7px 11px; font:inherit; font-size:12px; cursor:pointer; color:var(--ink); }
+  .seg button[aria-pressed="true"] { background:var(--ink); color:#f2ead9; }
+  input[type=search] { background:var(--card); border:1px solid var(--line); padding:7px 10px; font:inherit; font-size:12px; min-width:200px; }
+  .count { margin-left:auto; font-family:var(--mono); font-size:11px; color:var(--muted); }
+  .table-wrap { overflow:auto; max-height:620px; border:1px solid var(--line); border-top:2px solid var(--ink); background:var(--card); }
+  table { width:100%; border-collapse:collapse; min-width:1000px; font-size:12px; }
+  th { position:sticky; top:0; background:var(--card); text-align:left; font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); font-weight:500; padding:8px 7px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  td { padding:7px; border-bottom:1px solid #e6dfd1; white-space:nowrap; }
+  th.r, td.r { text-align:right; font-variant-numeric:tabular-nums; }
+  tr:hover { background:#f2ecdf; }
+  tr.control { background:#f0e9dc; }
+  .mono { font-family:var(--mono); font-size:11px; }
+  .pill { display:inline-block; border:1px solid var(--line); padding:1px 5px; font-family:var(--mono); font-size:9px; margin-left:4px; }
+  .be { font-family:var(--mono); font-size:10px; }
+  .be.actual { color:#b23a2a; } .be.feebuffer { color:#1f7a56; } .be.off { color:#49688f; }
+  .footer { margin-top:42px; padding-top:14px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between; font-size:12px; color:var(--muted); }
+  @media (max-width:900px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .two { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../../index.html">← Todos los experimentos</a>
+  <p class="kicker">Backtest · Hipercubo latino · 12 meses sin Seguir · comisiones reales</p>
+  <h1>36 combinaciones para buscar qué sobrevive al costo</h1>
+  <p class="lede">Diseño estratificado sobre la entrada micro, el filtro de RR y la política de BE. Cada muestra es un replay completo de 12 meses y una cuenta simulada de $10.000 con riesgo 1 % y comisiones reales (maker 0,020 % / taker 0,050 %). El control es la línea base actual.</p>
+  <div class="meta">
+    <span>Ventana 2024-06-26 → 2026-12-26 (913 días)</span>
+    <span>37 corridas = 36 LHS + control</span>
+    <span>Split temporal: test últimos 90 días</span>
+    <span>Seed 20261226 · θ ∈ [0, 0.03] · RR mínimo ∈ [3, 4.5]</span>
+    <span>Snapshot manual-20261226T152957Z</span>
+  </div>
+
+  <section class="grid kpis">
+    <div class="kpi"><div class="l">Control (línea base)</div><div class="v neg">-0.019 R</div><div class="n">$735 · 9456 señales · DD 98.6%</div></div>
+    <div class="kpi"><div class="l">Mejor expectativa neta LHS</div><div class="v pos">+1.733 R</div><div class="n">lhs-21 · $10,693 · 8 señales</div></div>
+    <div class="kpi"><div class="l">Mejor balance final</div><div class="v">$18,516</div><div class="n">lhs-03 · +0.307 R · DD 41.5%</div></div>
+    <div class="kpi"><div class="l">Muestras con expectativa neta &gt; 0</div><div class="v">11 / 37</div><div class="n">exploratorio: validar en test/fuera de muestra</div></div>
+  </section>
+
+  <section class="grid two">
+    <div class="panel">
+      <h3>Expectativa neta vs exigencia de pendiente (θ)</h3>
+      <svg class="scatter" viewBox="0 0 920 320" role="img" aria-label="Dispersión de expectativa neta vs magnitud mínima de pendiente">
+    <line x1="62" x2="900" y1="276.0" y2="276.0" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="280.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">-1.09R</text><line x1="62" x2="900" y1="212.5" y2="212.5" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="216.5" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">-0.38R</text><line x1="62" x2="900" y1="149.0" y2="149.0" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="153.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">+0.32R</text><line x1="62" x2="900" y1="85.5" y2="85.5" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="89.5" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">+1.03R</text><line x1="62" x2="900" y1="22.0" y2="22.0" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="26.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">+1.73R</text>
+    <line x1="62" x2="900" y1="178.0" y2="178.0" stroke="#15211c" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="900" y="172.0" text-anchor="end" font-size="10" fill="#6f685c">0 R</text>
+    <text x="62" y="304" font-size="11" fill="#6f685c" font-family="ui-monospace,monospace">θ = 0</text>
+    <text x="900" y="304" text-anchor="end" font-size="11" fill="#6f685c" font-family="ui-monospace,monospace">θ = 0.0300</text>
+    <text x="62" y="317" font-size="10" fill="#6f685c">magnitud mínima de pendiente / hueco micro</text>
+    <circle cx="62.0" cy="179.7" r="6" fill="#d97757" stroke="#15211c" stroke-width="1.5"><title>control · θ=0.0000 · k=1 · w=∞ · BE actual · neto -0.019R · $735</title></circle><circle cx="616.7" cy="178.0" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-01 · θ=0.0196 · k=2 · w=0 · BE off · neto —R · $10,000</title></circle><circle cx="357.1" cy="178.0" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-02 · θ=0.0104 · k=3 · w=0 · BE off · neto —R · $10,000</title></circle><circle cx="900.0" cy="150.3" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-03 · θ=0.0296 · k=3 · w=∞ · BE actual · neto +0.307R · $18,516</title></circle><circle cx="404.3" cy="194.5" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-04 · θ=0.0121 · k=2 · w=1 · BE actual · neto -0.184R · $3,871</title></circle><circle cx="569.5" cy="181.3" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-05 · θ=0.0179 · k=1 · w=∞ · BE fee-buffer · neto -0.037R · $3,056</title></circle><circle cx="144.6" cy="183.3" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-06 · θ=0.0029 · k=3 · w=2 · BE fee-buffer · neto -0.059R · $1,799</title></circle><circle cx="829.2" cy="178.0" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-07 · θ=0.0271 · k=1 · w=1 · BE off · neto —R · $10,000</title></circle><circle cx="121.0" cy="179.7" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-08 · θ=0.0021 · k=1 · w=2 · BE actual · neto -0.020R · $2,157</title></circle><circle cx="545.9" cy="161.8" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-09 · θ=0.0171 · k=1 · w=1 · BE fee-buffer · neto +0.180R · $10,762</title></circle><circle cx="687.5" cy="152.3" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-10 · θ=0.0221 · k=1 · w=2 · BE fee-buffer · neto +0.285R · $10,678</title></circle><circle cx="734.8" cy="178.0" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-11 · θ=0.0238 · k=3 · w=1 · BE fee-buffer · neto —R · $10,000</title></circle><circle cx="73.8" cy="182.2" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-12 · θ=0.0004 · k=1 · w=0 · BE fee-buffer · neto -0.047R · $4,033</title></circle><circle cx="451.5" cy="178.0" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-13 · θ=0.0138 · k=3 · w=1 · BE actual · neto —R · $10,000</title></circle><circle cx="191.8" cy="178.0" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-14 · θ=0.0046 · k=3 · w=0 · BE actual · neto —R · $10,000</title></circle><circle cx="593.1" cy="205.1" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-15 · θ=0.0187 · k=3 · w=2 · BE off · neto -0.301R · $6,232</title></circle><circle cx="522.3" cy="276.0" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-16 · θ=0.0163 · k=1 · w=0 · BE off · neto -1.089R · $9,262</title></circle><circle cx="805.6" cy="93.3" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-17 · θ=0.0262 · k=2 · w=2 · BE actual · neto +0.941R · $10,556</title></circle><circle cx="498.7" cy="171.5" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-18 · θ=0.0154 · k=1 · w=∞ · BE off · neto +0.072R · $5,342</title></circle><circle cx="852.8" cy="178.0" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-19 · θ=0.0279 · k=3 · w=0 · BE fee-buffer · neto —R · $10,000</title></circle><circle cx="333.5" cy="192.8" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-20 · θ=0.0096 · k=2 · w=1 · BE off · neto -0.165R · $1,265</title></circle><circle cx="782.0" cy="22.0" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-21 · θ=0.0254 · k=2 · w=2 · BE fee-buffer · neto +1.733R · $10,693</title></circle><circle cx="664.0" cy="186.2" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-22 · θ=0.0213 · k=1 · w=0 · BE actual · neto -0.091R · $9,991</title></circle><circle cx="168.2" cy="179.9" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-23 · θ=0.0037 · k=2 · w=∞ · BE actual · neto -0.022R · $917</title></circle><circle cx="239.0" cy="178.0" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-24 · θ=0.0063 · k=2 · w=0 · BE actual · neto —R · $10,000</title></circle><circle cx="286.3" cy="178.0" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-25 · θ=0.0079 · k=3 · w=1 · BE off · neto —R · $10,000</title></circle><circle cx="711.2" cy="178.0" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-26 · θ=0.0229 · k=2 · w=0 · BE fee-buffer · neto —R · $10,000</title></circle><circle cx="262.6" cy="173.8" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-27 · θ=0.0071 · k=2 · w=2 · BE off · neto +0.046R · $3,173</title></circle><circle cx="97.4" cy="173.1" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-28 · θ=0.0013 · k=2 · w=∞ · BE off · neto +0.054R · $1,026</title></circle><circle cx="427.9" cy="185.0" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-29 · θ=0.0129 · k=3 · w=2 · BE actual · neto -0.078R · $3,628</title></circle><circle cx="309.9" cy="187.5" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-30 · θ=0.0088 · k=2 · w=1 · BE fee-buffer · neto -0.106R · $1,815</title></circle><circle cx="876.4" cy="178.0" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-31 · θ=0.0288 · k=1 · w=1 · BE actual · neto —R · $10,000</title></circle><circle cx="475.1" cy="184.0" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-32 · θ=0.0146 · k=2 · w=∞ · BE fee-buffer · neto -0.067R · $760</title></circle><circle cx="380.7" cy="175.7" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-33 · θ=0.0112 · k=3 · w=∞ · BE off · neto +0.026R · $1,108</title></circle><circle cx="758.4" cy="68.2" r="4.5" fill="#6c8cbf" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-34 · θ=0.0246 · k=1 · w=2 · BE off · neto +1.220R · $10,837</title></circle><circle cx="640.4" cy="175.3" r="4.5" fill="#d97757" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-35 · θ=0.0204 · k=1 · w=∞ · BE actual · neto +0.029R · $9,634</title></circle><circle cx="215.4" cy="183.0" r="4.5" fill="#4f9d7a" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-36 · θ=0.0054 · k=3 · w=∞ · BE fee-buffer · neto -0.055R · $426</title></circle>
+  </svg>
+      <div class="legend"><span><i class="dot a"></i>BE actual</span><span><i class="dot f"></i>BE con colchón de comisiones</span><span><i class="dot o"></i>Sin BE</span><span>Control = punto con borde oscuro</span></div>
+    </div>
+    <div class="panel box" style="margin-top:0">
+      <h3 style="margin-top:0">Cómo se diseñó</h3>
+      <ul>
+        <li><strong>θ (magnitud):</strong> 0–0.03 en 36 estratos Latin Hypercube, derivado del p95 observado de pendiente/hueco micro.</li>
+        <li><strong>RR mínimo:</strong> 3–4.5 en 36 estratos LHS.</li>
+        <li><strong>Persistencia k:</strong> 1, 2, 3 velas seguidas a favor.</li>
+        <li><strong>Frescura w:</strong> 0, 1, 2 o ∞ velas desde el último cambio de signo.</li>
+        <li><strong>BE:</strong> actual (SL a la entrada), con colchón de comisiones (SL al precio que cubre maker+taker), o sin BE.</li>
+        <li><strong>Control:</strong> θ=0, k=1, w=∞, BE actual, RR mínimo 3,0.</li>
+        <li>Todos: 520 símbolos, 60,05M velas M5, estructura universal, ancla fija, rejilla ON, sin Seguir. Comisiones reales: maker 0.020 % + taker 0.050 %.</li>
+      </ul>
+      <p class="muted" style="font-size:12px;margin-top:10px">Train = 823 días iniciales; Test = 90 días finales. Resultado exploratorio: el ranking no es validación out-of-sample completa todavía.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Resultados por muestra</h2>
+    <p class="sub">Ordenado por expectativa neta (R) en el período completo. Los números de cuenta ya incluyen comisiones; las señales son operaciones normales sin Seguir.</p>
+    <div class="filters">
+      <div class="seg" id="beSeg" role="group" aria-label="Filtrar por política de BE">
+        <button type="button" data-be="all" aria-pressed="true">Todas</button>
+        <button type="button" data-be="actual" aria-pressed="false">BE actual</button>
+        <button type="button" data-be="fee-buffer" aria-pressed="false">BE fee-buffer</button>
+        <button type="button" data-be="off" aria-pressed="false">Sin BE</button>
+      </div>
+      <input type="search" id="q" placeholder="Filtrar id o θ…" aria-label="Filtrar">
+      <span class="count" id="cnt">37 muestras</span>
+    </div>
+    <div class="table-wrap">
+      <table id="tbl">
+        <thead><tr>
+          <th class="r">#</th><th>Muestra</th><th class="r">θ</th><th class="r">k</th><th class="r">w</th><th>BE</th><th class="r">RR mín</th>
+          <th class="r">Señales</th><th class="r">E[neto] R</th><th class="r">Balance</th><th class="r">Max DD</th><th class="r">PF neto</th><th class="r">Comisiones</th><th class="r">Train R</th><th class="r">Test R</th>
+        </tr></thead>
+        <tbody><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">1</td>
+        <td class="mono">lhs-21</td>
+        <td class="r mono">0.0254</td>
+        <td class="r">2</td>
+        <td class="r">2</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">4.15</td>
+        <td class="r">8</td>
+        <td class="r pos">+1.733</td>
+        <td class="r pos">$10,693</td>
+        <td class="r">0.0%</td>
+        <td class="r">258,152,187,537,214.75</td>
+        <td class="r muted">$27</td>
+        <td class="r">+2.310</td>
+        <td class="r">-0.000</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">2</td>
+        <td class="mono">lhs-34</td>
+        <td class="r mono">0.0246</td>
+        <td class="r">1</td>
+        <td class="r">2</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.56</td>
+        <td class="r">14</td>
+        <td class="r pos">+1.220</td>
+        <td class="r pos">$10,837</td>
+        <td class="r">2.2%</td>
+        <td class="r">2.52</td>
+        <td class="r muted">$50</td>
+        <td class="r">+1.599</td>
+        <td class="r">-1.055</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">3</td>
+        <td class="mono">lhs-17</td>
+        <td class="r mono">0.0262</td>
+        <td class="r">2</td>
+        <td class="r">2</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.31</td>
+        <td class="r">10</td>
+        <td class="r pos">+0.941</td>
+        <td class="r pos">$10,556</td>
+        <td class="r">1.2%</td>
+        <td class="r">5.32</td>
+        <td class="r muted">$35</td>
+        <td class="r">+1.140</td>
+        <td class="r">-0.055</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">4</td>
+        <td class="mono">lhs-03</td>
+        <td class="r mono">0.0296</td>
+        <td class="r">3</td>
+        <td class="r">∞</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.35</td>
+        <td class="r">485</td>
+        <td class="r pos">+0.307</td>
+        <td class="r pos">$18,516</td>
+        <td class="r">41.5%</td>
+        <td class="r">1.55</td>
+        <td class="r muted">$2,537</td>
+        <td class="r">+0.103</td>
+        <td class="r">+1.230</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">5</td>
+        <td class="mono">lhs-10</td>
+        <td class="r mono">0.0221</td>
+        <td class="r">1</td>
+        <td class="r">2</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">3.98</td>
+        <td class="r">72</td>
+        <td class="r pos">+0.285</td>
+        <td class="r pos">$10,678</td>
+        <td class="r">5.3%</td>
+        <td class="r">1.89</td>
+        <td class="r muted">$235</td>
+        <td class="r">+0.015</td>
+        <td class="r">+1.368</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">6</td>
+        <td class="mono">lhs-09</td>
+        <td class="r mono">0.0171</td>
+        <td class="r">1</td>
+        <td class="r">1</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">4.48</td>
+        <td class="r">111</td>
+        <td class="r pos">+0.180</td>
+        <td class="r pos">$10,762</td>
+        <td class="r">12.4%</td>
+        <td class="r">1.34</td>
+        <td class="r muted">$468</td>
+        <td class="r">+0.123</td>
+        <td class="r">+0.462</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">7</td>
+        <td class="mono">lhs-18</td>
+        <td class="r mono">0.0154</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.60</td>
+        <td class="r">6,194</td>
+        <td class="r pos">+0.072</td>
+        <td class="r neg">$5,342</td>
+        <td class="r">89.0%</td>
+        <td class="r">0.98</td>
+        <td class="r muted">$18,017</td>
+        <td class="r">+0.061</td>
+        <td class="r">+0.140</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">8</td>
+        <td class="mono">lhs-28</td>
+        <td class="r mono">0.0013</td>
+        <td class="r">2</td>
+        <td class="r">∞</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.69</td>
+        <td class="r">8,345</td>
+        <td class="r pos">+0.054</td>
+        <td class="r neg">$1,026</td>
+        <td class="r">98.7%</td>
+        <td class="r">0.96</td>
+        <td class="r muted">$18,022</td>
+        <td class="r">+0.033</td>
+        <td class="r">+0.184</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">9</td>
+        <td class="mono">lhs-27</td>
+        <td class="r mono">0.0071</td>
+        <td class="r">2</td>
+        <td class="r">2</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.19</td>
+        <td class="r">5,543</td>
+        <td class="r pos">+0.046</td>
+        <td class="r neg">$3,173</td>
+        <td class="r">92.3%</td>
+        <td class="r">0.96</td>
+        <td class="r muted">$13,177</td>
+        <td class="r">+0.027</td>
+        <td class="r">+0.167</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">10</td>
+        <td class="mono">lhs-35</td>
+        <td class="r mono">0.0204</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.73</td>
+        <td class="r">4,006</td>
+        <td class="r pos">+0.029</td>
+        <td class="r neg">$9,634</td>
+        <td class="r">71.7%</td>
+        <td class="r">1.00</td>
+        <td class="r muted">$12,775</td>
+        <td class="r">-0.001</td>
+        <td class="r">+0.206</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">11</td>
+        <td class="mono">lhs-33</td>
+        <td class="r mono">0.0112</td>
+        <td class="r">3</td>
+        <td class="r">∞</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">4.10</td>
+        <td class="r">6,824</td>
+        <td class="r pos">+0.026</td>
+        <td class="r neg">$1,108</td>
+        <td class="r">96.9%</td>
+        <td class="r">0.93</td>
+        <td class="r muted">$10,393</td>
+        <td class="r">+0.011</td>
+        <td class="r">+0.116</td>
+      </tr><tr class=" control" data-be="actual">
+        <td class="r mono muted">12</td>
+        <td class="mono">control <span class="pill">control</span></td>
+        <td class="r mono">0.0000</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.00</td>
+        <td class="r">9,456</td>
+        <td class="r neg">-0.019</td>
+        <td class="r neg">$735</td>
+        <td class="r">98.6%</td>
+        <td class="r">0.95</td>
+        <td class="r muted">$31,091</td>
+        <td class="r">-0.033</td>
+        <td class="r">+0.071</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">13</td>
+        <td class="mono">lhs-08</td>
+        <td class="r mono">0.0021</td>
+        <td class="r">1</td>
+        <td class="r">2</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">4.27</td>
+        <td class="r">6,022</td>
+        <td class="r neg">-0.020</td>
+        <td class="r neg">$2,157</td>
+        <td class="r">90.8%</td>
+        <td class="r">0.94</td>
+        <td class="r muted">$22,241</td>
+        <td class="r">-0.023</td>
+        <td class="r">+0.002</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">14</td>
+        <td class="mono">lhs-23</td>
+        <td class="r mono">0.0037</td>
+        <td class="r">2</td>
+        <td class="r">∞</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.94</td>
+        <td class="r">8,101</td>
+        <td class="r neg">-0.022</td>
+        <td class="r neg">$917</td>
+        <td class="r">97.6%</td>
+        <td class="r">0.95</td>
+        <td class="r muted">$28,795</td>
+        <td class="r">-0.029</td>
+        <td class="r">+0.026</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">15</td>
+        <td class="mono">lhs-05</td>
+        <td class="r mono">0.0179</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">4.06</td>
+        <td class="r">4,962</td>
+        <td class="r neg">-0.037</td>
+        <td class="r neg">$3,056</td>
+        <td class="r">89.5%</td>
+        <td class="r">0.90</td>
+        <td class="r muted">$12,302</td>
+        <td class="r">-0.066</td>
+        <td class="r">+0.140</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">16</td>
+        <td class="mono">lhs-12</td>
+        <td class="r mono">0.0004</td>
+        <td class="r">1</td>
+        <td class="r">0</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">4.35</td>
+        <td class="r">3,231</td>
+        <td class="r neg">-0.047</td>
+        <td class="r neg">$4,033</td>
+        <td class="r">78.6%</td>
+        <td class="r">0.88</td>
+        <td class="r muted">$10,437</td>
+        <td class="r">-0.068</td>
+        <td class="r">+0.093</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">17</td>
+        <td class="mono">lhs-36</td>
+        <td class="r mono">0.0054</td>
+        <td class="r">3</td>
+        <td class="r">∞</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">3.48</td>
+        <td class="r">7,744</td>
+        <td class="r neg">-0.055</td>
+        <td class="r neg">$426</td>
+        <td class="r">98.4%</td>
+        <td class="r">0.92</td>
+        <td class="r muted">$19,811</td>
+        <td class="r">-0.059</td>
+        <td class="r">-0.031</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">18</td>
+        <td class="mono">lhs-06</td>
+        <td class="r mono">0.0029</td>
+        <td class="r">3</td>
+        <td class="r">2</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">4.31</td>
+        <td class="r">4,415</td>
+        <td class="r neg">-0.059</td>
+        <td class="r neg">$1,799</td>
+        <td class="r">89.7%</td>
+        <td class="r">0.88</td>
+        <td class="r muted">$12,851</td>
+        <td class="r">-0.044</td>
+        <td class="r">-0.146</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">19</td>
+        <td class="mono">lhs-32</td>
+        <td class="r mono">0.0146</td>
+        <td class="r">2</td>
+        <td class="r">∞</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">3.15</td>
+        <td class="r">6,596</td>
+        <td class="r neg">-0.067</td>
+        <td class="r neg">$760</td>
+        <td class="r">95.8%</td>
+        <td class="r">0.88</td>
+        <td class="r muted">$12,665</td>
+        <td class="r">-0.076</td>
+        <td class="r">-0.007</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">20</td>
+        <td class="mono">lhs-29</td>
+        <td class="r mono">0.0129</td>
+        <td class="r">3</td>
+        <td class="r">2</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.85</td>
+        <td class="r">2,427</td>
+        <td class="r neg">-0.078</td>
+        <td class="r neg">$3,628</td>
+        <td class="r">77.9%</td>
+        <td class="r">0.83</td>
+        <td class="r muted">$6,041</td>
+        <td class="r">-0.085</td>
+        <td class="r">-0.037</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">21</td>
+        <td class="mono">lhs-22</td>
+        <td class="r mono">0.0213</td>
+        <td class="r">1</td>
+        <td class="r">0</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">4.19</td>
+        <td class="r">2</td>
+        <td class="r neg">-0.091</td>
+        <td class="r neg">$9,991</td>
+        <td class="r">0.1%</td>
+        <td class="r">0.00</td>
+        <td class="r muted">$9</td>
+        <td class="r">-0.091</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">22</td>
+        <td class="mono">lhs-30</td>
+        <td class="r mono">0.0088</td>
+        <td class="r">2</td>
+        <td class="r">1</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">3.10</td>
+        <td class="r">2,956</td>
+        <td class="r neg">-0.106</td>
+        <td class="r neg">$1,815</td>
+        <td class="r">86.1%</td>
+        <td class="r">0.81</td>
+        <td class="r muted">$8,086</td>
+        <td class="r">-0.098</td>
+        <td class="r">-0.154</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">23</td>
+        <td class="mono">lhs-20</td>
+        <td class="r mono">0.0096</td>
+        <td class="r">2</td>
+        <td class="r">1</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">4.40</td>
+        <td class="r">2,124</td>
+        <td class="r neg">-0.165</td>
+        <td class="r neg">$1,265</td>
+        <td class="r">91.4%</td>
+        <td class="r">0.83</td>
+        <td class="r muted">$4,376</td>
+        <td class="r">-0.180</td>
+        <td class="r">-0.079</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">24</td>
+        <td class="mono">lhs-04</td>
+        <td class="r mono">0.0121</td>
+        <td class="r">2</td>
+        <td class="r">1</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.52</td>
+        <td class="r">1,169</td>
+        <td class="r neg">-0.184</td>
+        <td class="r neg">$3,871</td>
+        <td class="r">70.9%</td>
+        <td class="r">0.63</td>
+        <td class="r muted">$2,921</td>
+        <td class="r">-0.199</td>
+        <td class="r">-0.079</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">25</td>
+        <td class="mono">lhs-15</td>
+        <td class="r mono">0.0187</td>
+        <td class="r">3</td>
+        <td class="r">2</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.40</td>
+        <td class="r">411</td>
+        <td class="r neg">-0.301</td>
+        <td class="r neg">$6,232</td>
+        <td class="r">39.8%</td>
+        <td class="r">0.67</td>
+        <td class="r muted">$1,053</td>
+        <td class="r">-0.294</td>
+        <td class="r">-0.339</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">26</td>
+        <td class="mono">lhs-16</td>
+        <td class="r mono">0.0163</td>
+        <td class="r">1</td>
+        <td class="r">0</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">4.44</td>
+        <td class="r">13</td>
+        <td class="r neg">-1.089</td>
+        <td class="r neg">$9,262</td>
+        <td class="r">7.4%</td>
+        <td class="r">0.00</td>
+        <td class="r muted">$60</td>
+        <td class="r">-1.087</td>
+        <td class="r">-1.103</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">27</td>
+        <td class="mono">lhs-01</td>
+        <td class="r mono">0.0196</td>
+        <td class="r">2</td>
+        <td class="r">0</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.23</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">28</td>
+        <td class="mono">lhs-02</td>
+        <td class="r mono">0.0104</td>
+        <td class="r">3</td>
+        <td class="r">0</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.27</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">29</td>
+        <td class="mono">lhs-07</td>
+        <td class="r mono">0.0271</td>
+        <td class="r">1</td>
+        <td class="r">1</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.65</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">30</td>
+        <td class="mono">lhs-11</td>
+        <td class="r mono">0.0238</td>
+        <td class="r">3</td>
+        <td class="r">1</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">4.23</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">31</td>
+        <td class="mono">lhs-13</td>
+        <td class="r mono">0.0138</td>
+        <td class="r">3</td>
+        <td class="r">1</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.81</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">32</td>
+        <td class="mono">lhs-14</td>
+        <td class="r mono">0.0046</td>
+        <td class="r">3</td>
+        <td class="r">0</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.44</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">33</td>
+        <td class="mono">lhs-19</td>
+        <td class="r mono">0.0279</td>
+        <td class="r">3</td>
+        <td class="r">0</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">4.02</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">34</td>
+        <td class="mono">lhs-24</td>
+        <td class="r mono">0.0063</td>
+        <td class="r">2</td>
+        <td class="r">0</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.90</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="off">
+        <td class="r mono muted">35</td>
+        <td class="mono">lhs-25</td>
+        <td class="r mono">0.0079</td>
+        <td class="r">3</td>
+        <td class="r">1</td>
+        <td><span class="be off">off</span></td>
+        <td class="r">3.06</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="fee-buffer">
+        <td class="r mono muted">36</td>
+        <td class="mono">lhs-26</td>
+        <td class="r mono">0.0229</td>
+        <td class="r">2</td>
+        <td class="r">0</td>
+        <td><span class="be feebuffer">fee-buffer</span></td>
+        <td class="r">3.77</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="actual">
+        <td class="r mono muted">37</td>
+        <td class="mono">lhs-31</td>
+        <td class="r mono">0.0288</td>
+        <td class="r">1</td>
+        <td class="r">1</td>
+        <td><span class="be actual">actual</span></td>
+        <td class="r">3.02</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  
+<!-- lhs-dynamic-summary -->
+<section style="max-width:1240px;margin:0 auto;padding:0 20px;font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:#15211c;line-height:1.5">
+<h2 style="font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(24px,2.8vw,34px);margin:34px 0 6px">LHS sobre la dinámica corregida: apareció <em>lhs-03</em></h2>
+<p style="font-size:16px;max-width:960px;color:#334039;margin:0 0 10px">36 combinaciones + control, mismo diseño y semilla que el LHS original, ahora con <strong>cascada dinámica corregida + ultra 3×</strong> sobre 30 meses (520 símbolos, comisiones reales, riesgo 1 %). El mejor con volumen suficiente es <strong>lhs-03</strong>: pendiente mínima <strong>2,958 %</strong> del hueco micro, persistencia <strong>3</strong>, frescura sin filtro, <strong>BE actual</strong> y <strong>RR ≥ 3,354</strong>. Da <strong>+0,307 R</strong> por operación, <strong>$18.516 (+85,2 %)</strong>, drawdown <strong>41,5 %</strong> y 3/4 trimestres; el examen lo deja <strong>frágil</strong> por frecuencia baja (259 ops cerradas) y concentración (top 5 = 30,9 %).</p>
+<div style="background:#fbf8f1;border:1px solid #d8d1c2;padding:14px 16px;margin:14px 0"><h3 style="margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em">Comparación directa</h3><div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:12px;min-width:860px"><thead><tr><th style="text-align:left;padding:6px;border-bottom:1px solid #d8d1c2">Estrategia</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Señales</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Ops cerradas</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">E[R] base</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Balance</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Retorno</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Max DD</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Trim +</th></tr></thead><tbody><tr><td>Fijo · lhs-18 + ultra 3× (referencia)</td><td class="r">3.127</td><td class="r">1.326</td><td class="r">+0,200</td><td class="r">$29.579</td><td class="r">+195,8 %</td><td class="r">81,1 %</td><td class="r">3/4</td></tr><tr><td>Dinámica corregida · lhs-18 (control del LHS)</td><td class="r">6.194</td><td class="r">2.528</td><td class="r">+0,072</td><td class="r">$5.342</td><td class="r">−46,6 %</td><td class="r">89,0 %</td><td class="r">3/4</td></tr><tr><td>Dinámica corregida · control del LHS (signo, BE actual)</td><td class="r">9.456</td><td class="r">4.379</td><td class="r">−0,019</td><td class="r">$735</td><td class="r">−92,7 %</td><td class="r">98,6 %</td><td class="r">—</td></tr><tr><td><strong>Dinámica corregida · lhs-03 (mejor del LHS)</strong></td><td class="r">485</td><td class="r">259</td><td class="r"><strong>+0,307</strong></td><td class="r"><strong>$18.516</strong></td><td class="r"><strong>+85,2 %</strong></td><td class="r"><strong>41,5 %</strong></td><td class="r">3/4</td></tr></tbody></table></div></div>
+<p style="font-size:14px;color:#334039;margin:0 0 8px"><strong>Validación de lhs-03:</strong> base +0,307 R ($18.516, DD 41,5 %), moderado +0,270 R ($16.861, DD 32,6 %), duro +0,215 R ($14.710); 3/4 trimestres (T1 +55,9 %, T2 +4,6 %, T3 −12,1 %, T4 +29,1 %); BUY 62 ops +0,011 R, SELL 197 ops +0,401 R. Veredicto: frágil por pocas operaciones por trimestre (mínimo 31, el examen pide 150) y top 5 = 30,9 %.</p>
+<h3 style="margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em">Top 8 por expectativa neta (con ≥100 operaciones cerradas)</h3>
+<div style="overflow:auto;background:#fbf8f1;border:1px solid #d8d1c2"><table style="width:100%;border-collapse:collapse;font-size:12px;min-width:1100px"><thead><tr><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">#</th><th style="text-align:left;padding:6px;border-bottom:1px solid #d8d1c2">Muestra</th><th style="text-align:left;padding:6px;border-bottom:1px solid #d8d1c2">Configuración</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Señales</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Ops</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">E[R]</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Balance</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Retorno</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">DD</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Fees</th><th style="text-align:right;padding:6px;border-bottom:1px solid #d8d1c2">Test E[R]</th></tr></thead><tbody><tr><td class="r">1</td><td><strong>lhs-03</strong></td><td class="mono">θ=2.958 % · k=3 · w=∞ · BE=actual · RR≥3.35</td><td class="r">485</td><td class="r">259</td><td class="r">+0.307</td><td class="r">$18,516</td><td class="r pos">+85.2%</td><td class="r">41.5%</td><td class="r">$2,537</td><td class="r">+1.230</td></tr><tr><td class="r">2</td><td><strong>lhs-18</strong></td><td class="mono">θ=1.542 % · k=1 · w=∞ · BE=off · RR≥3.60</td><td class="r">6194</td><td class="r">2528</td><td class="r">+0.072</td><td class="r">$5,342</td><td class="r neg">-46.6%</td><td class="r">89.0%</td><td class="r">$18,017</td><td class="r">+0.140</td></tr><tr><td class="r">3</td><td><strong>lhs-28</strong></td><td class="mono">θ=0.125 % · k=2 · w=∞ · BE=off · RR≥3.69</td><td class="r">8345</td><td class="r">3952</td><td class="r">+0.054</td><td class="r">$1,026</td><td class="r neg">-89.7%</td><td class="r">98.7%</td><td class="r">$18,022</td><td class="r">+0.184</td></tr><tr><td class="r">4</td><td><strong>lhs-27</strong></td><td class="mono">θ=0.708 % · k=2 · w=2 · BE=off · RR≥3.19</td><td class="r">5543</td><td class="r">2604</td><td class="r">+0.046</td><td class="r">$3,173</td><td class="r neg">-68.3%</td><td class="r">92.3%</td><td class="r">$13,177</td><td class="r">+0.167</td></tr><tr><td class="r">5</td><td><strong>lhs-35</strong></td><td class="mono">θ=2.042 % · k=1 · w=∞ · BE=actual · RR≥3.73</td><td class="r">4006</td><td class="r">1387</td><td class="r">+0.029</td><td class="r">$9,634</td><td class="r neg">-3.7%</td><td class="r">71.7%</td><td class="r">$12,775</td><td class="r">+0.206</td></tr><tr><td class="r">6</td><td><strong>lhs-33</strong></td><td class="mono">θ=1.125 % · k=3 · w=∞ · BE=off · RR≥4.10</td><td class="r">6824</td><td class="r">3174</td><td class="r">+0.026</td><td class="r">$1,108</td><td class="r neg">-88.9%</td><td class="r">96.9%</td><td class="r">$10,393</td><td class="r">+0.116</td></tr><tr><td class="r">7</td><td><strong>control</strong></td><td class="mono">θ=0.000 % · k=1 · w=∞ · BE=actual · RR≥3.00</td><td class="r">9456</td><td class="r">4379</td><td class="r">-0.019</td><td class="r">$735</td><td class="r neg">-92.7%</td><td class="r">98.6%</td><td class="r">$31,091</td><td class="r">+0.071</td></tr><tr><td class="r">8</td><td><strong>lhs-08</strong></td><td class="mono">θ=0.208 % · k=1 · w=2 · BE=actual · RR≥4.27</td><td class="r">6022</td><td class="r">2790</td><td class="r">-0.020</td><td class="r">$2,157</td><td class="r neg">-78.4%</td><td class="r">90.8%</td><td class="r">$22,241</td><td class="r">+0.002</td></tr></tbody></table></div>
+<p style="font-size:13px;color:#6f685c;margin:10px 0 20px">Las combinaciones con frescura 0 o persistencia/filtros muy estrictos dieron 0 señales; varias muestran expectativas altas con muy pocas operaciones (lhs-10 72 señales, lhs-09 111, lhs-17 10, lhs-34 14) y no resisten un examen de frecuencia. El control (signo puro, BE actual) da −0,019 R y $735: con la dinámica corregida, el control se hunde.</p>
+</section>
+
+<!-- profit-history-auto -->
+<section id="profit-history-auto" style="margin-top:34px;font-family:'Segoe UI',system-ui,-apple-system,sans-serif">
+<h2 style="font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(22px,2.6vw,30px);margin:0 0 6px">Historiales de beneficio</h2>
+<div style="background:#fbf8f1;border:1px solid #d8d1c2;padding:14px 16px;margin-top:14px"><h3 style="margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em">Historial de beneficio mensual · lhs-validation</h3><p style="color:#6f685c;font-size:13px;margin:0 0 6px">Ganancia acumulada por mes sobre $10.000 iniciales (base, comisiones reales).</p><svg viewBox="0 0 980 300" style="width:100%;height:auto;display:block" role="img"><line x1="72" x2="960" y1="266.0" y2="266.0" stroke="#e6dfd1"/><text x="64" y="270.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">-$4,916</text><line x1="72" x2="960" y1="204.0" y2="204.0" stroke="#e6dfd1"/><text x="64" y="208.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">-$1,023</text><line x1="72" x2="960" y1="142.0" y2="142.0" stroke="#e6dfd1"/><text x="64" y="146.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">$2,869</text><line x1="72" x2="960" y1="80.0" y2="80.0" stroke="#e6dfd1"/><text x="64" y="84.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">$6,762</text><line x1="72" x2="960" y1="18.0" y2="18.0" stroke="#e6dfd1"/><text x="64" y="22.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">$10,655</text><line x1="72" x2="960" y1="187.7" y2="187.7" stroke="#8d8577" stroke-dasharray="4 3"/><path d="M72.0,167.0 L101.6,167.3 L131.2,173.2 L160.8,175.5 L190.4,163.0 L220.0,165.1 L249.6,160.9 L279.2,109.0 L308.8,95.1 L338.4,80.2 L368.0,67.4 L397.6,61.8 L427.2,65.5 L456.8,80.7 L486.4,87.1 L516.0,105.9 L545.6,102.2 L575.2,108.8 L604.8,92.9 L634.4,98.6 L664.0,108.1 L693.6,113.4 L723.2,143.3 L752.8,152.5 L782.4,148.0 L812.0,157.2 L841.6,166.1 L871.2,91.0 L900.8,59.7 L930.4,52.1" fill="none" stroke="#b23a2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M72.0,179.9 L101.6,152.0 L131.2,167.4 L160.8,184.9 L190.4,194.5 L220.0,184.7 L249.6,188.6 L279.2,197.1 L308.8,127.4 L338.4,147.9 L368.0,116.6 L397.6,81.1 L427.2,41.7 L456.8,35.1 L486.4,86.4 L516.0,93.2 L545.6,161.3 L575.2,170.1 L604.8,162.2 L634.4,153.4 L664.0,134.8 L693.6,159.0 L723.2,179.9 L752.8,200.1 L782.4,224.0 L812.0,230.5 L841.6,248.9 L871.2,236.9 L900.8,200.8 L930.4,168.4 L960.0,193.5" fill="none" stroke="#1f7a56" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M72.0,180.2 L101.6,182.0 L131.2,182.0 L160.8,182.0 L190.4,182.0 L220.0,183.7 L249.6,185.6 L279.2,185.6 L308.8,185.6 L338.4,180.5 L368.0,182.4 L397.6,163.9 L427.2,163.9 L456.8,165.9 L486.4,171.7 L516.0,177.4 L545.6,181.2 L575.2,183.0 L604.8,173.7 L634.4,175.6" fill="none" stroke="#49688f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M72.0,189.5 L101.6,191.1 L131.2,191.1 L160.8,192.9 L190.4,194.5 L220.0,194.5 L249.6,194.5 L279.2,196.2 L308.8,196.2 L338.4,196.2 L368.0,196.2 L397.6,196.2 L427.2,187.7 L456.8,187.7 L486.4,189.4 L516.0,176.9 L545.6,176.9" fill="none" stroke="#b8791f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="72" y="290" font-size="11" fill="#7b7466">2024-07</text><text x="960" y="290" text-anchor="end" font-size="11" fill="#7b7466">2026-12</text></svg><div style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:#6f685c;margin-top:6px"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#b23a2a"></i>θ=0.0296 k=3 w=∞ BE=actual RR≥3.35</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#1f7a56"></i>θ=0.0204 k=1 w=∞ BE=actual RR≥3.73</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#49688f"></i>θ=0.0171 k=1 w=1 BE=fee-buffer RR≥4.48</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#b8791f"></i>θ=0.0221 k=1 w=2 BE=fee-buffer RR≥3.98</span></div></div>
+<div style="background:#fbf8f1;border:1px solid #d8d1c2;padding:14px 16px;margin-top:14px"><h3 style="margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em">Beneficio final por combinación</h3><p style="color:#6f685c;font-size:13px;margin:0 0 6px">Ganancia o pérdida sobre $10.000 iniciales al final de los 12 meses, ordenada de mayor a menor.</p><svg viewBox="0 0 980 300" style="width:100%;height:auto;display:block" role="img"><line x1="72" x2="960" y1="242.0" y2="242.0" stroke="#e6dfd1"/><text x="64" y="246.0" text-anchor="end" font-size="10" fill="#7b7466">-$9,574</text><line x1="72" x2="960" y1="130.0" y2="130.0" stroke="#e6dfd1"/><text x="64" y="134.0" text-anchor="end" font-size="10" fill="#7b7466">-$529</text><line x1="72" x2="960" y1="18.0" y2="18.0" stroke="#e6dfd1"/><text x="64" y="22.0" text-anchor="end" font-size="10" fill="#7b7466">$8,516</text><line x1="72" x2="960" y1="123.5" y2="123.5" stroke="#8d8577"/><rect x="75.8" y="18.0" width="16.3" height="105.5" fill="#1f7a56" opacity="0.85"/><text x="84.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 84.0 264)">lhs-03</text><rect x="99.8" y="113.1" width="16.3" height="10.4" fill="#1f7a56" opacity="0.85"/><text x="108.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 108.0 264)">lhs-34</text><rect x="123.8" y="114.0" width="16.3" height="9.4" fill="#1f7a56" opacity="0.85"/><text x="132.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 132.0 264)">lhs-09</text><rect x="147.8" y="114.9" width="16.3" height="8.6" fill="#1f7a56" opacity="0.85"/><text x="156.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 156.0 264)">lhs-21</text><rect x="171.8" y="115.1" width="16.3" height="8.4" fill="#1f7a56" opacity="0.85"/><text x="180.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 180.0 264)">lhs-10</text><rect x="195.8" y="116.6" width="16.3" height="6.9" fill="#1f7a56" opacity="0.85"/><text x="204.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 204.0 264)">lhs-17</text><rect x="219.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="228.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 228.0 264)">lhs-01</text><rect x="243.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="252.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 252.0 264)">lhs-02</text><rect x="267.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="276.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 276.0 264)">lhs-07</text><rect x="291.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="300.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 300.0 264)">lhs-11</text><rect x="315.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="324.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 324.0 264)">lhs-13</text><rect x="339.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="348.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 348.0 264)">lhs-14</text><rect x="363.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="372.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 372.0 264)">lhs-19</text><rect x="387.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="396.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 396.0 264)">lhs-24</text><rect x="411.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="420.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 420.0 264)">lhs-25</text><rect x="435.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="444.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 444.0 264)">lhs-26</text><rect x="459.8" y="123.5" width="16.3" height="1.0" fill="#1f7a56" opacity="0.85"/><text x="468.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 468.0 264)">lhs-31</text><rect x="483.8" y="123.5" width="16.3" height="1.0" fill="#b23a2a" opacity="0.85"/><text x="492.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 492.0 264)">lhs-22</text><rect x="507.8" y="123.5" width="16.3" height="4.5" fill="#b23a2a" opacity="0.85"/><text x="516.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 516.0 264)">lhs-35</text><rect x="531.8" y="123.5" width="16.3" height="9.1" fill="#b23a2a" opacity="0.85"/><text x="540.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 540.0 264)">lhs-16</text><rect x="555.8" y="123.5" width="16.3" height="46.7" fill="#b23a2a" opacity="0.85"/><text x="564.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 564.0 264)">lhs-15</text><rect x="579.8" y="123.5" width="16.3" height="57.7" fill="#b23a2a" opacity="0.85"/><text x="588.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 588.0 264)">lhs-18</text><rect x="603.8" y="123.5" width="16.3" height="73.9" fill="#b23a2a" opacity="0.85"/><text x="612.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 612.0 264)">lhs-12</text><rect x="627.8" y="123.5" width="16.3" height="75.9" fill="#b23a2a" opacity="0.85"/><text x="636.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 636.0 264)">lhs-04</text><rect x="651.8" y="123.5" width="16.3" height="78.9" fill="#b23a2a" opacity="0.85"/><text x="660.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 660.0 264)">lhs-29</text><rect x="675.8" y="123.5" width="16.3" height="84.5" fill="#b23a2a" opacity="0.85"/><text x="684.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 684.0 264)">lhs-27</text><rect x="699.8" y="123.5" width="16.3" height="86.0" fill="#b23a2a" opacity="0.85"/><text x="708.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 708.0 264)">lhs-05</text><rect x="723.8" y="123.5" width="16.3" height="97.1" fill="#b23a2a" opacity="0.85"/><text x="732.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 732.0 264)">lhs-08</text><rect x="747.8" y="123.5" width="16.3" height="101.3" fill="#b23a2a" opacity="0.85"/><text x="756.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 756.0 264)">lhs-30</text><rect x="771.8" y="123.5" width="16.3" height="101.5" fill="#b23a2a" opacity="0.85"/><text x="780.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 780.0 264)">lhs-06</text><rect x="795.8" y="123.5" width="16.3" height="108.2" fill="#b23a2a" opacity="0.85"/><text x="804.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 804.0 264)">lhs-20</text><rect x="819.8" y="123.5" width="16.3" height="110.1" fill="#b23a2a" opacity="0.85"/><text x="828.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 828.0 264)">lhs-33</text><rect x="843.8" y="123.5" width="16.3" height="111.1" fill="#b23a2a" opacity="0.85"/><text x="852.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 852.0 264)">lhs-28</text><rect x="867.8" y="123.5" width="16.3" height="112.5" fill="#b23a2a" opacity="0.85"/><text x="876.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 876.0 264)">lhs-23</text><rect x="891.8" y="123.5" width="16.3" height="114.4" fill="#b23a2a" opacity="0.85"/><text x="900.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 900.0 264)">lhs-32</text><rect x="915.8" y="123.5" width="16.3" height="114.7" fill="#b23a2a" opacity="0.85"/><text x="924.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 924.0 264)">control</text><rect x="939.8" y="123.5" width="16.3" height="118.5" fill="#b23a2a" opacity="0.85"/><text x="948.0" y="264" text-anchor="end" font-size="8" fill="#7b7466" transform="rotate(-45 948.0 264)">lhs-36</text></svg></div>
+</section>
+<footer class="footer">
+    <span>Generado 2026-12-27T21:10:35.025Z UTC · 37 corridas · datos en el lago local</span>
+    <span><a href="lhs-results.json">lhs-results.json</a> · <a href="lhs-config.json">lhs-config.json</a> · <a href="../../index.html">Inicio</a></span>
+  </footer>
+</main>
+<script>
+  const tbl = document.getElementById('tbl');
+  const q = document.getElementById('q');
+  const cnt = document.getElementById('cnt');
+  const seg = document.getElementById('beSeg');
+  if (tbl && q && cnt && seg) {
+    let be = 'all';
+    const apply = () => {
+      const term = q.value.trim().toLowerCase();
+      let n = 0;
+      for (const tr of tbl.tBodies[0].rows) {
+        const cells = [...tr.cells].map(c => c.textContent.toLowerCase());
+        const okBe = be === 'all' || tr.dataset.be === be;
+        const okQ = !term || cells.some(c => c.includes(term));
+        const show = okBe && okQ;
+        tr.style.display = show ? '' : 'none';
+        if (show) n++;
+      }
+      cnt.textContent = n.toLocaleString('en-US') + ' muestras';
+    };
+    q.addEventListener('input', apply);
+    for (const b of seg.querySelectorAll('button')) {
+      b.addEventListener('click', () => {
+        be = b.dataset.be;
+        for (const x of seg.querySelectorAll('button')) x.setAttribute('aria-pressed', String(x === b));
+        apply();
+      });
+    }
+    apply();
+  }
+</script>
+</body>
+</html>
