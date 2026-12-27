@@ -65,23 +65,33 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card risk" href="experiments/2026-12-27-riesgo-cascada-dinamica-1pct/index.html">
+    <a class="card dynamic" href="experiments/2026-12-27-cascada-dinamica-anclaje-anterior/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
-        <div class="badges"><span class="tag">Riesgo</span><span class="tag">Dinámica</span><span class="tag">1 % compuesto</span><span class="tag">Monte Carlo</span><span class="tag hot">Vigente</span></div>
+        <div class="badges"><span class="tag">Cascada</span><span class="tag">Anclaje anterior</span><span class="tag">Corrección</span><span class="tag">Comisiones reales</span><span class="tag hot">Vigente</span></div>
       </div>
-      <h2>Dinámica al 1 % compuesto: historiales de beneficio y riesgo de quemar la cuenta</h2>
-      <p class="desc">Cascada dinámica ultra 3× con 1 %, 0,5 %, 0,25 % y 0,10 %: historial de beneficio, capital compuesto, underwater, beneficio mensual y proyección a 5 años. Con 1 % el drawdown real es 37,6 % (fijo 81,1 %), P(tocar -50 % en 1 año) = 0 % y en 5 años 20,6 % (fijo 99 %).</p>
+      <h2>Cascada dinámica con anclaje en el cambio anterior (y corrección de seeding)</h2>
+      <p class="desc">Anclar la hija en el cambio de pendiente anterior de la madre sube la frecuencia: 5.714 señales en 3×, pero la expectativa cae a +0,056 R y la cuenta al 1 % termina en $4.361 (−56,4 %) con DD 84,9 %. Además se corrigió un bug de seeding de la dinámica: la versión anterior de 577 señales no era válida.</p>
+      <div class="metrics"><div class="m"><div class="ml">Fijo 3×</div><div class="mv">+0.200 R · $29,579</div></div><div class="m"><div class="ml">Dinámica corregida 3×</div><div class="mv">+0.072 R · $5,341</div></div><div class="m"><div class="ml">Anclaje anterior 3×</div><div class="mv">+0.056 R · $4,361</div></div><div class="m"><div class="ml">Señales fijo / din. / anterior</div><div class="mv">3163 / 6194 / 5714</div></div><div class="m"><div class="ml">DD 3× fijo → anterior</div><div class="mv">81.1% → 84.9%</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-27-riesgo-cascada-dinamica-1pct/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Riesgo</span><span class="tag">Dinámica</span><span class="tag">1 % compuesto</span><span class="tag">Monte Carlo</span></div>
+      </div>
+      <h2>Dinámica al 1 % compuesto (v1 preliminar, superada por corrección de seeding)</h2>
+      <p class="desc">Resultado preliminar de la cascada dinámica con un bug de seeding (577 señales). Se conserva como historial; la versión corregida y el anclaje anterior están en el experimento nuevo.</p>
       <div class="metrics"><div class="m"><div class="ml">1 % · balance real</div><div class="mv">$14,510 · DD 37.6%</div></div><div class="m"><div class="ml">1 % · DD mediano anual</div><div class="mv">21.8%</div></div><div class="m"><div class="ml">1 % · P(toca -50 %) año</div><div class="mv">0.0%</div></div><div class="m"><div class="ml">1 % · P(toca -50 %) 5 años</div><div class="mv">20.6%</div></div><div class="m"><div class="ml">1 % · retorno mediano</div><div class="mv">+18.1 %</div></div></div>
       <div class="open">Abrir experimento <span>→</span></div>
     </a>
 <a class="card dynamic" href="experiments/2026-12-27-cascada-dinamica-anclas/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
-        <div class="badges"><span class="tag">Cascada</span><span class="tag">Dinámica</span><span class="tag">30 meses</span><span class="tag">Comisiones reales</span><span class="tag hot">Vigente</span></div>
+        <div class="badges"><span class="tag">Cascada</span><span class="tag">Dinámica</span><span class="tag">Histórico</span><span class="tag">No válido</span></div>
       </div>
-      <h2>Cascada dinámica: reanclar cada hija cuando la madre voltea</h2>
-      <p class="desc">Ultra fija; súper se reancla en cada cambio de pendiente de la ultra, macro en el de la súper, micro en el de la macro. En ultra 3× mejora la expectativa (+0,220 R) y baja el DD a 37,6 %, pero opera 4,4× menos: $14.510 y veredicto frágil (2/4). Ultra 10× descartada (−8,5 %).</p>
+      <h2>Cascada dinámica v1 preliminar (con bug de seeding, superada)</h2>
+      <p class="desc">Primera corrida de la dinámica: 577 señales y +0,220 R, pero tenía un bug al reconstruir estructuras con ancla vieja. Corregido el seeding, la dinámica corregida opera 6.194 señales y pierde en el período. Ver experimento de corrección.</p>
       <div class="metrics"><div class="m"><div class="ml">Ultra 3× fijo</div><div class="mv">+0.200 R · $29,579</div></div><div class="m"><div class="ml">Ultra 3× dinámica</div><div class="mv">+0.220 R · $14,510</div></div><div class="m"><div class="ml">DD 3× fijo → dinámica</div><div class="mv">81.1% → 37.6%</div></div><div class="m"><div class="ml">Fees 3× fijo → dinámica</div><div class="mv">$20,802 → $2,395</div></div><div class="m"><div class="ml">Ultra 10× dinámica</div><div class="mv">-0.040 R · descartado</div></div></div>
       <div class="open">Abrir experimento <span>→</span></div>
     </a>
@@ -197,7 +207,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T19:01:49.124Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T19:48:28.752Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
