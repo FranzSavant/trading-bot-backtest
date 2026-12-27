@@ -1,0 +1,786 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-27T15:39:05.099Z",
+    "root": "C:\\Users\\usuario\\Desktop\\trading-backtest",
+    "runDir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261227T050000Z-lhs18-full",
+    "sample": "lhs-18-ultra3x",
+    "measureStart": "2024-06-26T00:00:00.000Z",
+    "measureEnd": "2026-12-26T00:00:00.000Z",
+    "days": 913,
+    "signals": 3163,
+    "closedTradesBase": 1326,
+    "tradesPerYear": 530.1095290251917,
+    "makerFeeRate": 0.0002,
+    "takerFeeRate": 0.0005,
+    "note": "Cuenta simulada desde $10.000 con comisiones reales. Los topes y breakers bloquean nuevas entradas; no cambian la regla de salida."
+  },
+  "riskStudy": [
+    {
+      "riskPct": 0.01,
+      "metrics": {
+        "finalEquity": 29579.29078319656,
+        "totalReturnPct": 1.9579290783196561,
+        "maxDrawdownPct": 0.8114630773612626,
+        "profitFactor": 1.074488856533837,
+        "expectancyR": 0.19994527355764274,
+        "closedTrades": 1326,
+        "totalFees": 20802.379146207983,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.8114630773612626,
+          "episodes10": 6,
+          "episodes20": 2,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9474260679079957,
+          "topEpisodeDepthsPct": [
+            0.8114833221975556,
+            0.21688253512580924,
+            0.18149163515421926,
+            0.1769555301098919,
+            0.14377599661436918
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.005,
+      "metrics": {
+        "finalEquity": 23842.8731974981,
+        "totalReturnPct": 1.3842873197498098,
+        "maxDrawdownPct": 0.5507072377636327,
+        "profitFactor": 1.1299486249046637,
+        "expectancyR": 0.19994527355764277,
+        "closedTrades": 1326,
+        "totalFees": 8642.73892639515,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.5507072377636327,
+          "episodes10": 2,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9474260679079957,
+          "topEpisodeDepthsPct": [
+            0.5507316027999896,
+            0.11282968181764151,
+            0.0947434580695185,
+            0.09202253757028107,
+            0.07316932620355358
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.0025,
+      "metrics": {
+        "finalEquity": 17107.369877742443,
+        "totalReturnPct": 0.7107369877742443,
+        "maxDrawdownPct": 0.32384402645832994,
+        "profitFactor": 1.168496841491807,
+        "expectancyR": 0.1999452735576427,
+        "closedTrades": 1326,
+        "totalFees": 3450.11016964527,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.32384402645832994,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 0,
+          "longestUnderwaterDays": 674,
+          "shareDaysUnderwaterPct": 0.9419496166484118,
+          "topEpisodeDepthsPct": [
+            0.32386245308403755,
+            0.05750947144332677,
+            0.048410248806365165,
+            0.04692330619693536,
+            0.03690809932225373
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.001,
+      "metrics": {
+        "finalEquity": 12757.747730978808,
+        "totalReturnPct": 0.27577477309788084,
+        "maxDrawdownPct": 0.14308297360412472,
+        "profitFactor": 1.1992415277645752,
+        "expectancyR": 0.1999452735576427,
+        "closedTrades": 1326,
+        "totalFees": 1136.2734931728028,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.14308297360412472,
+          "episodes10": 1,
+          "episodes20": 0,
+          "episodes30": 0,
+          "episodes50": 0,
+          "longestUnderwaterDays": 617,
+          "shareDaysUnderwaterPct": 0.9288061336254108,
+          "topEpisodeDepthsPct": [
+            0.14309234313322033,
+            0.023265604921136822,
+            0.019618504684651494,
+            0.018991542575130797,
+            0.014841263382691147
+          ]
+        }
+      }
+    }
+  ],
+  "caps": [
+    {
+      "riskPct": 0.01,
+      "maxOpenRiskPct": 0.01,
+      "metrics": {
+        "finalEquity": 21344.720566373868,
+        "totalReturnPct": 1.1344720566373867,
+        "maxDrawdownPct": 0.47138153075289946,
+        "profitFactor": 1.1428613556709686,
+        "expectancyR": 0.16581738675166752,
+        "closedTrades": 608,
+        "totalFees": 6616.347828584674,
+        "skippedByRiskCap": 718,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.47138153075289946,
+          "episodes10": 2,
+          "episodes20": 2,
+          "episodes30": 1,
+          "episodes50": 0,
+          "longestUnderwaterDays": 599,
+          "shareDaysUnderwaterPct": 0.9507119386637459,
+          "topEpisodeDepthsPct": [
+            0.47138153075289857,
+            0.29507196616369735,
+            0.095878688274082,
+            0.07314860527259988,
+            0.05331799494912605
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.01,
+      "maxOpenRiskPct": 0.02,
+      "metrics": {
+        "finalEquity": 6861.120431203394,
+        "totalReturnPct": -0.3138879568796606,
+        "maxDrawdownPct": 0.7750182289483458,
+        "profitFactor": 0.9576117431745098,
+        "expectancyR": -0.005693045165952176,
+        "closedTrades": 827,
+        "totalFees": 5878.1450864593035,
+        "skippedByRiskCap": 499,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.7750182289483458,
+          "episodes10": 3,
+          "episodes20": 3,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 612,
+          "shareDaysUnderwaterPct": 0.9550930996714129,
+          "topEpisodeDepthsPct": [
+            0.7749642611551588,
+            0.2402535362380174,
+            0.21281094947468715,
+            0.08429049343895913,
+            0.04285085850042586
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.01,
+      "maxOpenRiskPct": 0.03,
+      "metrics": {
+        "finalEquity": 12400.216041616832,
+        "totalReturnPct": 0.24002160416168317,
+        "maxDrawdownPct": 0.6679580226837751,
+        "profitFactor": 1.0212145188934776,
+        "expectancyR": 0.06988373046684392,
+        "closedTrades": 1012,
+        "totalFees": 9127.8988231308,
+        "skippedByRiskCap": 314,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.6679580226837751,
+          "episodes10": 4,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 735,
+          "shareDaysUnderwaterPct": 0.9561883899233297,
+          "topEpisodeDepthsPct": [
+            0.668006003178369,
+            0.1676872001174051,
+            0.15279076279010792,
+            0.10115481532921727,
+            0.06882826809940538
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.005,
+      "maxOpenRiskPct": 0.01,
+      "metrics": {
+        "finalEquity": 8971.76561228429,
+        "totalReturnPct": -0.10282343877157109,
+        "maxDrawdownPct": 0.5074093687917247,
+        "profitFactor": 0.972997575305253,
+        "expectancyR": -0.005693045165952158,
+        "closedTrades": 827,
+        "totalFees": 3078.455859605115,
+        "skippedByRiskCap": 499,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.5074093687917247,
+          "episodes10": 3,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 612,
+          "shareDaysUnderwaterPct": 0.9529025191675794,
+          "topEpisodeDepthsPct": [
+            0.5073505999161586,
+            0.1253652016657421,
+            0.10983558925901402,
+            0.04287015387116821,
+            0.031956139934117035
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.005,
+      "maxOpenRiskPct": 0.02,
+      "metrics": {
+        "finalEquity": 12523.973838979982,
+        "totalReturnPct": 0.2523973838979982,
+        "maxDrawdownPct": 0.47252794819473987,
+        "profitFactor": 1.0412312167074795,
+        "expectancyR": 0.06930062097553039,
+        "closedTrades": 1113,
+        "totalFees": 4968.55873118607,
+        "skippedByRiskCap": 213,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.47252794819473987,
+          "episodes10": 2,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 0,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9397590361445783,
+          "topEpisodeDepthsPct": [
+            0.4725564087283463,
+            0.10318101640400673,
+            0.09202253757028091,
+            0.0743473471558541,
+            0.047184042468735116
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.005,
+      "maxOpenRiskPct": 0.03,
+      "metrics": {
+        "finalEquity": 15382.268567859668,
+        "totalReturnPct": 0.5382268567859668,
+        "maxDrawdownPct": 0.5066750239513705,
+        "profitFactor": 1.071657555927707,
+        "expectancyR": 0.11255798333326006,
+        "closedTrades": 1217,
+        "totalFees": 6082.875388836513,
+        "skippedByRiskCap": 109,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.5066750239513705,
+          "episodes10": 2,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9496166484118291,
+          "topEpisodeDepthsPct": [
+            0.5067017768438863,
+            0.11282968181764154,
+            0.09474345806951821,
+            0.0920225375702806,
+            0.05855904336348008
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.0025,
+      "maxOpenRiskPct": 0.01,
+      "metrics": {
+        "finalEquity": 11780.373668971208,
+        "totalReturnPct": 0.17803736689712077,
+        "maxDrawdownPct": 0.27470788724067735,
+        "profitFactor": 1.061410656675618,
+        "expectancyR": 0.0754414538147911,
+        "closedTrades": 1119,
+        "totalFees": 2372.2170108336645,
+        "skippedByRiskCap": 207,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.27470788724067735,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 0,
+          "episodes50": 0,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9375684556407448,
+          "topEpisodeDepthsPct": [
+            0.2747276027425063,
+            0.052465788587910275,
+            0.046923306196935057,
+            0.03779463572525051,
+            0.023790200548741158
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.0025,
+      "maxOpenRiskPct": 0.02,
+      "metrics": {
+        "finalEquity": 15366.410405064953,
+        "totalReturnPct": 0.5366410405064953,
+        "maxDrawdownPct": 0.31007281986367463,
+        "profitFactor": 1.1390111560289735,
+        "expectancyR": 0.16892702070596488,
+        "closedTrades": 1265,
+        "totalFees": 3157.7864616433562,
+        "skippedByRiskCap": 61,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.31007281986367463,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 0,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9452354874041621,
+          "topEpisodeDepthsPct": [
+            0.3100916217827761,
+            0.05750947144332765,
+            0.048410248806365165,
+            0.04692330619693535,
+            0.034273163964509884
+          ]
+        }
+      }
+    },
+    {
+      "riskPct": 0.0025,
+      "maxOpenRiskPct": 0.03,
+      "metrics": {
+        "finalEquity": 17250.668546042813,
+        "totalReturnPct": 0.7250668546042812,
+        "maxDrawdownPct": 0.32008212014126175,
+        "profitFactor": 1.1725268062485843,
+        "expectancyR": 0.2044251535855371,
+        "closedTrades": 1313,
+        "totalFees": 3443.0146995884966,
+        "skippedByRiskCap": 13,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.32008212014126175,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 0,
+          "longestUnderwaterDays": 674,
+          "shareDaysUnderwaterPct": 0.9419496166484118,
+          "topEpisodeDepthsPct": [
+            0.3201006492865703,
+            0.05750947144332738,
+            0.048410248806365165,
+            0.04692330619693528,
+            0.03690809932225373
+          ]
+        }
+      }
+    }
+  ],
+  "breakers": [
+    {
+      "label": "sin breaker",
+      "riskPct": 0.01,
+      "metrics": {
+        "finalEquity": 29579.29078319656,
+        "totalReturnPct": 1.9579290783196561,
+        "maxDrawdownPct": 0.8114630773612626,
+        "profitFactor": 1.074488856533837,
+        "expectancyR": 0.19994527355764274,
+        "closedTrades": 1326,
+        "totalFees": 20802.379146207983,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.8114630773612626,
+          "episodes10": 6,
+          "episodes20": 2,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9474260679079957,
+          "topEpisodeDepthsPct": [
+            0.8114833221975556,
+            0.21688253512580924,
+            0.18149163515421926,
+            0.1769555301098919,
+            0.14377599661436918
+          ]
+        }
+      }
+    },
+    {
+      "label": "diario -3%",
+      "riskPct": 0.01,
+      "dailyLossLimitPct": 0.03,
+      "metrics": {
+        "finalEquity": 38717.02171710619,
+        "totalReturnPct": 2.871702171710619,
+        "maxDrawdownPct": 0.7712486324899556,
+        "profitFactor": 1.0964186115039516,
+        "expectancyR": 0.2304621489213304,
+        "closedTrades": 1252,
+        "totalFees": 23822.096774231573,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 74,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.7712486324899556,
+          "episodes10": 6,
+          "episodes20": 2,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9463307776560789,
+          "topEpisodeDepthsPct": [
+            0.771273195498209,
+            0.24960156224049992,
+            0.17277413490535007,
+            0.16804873372161827,
+            0.12746573381278942
+          ]
+        }
+      }
+    },
+    {
+      "label": "semanal -8%",
+      "riskPct": 0.01,
+      "weeklyLossLimitPct": 0.08,
+      "metrics": {
+        "finalEquity": 21283.28186470371,
+        "totalReturnPct": 1.128328186470371,
+        "maxDrawdownPct": 0.8100596213252695,
+        "profitFactor": 1.0734798921647248,
+        "expectancyR": 0.1538401771791196,
+        "closedTrades": 1229,
+        "totalFees": 12131.711959819622,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 97,
+        "dd": {
+          "maxDrawdownPct": 0.8100596213252695,
+          "episodes10": 6,
+          "episodes20": 2,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9474260679079957,
+          "topEpisodeDepthsPct": [
+            0.8100800168627469,
+            0.20826636465563345,
+            0.1769555301098914,
+            0.17277413490535004,
+            0.14377599661436943
+          ]
+        }
+      }
+    },
+    {
+      "label": "diario -3% + semanal -8%",
+      "riskPct": 0.01,
+      "dailyLossLimitPct": 0.03,
+      "weeklyLossLimitPct": 0.08,
+      "metrics": {
+        "finalEquity": 25358.954774870224,
+        "totalReturnPct": 1.5358954774870224,
+        "maxDrawdownPct": 0.7732731327347143,
+        "profitFactor": 1.089024529105051,
+        "expectancyR": 0.17338143688468177,
+        "closedTrades": 1178,
+        "totalFees": 13773.873373864863,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 66,
+        "skippedByWeeklyStop": 82,
+        "dd": {
+          "maxDrawdownPct": 0.7732731327347143,
+          "episodes10": 6,
+          "episodes20": 2,
+          "episodes30": 1,
+          "episodes50": 1,
+          "longestUnderwaterDays": 686,
+          "shareDaysUnderwaterPct": 0.9474260679079957,
+          "topEpisodeDepthsPct": [
+            0.7732974783549071,
+            0.2413453795472327,
+            0.17277413490535004,
+            0.1680487337216186,
+            0.12746573381278942
+          ]
+        }
+      }
+    },
+    {
+      "label": "sin breaker",
+      "riskPct": 0.0025,
+      "metrics": {
+        "finalEquity": 17107.369877742443,
+        "totalReturnPct": 0.7107369877742443,
+        "maxDrawdownPct": 0.32384402645832994,
+        "profitFactor": 1.168496841491807,
+        "expectancyR": 0.1999452735576427,
+        "closedTrades": 1326,
+        "totalFees": 3450.11016964527,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.32384402645832994,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 0,
+          "longestUnderwaterDays": 674,
+          "shareDaysUnderwaterPct": 0.9419496166484118,
+          "topEpisodeDepthsPct": [
+            0.32386245308403755,
+            0.05750947144332677,
+            0.048410248806365165,
+            0.04692330619693536,
+            0.03690809932225373
+          ]
+        }
+      }
+    },
+    {
+      "label": "diario -1%",
+      "riskPct": 0.0025,
+      "dailyLossLimitPct": 0.01,
+      "metrics": {
+        "finalEquity": 18023.260854795157,
+        "totalReturnPct": 0.8023260854795157,
+        "maxDrawdownPct": 0.29842146550551035,
+        "profitFactor": 1.1891619390770005,
+        "expectancyR": 0.22155549796347768,
+        "closedTrades": 1291,
+        "totalFees": 3508.4124776932485,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 35,
+        "skippedByWeeklyStop": 0,
+        "dd": {
+          "maxDrawdownPct": 0.29842146550551035,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 0,
+          "episodes50": 0,
+          "longestUnderwaterDays": 566,
+          "shareDaysUnderwaterPct": 0.9266155531215772,
+          "topEpisodeDepthsPct": [
+            0.2984405849477199,
+            0.06758976287957437,
+            0.049568553008114746,
+            0.046923306196934994,
+            0.04589608673907608
+          ]
+        }
+      }
+    },
+    {
+      "label": "semanal -3%",
+      "riskPct": 0.0025,
+      "weeklyLossLimitPct": 0.03,
+      "metrics": {
+        "finalEquity": 17770.499027233836,
+        "totalReturnPct": 0.7770499027233836,
+        "maxDrawdownPct": 0.31992372261750135,
+        "profitFactor": 1.1881710294221044,
+        "expectancyR": 0.2184668026653801,
+        "closedTrades": 1283,
+        "totalFees": 3383.0527924145395,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 0,
+        "skippedByWeeklyStop": 43,
+        "dd": {
+          "maxDrawdownPct": 0.31992372261750135,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 1,
+          "episodes50": 0,
+          "longestUnderwaterDays": 617,
+          "shareDaysUnderwaterPct": 0.9288061336254108,
+          "topEpisodeDepthsPct": [
+            0.3199422560794635,
+            0.0575094714433268,
+            0.048410248806365165,
+            0.04692330619693535,
+            0.03690809932225346
+          ]
+        }
+      }
+    },
+    {
+      "label": "diario -1% + semanal -3%",
+      "riskPct": 0.0025,
+      "dailyLossLimitPct": 0.01,
+      "weeklyLossLimitPct": 0.03,
+      "metrics": {
+        "finalEquity": 18438.751558543736,
+        "totalReturnPct": 0.8438751558543736,
+        "maxDrawdownPct": 0.29990964194365693,
+        "profitFactor": 1.2041696710924665,
+        "expectancyR": 0.2351984963104847,
+        "closedTrades": 1254,
+        "totalFees": 3414.6641716412096,
+        "skippedByRiskCap": 0,
+        "skippedByMaxPositions": 0,
+        "skippedByDailyStop": 35,
+        "skippedByWeeklyStop": 37,
+        "dd": {
+          "maxDrawdownPct": 0.29990964194365693,
+          "episodes10": 1,
+          "episodes20": 1,
+          "episodes30": 0,
+          "episodes50": 0,
+          "longestUnderwaterDays": 489,
+          "shareDaysUnderwaterPct": 0.9211391018619934,
+          "topEpisodeDepthsPct": [
+            0.2999287208300311,
+            0.06758976287957437,
+            0.06354193595315813,
+            0.050290381455894324,
+            0.049568553008114816
+          ]
+        }
+      }
+    }
+  ],
+  "monteCarlo": [
+    {
+      "riskPct": 0.01,
+      "paths": 2000,
+      "blockSize": 50,
+      "tradesPerYear": 530,
+      "maxDdMedianPct": 0.5127842949718152,
+      "maxDdP90Pct": 0.7052380131662953,
+      "maxDdP95Pct": 0.7484254811152872,
+      "maxDdP99Pct": 0.8227856494602922,
+      "hit10Pct": 1,
+      "hit20Pct": 0.9995,
+      "hit30Pct": 0.964,
+      "hit50Pct": 0.5405,
+      "finalMedianPct": 1.0649971768850857,
+      "finalNegativePct": 0.245
+    },
+    {
+      "riskPct": 0.005,
+      "paths": 2000,
+      "blockSize": 50,
+      "tradesPerYear": 530,
+      "maxDdMedianPct": 0.2950700123092605,
+      "maxDdP90Pct": 0.4478068087618028,
+      "maxDdP95Pct": 0.4979576481215829,
+      "maxDdP99Pct": 0.5988206635220722,
+      "hit10Pct": 1,
+      "hit20Pct": 0.864,
+      "hit30Pct": 0.485,
+      "hit50Pct": 0.0495,
+      "finalMedianPct": 0.5339523568979869,
+      "finalNegativePct": 0.195
+    },
+    {
+      "riskPct": 0.0025,
+      "paths": 2000,
+      "blockSize": 50,
+      "tradesPerYear": 530,
+      "maxDdMedianPct": 0.1601957662937842,
+      "maxDdP90Pct": 0.2542903252664725,
+      "maxDdP95Pct": 0.2849707287143128,
+      "maxDdP99Pct": 0.3401513887326783,
+      "hit10Pct": 0.912,
+      "hit20Pct": 0.2785,
+      "hit30Pct": 0.034,
+      "hit50Pct": 0,
+      "finalMedianPct": 0.24771769525995424,
+      "finalNegativePct": 0.186
+    },
+    {
+      "riskPct": 0.001,
+      "paths": 2000,
+      "blockSize": 50,
+      "tradesPerYear": 530,
+      "maxDdMedianPct": 0.06514527103141744,
+      "maxDdP90Pct": 0.10972243468897923,
+      "maxDdP95Pct": 0.12559597188138774,
+      "maxDdP99Pct": 0.1587013634786835,
+      "hit10Pct": 0.1555,
+      "hit20Pct": 0.001,
+      "hit30Pct": 0,
+      "hit50Pct": 0,
+      "finalMedianPct": 0.09973400666804655,
+      "finalNegativePct": 0.1815
+    }
+  ]
+}

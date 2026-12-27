@@ -38,6 +38,8 @@
   .card.regime { border-left:3px solid #4f9d7a; }
   .card.ultra .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .card.ultra { border-left:3px solid #6c8cbf; }
+  .card.risk .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .card.risk { border-left:3px solid #b23a2a; }
   .metric { border-top:1px solid #e4dccd; padding-top:8px; }
   .ml { font-family:var(--mono); font-size:9px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
   .mv { font-family:var(--mono); font-size:14px; margin-top:3px; font-variant-numeric:tabular-nums; }
@@ -59,7 +61,17 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card ultra" href="experiments/2026-12-27-lhs18-full-30m-ultra/index.html">
+    <a class="card risk" href="experiments/2026-12-27-riesgo-drawdown-lhs18-ultra3x/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Riesgo</span><span class="tag">Drawdown</span><span class="tag">Monte Carlo</span><span class="tag">30 meses</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Riesgo y drawdown: cuánto aguanta la cuenta</h2>
+      <p class="desc">Mismas señales de lhs-18 + ultra 3× cambiando riesgo por trade (1 % → 0,10 %), tope de riesgo abierto y circuit breakers; Monte Carlo por bloques para estimar frecuencia de rachas en un año. Con 1 % hay 54 % de tocar -50 % en un año; con 0,25 % baja a 0 %.</p>
+      <div class="metrics"><div class="m"><div class="ml">1 % · DD mediano</div><div class="mv">51.3%</div></div><div class="m"><div class="ml">1 % · P(toca -50 %)</div><div class="mv">54.0%</div></div><div class="m"><div class="ml">0,25 % · DD mediano</div><div class="mv">16.0%</div></div><div class="m"><div class="ml">0,25 % · P(toca -20 %)</div><div class="mv">27.9%</div></div><div class="m"><div class="ml">0,10 % · DD mediano</div><div class="mv">6.5%</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card ultra" href="experiments/2026-12-27-lhs18-full-30m-ultra/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
         <div class="badges"><span class="tag">30 meses</span><span class="tag">lhs-18</span><span class="tag">Ultra 3× / 10×</span><span class="tag">Comisiones reales</span><span class="tag hot">Vigente</span></div>
@@ -151,7 +163,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T15:27:48.653Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T15:40:17.652Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
