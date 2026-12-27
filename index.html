@@ -32,6 +32,8 @@
   .desc { color:#3f4943; font-size:14px; margin:0 0 14px; max-width:780px; }
   .metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-top:auto; }
   .card:not(.lhs) .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .card.validation .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .card.validation { border-left:3px solid #b8791f; }
   .metric { border-top:1px solid #e4dccd; padding-top:8px; }
   .ml { font-family:var(--mono); font-size:9px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
   .mv { font-family:var(--mono); font-size:14px; margin-top:3px; font-variant-numeric:tabular-nums; }
@@ -53,10 +55,20 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 60.046.691 velas · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card lhs" href="experiments/2026-12-26-lhs-12m-sin-seguir-comisiones/index.html">
+    <a class="card validation" href="experiments/2026-12-27-validacion-lhs-06-18/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Validación</span><span class="tag">12 meses</span><span class="tag">Sin Seguir</span><span class="tag">Comisiones reales</span></div>
+      </div>
+      <h2>Validación LHS: trimestres y estrés de costos</h2>
+      <p class="desc">Examen de resistencia de lhs-06, lhs-18 y control: 4 trimestres, concentración por símbolo, lado y 9 escenarios de costos (fees +20%/+50%, slippage, funding). Ambos candidatos quedan frágiles: 2/4 trimestres positivos.</p>
+      <div class="metrics"><div class="m"><div class="ml">lhs-06</div><div class="mv">frágil · 2/4 trim.</div></div><div class="m"><div class="ml">lhs-18</div><div class="mv">frágil · 2/4 trim.</div></div><div class="m"><div class="ml">Control</div><div class="mv">descartado · 2/4 trim.</div></div><div class="m"><div class="ml">E[neto] moderado</div><div class="mv">+0.021 R / +0.056 R</div></div><div class="m"><div class="ml">Balance moderado</div><div class="mv">$8,730 / $8,080</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card lhs" href="experiments/2026-12-26-lhs-12m-sin-seguir-comisiones/index.html">
       <div class="card-top">
         <div class="date">2026-12-26</div>
-        <div class="badges"><span class="tag">12 meses</span><span class="tag">Sin Seguir</span><span class="tag">Comisiones reales</span><span class="tag">LHS</span><span class="tag hot">Vigente</span></div>
+        <div class="badges"><span class="tag">12 meses</span><span class="tag">Sin Seguir</span><span class="tag">Comisiones reales</span><span class="tag">LHS</span></div>
       </div>
       <h2>Hipercubo latino: 36 combinaciones + control</h2>
       <p class="desc">Exploración estratificada de magnitud de pendiente, persistencia, frescura, RR mínimo y política de BE. Cada muestra es un replay completo con cuenta simulada neta de comisiones.</p>
@@ -105,7 +117,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-26T20:27:26.437Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T00:10:57.438Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
