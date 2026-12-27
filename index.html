@@ -65,13 +65,23 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card lhs" href="experiments/2026-12-27-lhs-dinamica-corregida/index.html">
+    <a class="card risk" href="experiments/2026-12-27-reevaluacion-lhs-03/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Re-evaluación</span><span class="tag">lhs-03</span><span class="tag">Candidato selectivo</span><span class="tag">Riesgo</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Re-evaluación de lhs-03: candidato selectivo (sin la regla de las 100 ops)</h2>
+      <p class="desc">Se quitó el mínimo de operaciones cerradas por trimestre del tamiz. lhs-03 pasa a candidato: gana en 18m previos (+49,5 %) y 12m actuales (+23,8 %), bootstrap P(E[R]≤0)=1,7 %, 0 % de tocar -50 % en un año al 1 % compuesto; su riesgo real es depender de pocos ganadores (sin los 10 mejores trades el edge se vuelve negativo).</p>
+      <div class="metrics"><div class="m"><div class="ml">30 meses base</div><div class="mv">$18,516 · +85.2% · DD 41.5%</div></div><div class="m"><div class="ml">18m previos</div><div class="mv">+49.5% · E 0.374 R</div></div><div class="m"><div class="ml">12m actuales</div><div class="mv">+23.8% · E 0.241 R</div></div><div class="m"><div class="ml">Bootstrap P(E[R]≤0)</div><div class="mv">1.7%</div></div><div class="m"><div class="ml">1 % · MC P(-50 % anual)</div><div class="mv">0.0%</div></div><div class="m"><div class="ml">Sin los 10 mejores trades</div><div class="mv">-0.039 R</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card lhs" href="experiments/2026-12-27-lhs-dinamica-corregida/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
         <div class="badges"><span class="tag">LHS</span><span class="tag">Dinámica corregida</span><span class="tag">Ultra 3×</span><span class="tag">30 meses</span><span class="tag hot">Vigente</span></div>
       </div>
       <h2>LHS sobre la cascada dinámica corregida: aparece lhs-03</h2>
-      <p class="desc">36 combinaciones + control sobre la dinámica corregida con ultra 3×, mismo diseño y semilla del LHS original. El mejor con volumen es lhs-03 (θ=2,958 %, k=3, BE actual, RR≥3,354): +0,307 R, $18.516 (+85,2 %), DD 41,5 %, 3/4 trimestres; veredicto frágil por frecuencia (259 ops).</p>
+      <p class="desc">36 combinaciones + control sobre la dinámica corregida con ultra 3×, mismo diseño y semilla del LHS original. El mejor con volumen es lhs-03 (θ=2,958 %, k=3, BE actual, RR≥3,354): +0,307 R, $18.516 (+85,2 %), DD 41,5 %, 3/4 trimestres; candidato tras quitar la regla de operaciones mínimas.</p>
       <div class="metrics"><div class="m"><div class="ml">lhs-03 · E[R]</div><div class="mv">+0.307 R · $18,516</div></div><div class="m"><div class="ml">lhs-03 · retorno / DD</div><div class="mv">85.2% · 41.5%</div></div><div class="m"><div class="ml">lhs-03 · señales / ops</div><div class="mv">485 / 259</div></div><div class="m"><div class="ml">lhs-18 dinámica · E[R]</div><div class="mv">+0.072 R · $5,342</div></div><div class="m"><div class="ml">Control dinámica · E[R]</div><div class="mv">-0.019 R · $735</div></div></div>
       <div class="open">Abrir experimento <span>→</span></div>
     </a>
@@ -217,7 +227,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T22:14:15.231Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T22:31:47.770Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>

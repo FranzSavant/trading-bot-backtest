@@ -1,0 +1,200 @@
+{
+  "full": {
+    "base": {
+      "finalEquity": 18516,
+      "ret": 85.2,
+      "dd": 41.5,
+      "e": 0.307,
+      "closed": 259,
+      "fees": 2537,
+      "pf": 1.55
+    },
+    "moderado": {
+      "finalEquity": 16861,
+      "ret": 68.6,
+      "dd": 44.9,
+      "e": 0.27,
+      "closed": 259,
+      "fees": 2911,
+      "pf": 1.43
+    },
+    "duro": {
+      "finalEquity": 14710,
+      "ret": 47.1,
+      "dd": 49.6,
+      "e": 0.215,
+      "closed": 259,
+      "fees": 3412,
+      "pf": 1.28
+    }
+  },
+  "prev18m": {
+    "base": {
+      "finalEquity": 14953,
+      "ret": 49.5,
+      "dd": 21,
+      "e": 0.374,
+      "closed": 129,
+      "fees": 1164,
+      "pf": 1.63
+    },
+    "moderado": {
+      "finalEquity": 14353,
+      "ret": 43.5,
+      "dd": 22.3,
+      "e": 0.342,
+      "closed": 129,
+      "fees": 1368,
+      "pf": 1.53
+    },
+    "duro": {
+      "finalEquity": 13521,
+      "ret": 35.2,
+      "dd": 24.1,
+      "e": 0.295,
+      "closed": 129,
+      "fees": 1660,
+      "pf": 1.4
+    }
+  },
+  "current12m": {
+    "base": {
+      "finalEquity": 12383,
+      "ret": 23.8,
+      "dd": 33.2,
+      "e": 0.241,
+      "closed": 130,
+      "fees": 919,
+      "pf": 1.46
+    },
+    "moderado": {
+      "finalEquity": 11748,
+      "ret": 17.5,
+      "dd": 35.6,
+      "e": 0.198,
+      "closed": 130,
+      "fees": 1075,
+      "pf": 1.32
+    },
+    "duro": {
+      "finalEquity": 10879,
+      "ret": 8.8,
+      "dd": 38.9,
+      "e": 0.137,
+      "closed": 130,
+      "fees": 1296,
+      "pf": 1.15
+    }
+  },
+  "trades": {
+    "count": 259,
+    "meanR": 0.307,
+    "medianR": -0.08233094352945854
+  },
+  "dropBestTrades": [
+    {
+      "drop": 5,
+      "meanR": 0.125,
+      "sumR": 31.8
+    },
+    {
+      "drop": 10,
+      "meanR": -0.039,
+      "sumR": -9.7
+    },
+    {
+      "drop": 20,
+      "meanR": -0.336,
+      "sumR": -80.2
+    }
+  ],
+  "bootstrapMeanR": {
+    "p05": 0.069,
+    "p50": 0.304,
+    "p95": 0.566,
+    "pNeg": 0.017
+  },
+  "blockBootstrapAnnual": [
+    {
+      "risk": 0.0025,
+      "medianRet": 7,
+      "p10Ret": -4.6,
+      "p90Ret": 23.1,
+      "medianDD": 4.7,
+      "p99DD": 11.7,
+      "hit50": 0,
+      "negYear": 0.238
+    },
+    {
+      "risk": 0.01,
+      "medianRet": 28.1,
+      "p10Ret": -18,
+      "p90Ret": 121.4,
+      "medianDD": 17.5,
+      "p99DD": 39.5,
+      "hit50": 0,
+      "negYear": 0.2533
+    }
+  ],
+  "symbols": {
+    "withTrades": 189,
+    "profitable": 25,
+    "top5Share": 0.309,
+    "top5": [
+      {
+        "symbol": "YFIUSDT",
+        "pnl": 1491,
+        "trades": 3
+      },
+      {
+        "symbol": "BTCUSDT",
+        "pnl": 1467,
+        "trades": 1
+      },
+      {
+        "symbol": "BSVUSDT",
+        "pnl": 1428,
+        "trades": 4
+      },
+      {
+        "symbol": "ARCUSDT",
+        "pnl": 1398,
+        "trades": 1
+      },
+      {
+        "symbol": "4USDT",
+        "pnl": 1321,
+        "trades": 1
+      }
+    ]
+  },
+  "excludingTop5Symbols": {
+    "base": {
+      "finalEquity": 11943,
+      "ret": 19.4,
+      "dd": 48.4,
+      "e": 0.125,
+      "closed": 249,
+      "fees": 1831,
+      "pf": 1.17
+    },
+    "moderado": {
+      "finalEquity": 10921,
+      "ret": 9.2,
+      "dd": 51.6,
+      "e": 0.088,
+      "closed": 249,
+      "fees": 2111,
+      "pf": 1.08
+    },
+    "duro": {
+      "finalEquity": 9584,
+      "ret": -4.2,
+      "dd": 56.1,
+      "e": 0.034,
+      "closed": 249,
+      "fees": 2489,
+      "pf": 0.97
+    }
+  }
+}

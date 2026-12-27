@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T22:13:46.267Z",
+    "generatedAt": "2026-12-27T22:29:34.669Z",
     "root": "C:\\Users\\usuario\\Desktop\\trading-backtest",
     "lhsRun": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261227T130000Z-lhs-dynamic",
     "snapshotId": "manual-20261226T152957Z",
@@ -1462,12 +1462,10 @@
         "top5Share": 0.3093120467019143,
         "basePositive": true,
         "moderadoPositive": true,
-        "quarterlyPass": false,
+        "quarterlyPass": true,
         "concentrationPass": true,
-        "verdict": "frágil",
-        "reasons": [
-          "trimestre con solo 31 operaciones cerradas"
-        ]
+        "verdict": "candidato",
+        "reasons": []
       }
     },
     {
@@ -4133,7 +4131,6 @@
         "verdict": "frágil",
         "reasons": [
           "solo 2/4 trimestres positivos",
-          "trimestre con solo 3 operaciones cerradas",
           "top 5 símbolos concentran 100% del P&L positivo"
         ]
       }
@@ -5383,7 +5380,6 @@
         "verdict": "frágil",
         "reasons": [
           "solo 1/4 trimestres positivos",
-          "trimestre con solo 2 operaciones cerradas",
           "top 5 símbolos concentran 100% del P&L positivo"
         ]
       }
