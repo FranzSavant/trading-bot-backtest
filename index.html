@@ -42,6 +42,8 @@
   .card.risk { border-left:3px solid #b23a2a; }
   .card.cascade .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .card.cascade { border-left:3px solid #7a5f9d; }
+  .card.dynamic .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .card.dynamic { border-left:3px solid #2f7d8c; }
   .metric { border-top:1px solid #e4dccd; padding-top:8px; }
   .ml { font-family:var(--mono); font-size:9px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
   .mv { font-family:var(--mono); font-size:14px; margin-top:3px; font-variant-numeric:tabular-nums; }
@@ -63,7 +65,17 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card cascade" href="experiments/2026-12-27-cascada-estatica-anclas/index.html">
+    <a class="card dynamic" href="experiments/2026-12-27-cascada-dinamica-anclas/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Cascada</span><span class="tag">Dinámica</span><span class="tag">30 meses</span><span class="tag">Comisiones reales</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Cascada dinámica: reanclar cada hija cuando la madre voltea</h2>
+      <p class="desc">Ultra fija; súper se reancla en cada cambio de pendiente de la ultra, macro en el de la súper, micro en el de la macro. En ultra 3× mejora la expectativa (+0,220 R) y baja el DD a 37,6 %, pero opera 4,4× menos: $14.510 y veredicto frágil (2/4). Ultra 10× descartada (−8,5 %).</p>
+      <div class="metrics"><div class="m"><div class="ml">Ultra 3× fijo</div><div class="mv">+0.200 R · $29,579</div></div><div class="m"><div class="ml">Ultra 3× dinámica</div><div class="mv">+0.220 R · $14,510</div></div><div class="m"><div class="ml">DD 3× fijo → dinámica</div><div class="mv">81.1% → 37.6%</div></div><div class="m"><div class="ml">Fees 3× fijo → dinámica</div><div class="mv">$20,802 → $2,395</div></div><div class="m"><div class="ml">Ultra 10× dinámica</div><div class="mv">-0.040 R · descartado</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card cascade" href="experiments/2026-12-27-cascada-estatica-anclas/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
         <div class="badges"><span class="tag">Cascada</span><span class="tag">Anclas</span><span class="tag">30 meses</span><span class="tag">Comisiones reales</span><span class="tag hot">Vigente</span></div>
@@ -175,7 +187,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T17:35:06.786Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T18:30:36.968Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
