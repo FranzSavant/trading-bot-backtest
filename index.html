@@ -36,6 +36,8 @@
   .card.validation { border-left:3px solid #b8791f; }
   .card.regime .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .card.regime { border-left:3px solid #4f9d7a; }
+  .card.ultra .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .card.ultra { border-left:3px solid #6c8cbf; }
   .metric { border-top:1px solid #e4dccd; padding-top:8px; }
   .ml { font-family:var(--mono); font-size:9px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
   .mv { font-family:var(--mono); font-size:14px; margin-top:3px; font-variant-numeric:tabular-nums; }
@@ -57,7 +59,17 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card regime" href="experiments/2026-12-27-18m-previos-2024-2025/index.html">
+    <a class="card ultra" href="experiments/2026-12-27-ultra-madre-marea/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Ultra</span><span class="tag">10× y 3×</span><span class="tag">Régimen</span><span class="tag">Comisiones reales</span></div>
+      </div>
+      <h2>Ultra madre marea 10× y 3×: filtro por pendiente</h2>
+      <p class="desc">Estructura ultra con la misma mecánica que la súper, filtro solo por signo de su pendiente. Mejora a lhs-18 en los dos regímenes (más expectativa, menos DD y comisiones), pero no rescata al control ni a lhs-06.</p>
+      <div class="metrics"><div class="m"><div class="ml">lhs-18 12m base</div><div class="mv">+0.111 → +0.164 R</div></div><div class="m"><div class="ml">Balance 12m</div><div class="mv">$12,777 → $16,596</div></div><div class="m"><div class="ml">DD 12m</div><div class="mv">60.5% → 52.4%</div></div><div class="m"><div class="ml">lhs-18 18m base</div><div class="mv">+0.194 → +0.227 R</div></div><div class="m"><div class="ml">Balance 18m</div><div class="mv">$15,514 → $17,700</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card regime" href="experiments/2026-12-27-18m-previos-2024-2025/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
         <div class="badges"><span class="tag">18 meses</span><span class="tag">Control + lhs-06 + lhs-18</span><span class="tag">Régimen</span><span class="tag">Comisiones reales</span></div>
@@ -129,7 +141,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T02:06:58.540Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T15:15:13.101Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
