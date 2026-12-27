@@ -65,7 +65,17 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card risk" href="experiments/2026-12-27-lhs03-ablacion-be/index.html">
+    <a class="card risk" href="experiments/2026-12-27-robustez-lhs03-parcial/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">Robustez</span><span class="tag">LHS03</span><span class="tag">BE parcial 50 %</span><span class="tag">Riesgo</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Robustez de LHS03 + BE parcial 50 %: sólido en outliers, flojo en el último año</h2>
+      <p class="desc">Doble prueba del parcial 50 %: 18m previos +86,0 % (E +0,581 R) pero 12m actuales −1,3 % (E +0,020 R; moderado −6,7 %, duro −13,9 %). Bootstrap P(E[R]≤0)=0,39 %, sin los 10 mejores trades sigue positivo (+0,087 R) y sin top 5 símbolos sigue positivo en duro; el problema es temporal, no de concentración.</p>
+      <div class="metrics"><div class="m"><div class="ml">30 meses base</div><div class="mv">+83.5% · E 0.299 R · DD 36.3%</div></div><div class="m"><div class="ml">18m previos</div><div class="mv">+86% · E 0.581 R</div></div><div class="m"><div class="ml">12m actuales</div><div class="mv">-1.3% · E 0.02 R</div></div><div class="m"><div class="ml">12m actuales duro</div><div class="mv">-13.9% · E -0.087 R</div></div><div class="m"><div class="ml">Bootstrap P(E[R]≤0)</div><div class="mv">0.39%</div></div><div class="m"><div class="ml">Sin top 5 símbolos (duro)</div><div class="mv">+8.9%</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-27-lhs03-ablacion-be/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
         <div class="badges"><span class="tag">LHS03</span><span class="tag">Ablación BE</span><span class="tag">30 meses</span><span class="tag">Comisiones reales</span><span class="tag hot">Vigente</span></div>
@@ -237,7 +247,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T23:18:21.483Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T23:28:22.602Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>

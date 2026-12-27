@@ -1,0 +1,227 @@
+{
+  "full": {
+    "base": {
+      "finalEquity": 18346,
+      "ret": 83.5,
+      "dd": 36.3,
+      "e": 0.299,
+      "closed": 259,
+      "wins": 53,
+      "losses": 206,
+      "fees": 2787,
+      "pf": 1.44
+    },
+    "moderado": {
+      "finalEquity": 16652,
+      "ret": 66.5,
+      "dd": 38.6,
+      "e": 0.261,
+      "closed": 259,
+      "wins": 53,
+      "losses": 206,
+      "fees": 3185,
+      "pf": 1.34
+    },
+    "duro": {
+      "finalEquity": 14479,
+      "ret": 44.8,
+      "dd": 41.8,
+      "e": 0.205,
+      "closed": 259,
+      "wins": 53,
+      "losses": 206,
+      "fees": 3715,
+      "pf": 1.23
+    }
+  },
+  "prev18m": {
+    "base": {
+      "finalEquity": 18595,
+      "ret": 86,
+      "dd": 15.9,
+      "e": 0.581,
+      "closed": 129,
+      "wins": 37,
+      "losses": 92,
+      "fees": 1104,
+      "pf": 2.07
+    },
+    "moderado": {
+      "finalEquity": 17840,
+      "ret": 78.4,
+      "dd": 16.9,
+      "e": 0.547,
+      "closed": 129,
+      "wins": 37,
+      "losses": 92,
+      "fees": 1296,
+      "pf": 1.95
+    },
+    "duro": {
+      "finalEquity": 16808,
+      "ret": 68.1,
+      "dd": 18.3,
+      "e": 0.499,
+      "closed": 129,
+      "wins": 37,
+      "losses": 92,
+      "fees": 1571,
+      "pf": 1.79
+    }
+  },
+  "current12m": {
+    "base": {
+      "finalEquity": 9866,
+      "ret": -1.3,
+      "dd": 36.3,
+      "e": 0.02,
+      "closed": 130,
+      "wins": 16,
+      "losses": 114,
+      "fees": 905,
+      "pf": 0.98
+    },
+    "moderado": {
+      "finalEquity": 9334,
+      "ret": -6.7,
+      "dd": 38.6,
+      "e": -0.024,
+      "closed": 130,
+      "wins": 16,
+      "losses": 114,
+      "fees": 1059,
+      "pf": 0.89
+    },
+    "duro": {
+      "finalEquity": 8615,
+      "ret": -13.9,
+      "dd": 41.8,
+      "e": -0.087,
+      "closed": 130,
+      "wins": 16,
+      "losses": 114,
+      "fees": 1276,
+      "pf": 0.79
+    }
+  },
+  "trades": {
+    "count": 259,
+    "partials": 168,
+    "partialFinalTP": 53,
+    "partialFinalSL": 115,
+    "meanR": 0.299,
+    "medianR": -0.205
+  },
+  "dropBestTrades": [
+    {
+      "drop": 5,
+      "meanR": 0.184,
+      "sumR": 46.8
+    },
+    {
+      "drop": 10,
+      "meanR": 0.087,
+      "sumR": 21.8
+    },
+    {
+      "drop": 20,
+      "meanR": -0.09,
+      "sumR": -21.6
+    }
+  ],
+  "bootstrapMeanR": {
+    "p05": 0.111,
+    "p50": 0.297,
+    "p95": 0.496,
+    "pNeg": 0.0039
+  },
+  "blockBootstrapAnnual": [
+    {
+      "risk": 0.0025,
+      "medianRet": 7.2,
+      "p10Ret": -3.3,
+      "p90Ret": 20.7,
+      "medianDD": 4.5,
+      "p99DD": 11.7,
+      "hit50": 0,
+      "negYear": 0.1967
+    },
+    {
+      "risk": 0.01,
+      "medianRet": 30.3,
+      "p10Ret": -13.5,
+      "p90Ret": 108,
+      "medianDD": 16.8,
+      "p99DD": 39.3,
+      "hit50": 0,
+      "negYear": 0.2087
+    }
+  ],
+  "symbols": {
+    "withTrades": 189,
+    "profitable": 47,
+    "top5Share": 0.207,
+    "top5": [
+      {
+        "symbol": "BANKUSDT",
+        "pnl": 1186,
+        "trades": 1
+      },
+      {
+        "symbol": "EULUSDT",
+        "pnl": 1032,
+        "trades": 1
+      },
+      {
+        "symbol": "IMXUSDT",
+        "pnl": 964,
+        "trades": 2
+      },
+      {
+        "symbol": "TIAUSDT",
+        "pnl": 938,
+        "trades": 2
+      },
+      {
+        "symbol": "4USDT",
+        "pnl": 918,
+        "trades": 1
+      }
+    ]
+  },
+  "excludingTop5Symbols": {
+    "base": {
+      "finalEquity": 13752,
+      "ret": 37.5,
+      "dd": 38.8,
+      "e": 0.173,
+      "closed": 252,
+      "wins": 46,
+      "losses": 206,
+      "fees": 2295,
+      "pf": 1.23
+    },
+    "moderado": {
+      "finalEquity": 12499,
+      "ret": 25,
+      "dd": 41.4,
+      "e": 0.135,
+      "closed": 252,
+      "wins": 46,
+      "losses": 206,
+      "fees": 2632,
+      "pf": 1.15
+    },
+    "duro": {
+      "finalEquity": 10889,
+      "ret": 8.9,
+      "dd": 45.1,
+      "e": 0.079,
+      "closed": 252,
+      "wins": 46,
+      "losses": 206,
+      "fees": 3084,
+      "pf": 1.05
+    }
+  }
+}
