@@ -34,6 +34,8 @@
   .card:not(.lhs) .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .card.validation .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .card.validation { border-left:3px solid #b8791f; }
+  .card.regime .metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .card.regime { border-left:3px solid #4f9d7a; }
   .metric { border-top:1px solid #e4dccd; padding-top:8px; }
   .ml { font-family:var(--mono); font-size:9px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
   .mv { font-family:var(--mono); font-size:14px; margin-top:3px; font-variant-numeric:tabular-nums; }
@@ -52,10 +54,20 @@
     <p class="kicker">Atlas · Trading Bot · Manual Chart M5</p>
     <h1>Historial de experimentos</h1>
     <p class="lede">Todas las pruebas que fuimos haciendo, cada una con su página y sus datos descargables. Nada se sobrescribe: las corridas anteriores quedan como historial y esta home es el punto de entrada.</p>
-    <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 60.046.691 velas · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
+    <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card validation" href="experiments/2026-12-27-validacion-lhs-06-18/index.html">
+    <a class="card regime" href="experiments/2026-12-27-18m-previos-2024-2025/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-27</div>
+        <div class="badges"><span class="tag">18 meses</span><span class="tag">Control + lhs-06 + lhs-18</span><span class="tag">Régimen</span><span class="tag">Comisiones reales</span></div>
+      </div>
+      <h2>18 meses previos (2024-2025): régimen y lado</h2>
+      <p class="desc">Misma estrategia sobre 2024-06-26 → 2025-12-26: BTC +41 % pero altcoins −76 % de mediana. lhs-18 pasa el gate (3/4 trimestres), lhs-06 y control no. Las compras despiertan solo en el tramo alcista; las ventas siguen mandando.</p>
+      <div class="metrics"><div class="m"><div class="ml">lhs-18</div><div class="mv">candidato · 3/4 trim.</div></div><div class="m"><div class="ml">lhs-18 base</div><div class="mv">+0.194 R · $15,514</div></div><div class="m"><div class="ml">lhs-18 moderado</div><div class="mv">$10,845</div></div><div class="m"><div class="ml">lhs-06 / control</div><div class="mv">descartado / descartado</div></div><div class="m"><div class="ml">BTC / alt 18m</div><div class="mv">+41 % / −76 %</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card validation" href="experiments/2026-12-27-validacion-lhs-06-18/index.html">
       <div class="card-top">
         <div class="date">2026-12-27</div>
         <div class="badges"><span class="tag">Validación</span><span class="tag">12 meses</span><span class="tag">Sin Seguir</span><span class="tag">Comisiones reales</span></div>
@@ -117,7 +129,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-27T00:10:57.438Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-27T02:06:58.540Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
