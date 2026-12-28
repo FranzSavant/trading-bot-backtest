@@ -64,8 +64,19 @@
     <p class="lede">Todas las pruebas que fuimos haciendo, cada una con su página y sus datos descargables. Nada se sobrescribe: las corridas anteriores quedan como historial y esta home es el punto de entrada.</p>
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
+  <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card risk" href="experiments/2026-12-28-habitaciones-micro-m5/index.html">
+    <a class="card risk" href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-28</div>
+        <div class="badges"><span class="tag">Walk-forward</span><span class="tag">OOS</span><span class="tag">Reglas congeladas</span><span class="tag">Veredicto</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Walk-forward con reglas congeladas: el edge frágil no resiste como regla automática</h2>
+      <p class="desc">Prueba honesta fuera de muestra: reglas anuales 2020-2026, walk-forward de N rooms (estable en 6,5-7,5 pero no supera a N=7 fijo: +75% vs +89%) y walk-forward de 36 reglas LHS (−33%/−53% OOS). Todos los M5 dependen de 2023-2026 y sobre todo de 2025; M15 sin edge. Evidencia insuficiente para capital real.</p>
+      <div class="metrics"><div class="m"><div class="ml">Veredicto</div><div class="mv">sin edge robusto validado</div></div><div class="m"><div class="ml">M5 rooms N6,5–7,5</div><div class="mv">solo régimen 2023–2026; pico en 2025</div></div><div class="m"><div class="ml">WF selección N (OOS)</div><div class="mv">+75,4 % vs N7 fijo +88,9 %</div></div><div class="m"><div class="ml">WF 36 reglas LHS (OOS)</div><div class="mv">−33,3 % / −53,5 %</div></div><div class="m"><div class="ml">M15</div><div class="mv">sin edge sostenible</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-28-habitaciones-micro-m5/index.html">
       <div class="card-top">
         <div class="date">2026-12-28</div>
         <div class="badges"><span class="tag">Micro</span><span class="tag">Habitaciones</span><span class="tag">M5</span><span class="tag">7 años</span><span class="tag hot">Vigente</span></div>
@@ -327,7 +338,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-28T11:32:52.410Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-28T12:09:41.033Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
