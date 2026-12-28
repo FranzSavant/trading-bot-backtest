@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hipercubo latino · 36 combinaciones + control</title>
+<style>
+  :root { --paper:#f4f0e8; --ink:#15211c; --muted:#6f685c; --line:#d8d1c2; --card:#fbf8f1; --good:#1f7a56; --bad:#b23a2a; --accent:#bc4e2a; --mono:ui-monospace,SFMono-Regular,"Cascadia Mono",Menlo,Consolas,monospace; --serif:Georgia,"Times New Roman",serif; --sans:"Segoe UI",system-ui,-apple-system,sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.5; }
+  main { max-width:1220px; margin:0 auto; padding:34px 20px 60px; }
+  a { color:var(--ink); }
+  .back { font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; color:var(--accent); }
+  .kicker { font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin:20px 0 8px; }
+  h1 { font-family:var(--serif); font-weight:500; font-size:clamp(34px,5vw,58px); line-height:1.03; letter-spacing:-.025em; margin:0 0 10px; }
+  .lede { font-size:17px; max-width:860px; color:#334039; margin:0; }
+  .meta { margin-top:16px; display:flex; flex-wrap:wrap; gap:8px 18px; font-family:var(--mono); font-size:11px; color:var(--muted); }
+  h2 { font-family:var(--serif); font-weight:500; font-size:clamp(24px,3vw,34px); margin:42px 0 8px; }
+  h3 { font-size:14px; text-transform:uppercase; letter-spacing:.08em; margin:24px 0 8px; }
+  .grid { display:grid; gap:12px; }
+  .kpis { grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:22px; }
+  .kpi { background:var(--card); border:1px solid var(--line); padding:14px 15px; min-height:100px; }
+  .kpi .l { font-family:var(--mono); font-size:10px; letter-spacing:.09em; text-transform:uppercase; color:var(--muted); }
+  .kpi .v { font-family:var(--serif); font-size:clamp(24px,2.8vw,34px); line-height:1.05; margin:7px 0 3px; }
+  .kpi .n { font-size:12px; color:var(--muted); }
+  .panel { background:var(--card); border:1px solid var(--line); padding:18px; margin-top:18px; }
+  .two { grid-template-columns:1.25fr .75fr; gap:18px; }
+  .scatter { width:100%; height:auto; display:block; }
+  .legend { display:flex; flex-wrap:wrap; gap:10px 16px; font-size:12px; color:var(--muted); margin-top:8px; }
+  .dot { display:inline-block; width:10px; height:10px; margin-right:5px; border-radius:50%; vertical-align:middle; }
+  .a { background:#d97757; } .f { background:#4f9d7a; } .o { background:#6c8cbf; }
+  .pos { color:var(--good); } .neg { color:var(--bad); } .muted { color:var(--muted); }
+  .box { background:var(--card); border:1px solid var(--line); padding:16px 18px; margin-top:10px; }
+  .box ul { margin:8px 0 0; padding-left:20px; }
+  .box li { margin:4px 0; font-size:14px; }
+  .filters { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:12px 0 8px; }
+  .seg { display:inline-flex; border:1px solid var(--line); background:var(--card); }
+  .seg button { border:0; background:transparent; padding:7px 11px; font:inherit; font-size:12px; cursor:pointer; color:var(--ink); }
+  .seg button[aria-pressed="true"] { background:var(--ink); color:#f2ead9; }
+  input[type=search] { background:var(--card); border:1px solid var(--line); padding:7px 10px; font:inherit; font-size:12px; min-width:200px; }
+  .count { margin-left:auto; font-family:var(--mono); font-size:11px; color:var(--muted); }
+  .table-wrap { overflow:auto; max-height:620px; border:1px solid var(--line); border-top:2px solid var(--ink); background:var(--card); }
+  table { width:100%; border-collapse:collapse; min-width:1000px; font-size:12px; }
+  th { position:sticky; top:0; background:var(--card); text-align:left; font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); font-weight:500; padding:8px 7px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  td { padding:7px; border-bottom:1px solid #e6dfd1; white-space:nowrap; }
+  th.r, td.r { text-align:right; font-variant-numeric:tabular-nums; }
+  tr:hover { background:#f2ecdf; }
+  tr.control { background:#f0e9dc; }
+  .mono { font-family:var(--mono); font-size:11px; }
+  .pill { display:inline-block; border:1px solid var(--line); padding:1px 5px; font-family:var(--mono); font-size:9px; margin-left:4px; }
+  .be { font-family:var(--mono); font-size:10px; }
+  .be.actual { color:#b23a2a; } .be.feebuffer { color:#1f7a56; } .be.off { color:#49688f; }
+  .footer { margin-top:42px; padding-top:14px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between; font-size:12px; color:var(--muted); }
+  @media (max-width:900px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .two { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../../index.html">← Todos los experimentos</a>
+  <p class="kicker">Backtest · Hipercubo latino · 12 meses sin Seguir · comisiones reales</p>
+  <h1>36 combinaciones para buscar qué sobrevive al costo</h1>
+  <p class="lede">Diseño estratificado sobre la entrada micro, el filtro de RR y la política de BE. Cada muestra es un replay completo de 12 meses y una cuenta simulada de $10.000 con riesgo 1 % y comisiones reales (maker 0,020 % / taker 0,050 %). El control es la línea base actual.</p>
+  <div class="meta">
+    <span>Ventana 2020-03-01 → 2026-12-26 (2491 días)</span>
+    <span>37 corridas = 36 LHS + control</span>
+    <span>Split temporal: test últimos 90 días</span>
+    <span>Seed 20261226 · θ ∈ [0, 0.03] · RR mínimo ∈ [3, 4.5]</span>
+    <span>Snapshot manual-20261226T152957Z</span>
+  </div>
+
+  <section class="grid kpis">
+    <div class="kpi"><div class="l">Control (línea base)</div><div class="v pos">+0.042 R</div><div class="n">$9,691 · 6636 señales · DD 83.6%</div></div>
+    <div class="kpi"><div class="l">Mejor expectativa neta LHS</div><div class="v pos">+0.709 R</div><div class="n">lhs-34 · $10,417 · 20 señales</div></div>
+    <div class="kpi"><div class="l">Mejor balance final</div><div class="v">$10,417</div><div class="n">lhs-34 · +0.709 R · DD 2.6%</div></div>
+    <div class="kpi"><div class="l">Muestras con expectativa neta &gt; 0</div><div class="v">17 / 37</div><div class="n">exploratorio: validar en test/fuera de muestra</div></div>
+  </section>
+
+  <section class="grid two">
+    <div class="panel">
+      <h3>Expectativa neta vs exigencia de pendiente (θ)</h3>
+      <svg class="scatter" viewBox="0 0 920 320" role="img" aria-label="Dispersión de expectativa neta vs magnitud mínima de pendiente">
+    <line x1="62" x2="900" y1="276.0" y2="276.0" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="280.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">-0.47R</text><line x1="62" x2="900" y1="212.5" y2="212.5" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="216.5" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">-0.18R</text><line x1="62" x2="900" y1="149.0" y2="149.0" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="153.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">+0.12R</text><line x1="62" x2="900" y1="85.5" y2="85.5" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="89.5" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">+0.41R</text><line x1="62" x2="900" y1="22.0" y2="22.0" stroke="#e6dfd1" stroke-width="1"/><text x="54" y="26.0" text-anchor="end" font-size="10" fill="#7b7466" font-family="ui-monospace,monospace">+0.71R</text>
+    <line x1="62" x2="900" y1="174.5" y2="174.5" stroke="#15211c" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="900" y="168.5" text-anchor="end" font-size="10" fill="#6f685c">0 R</text>
+    <text x="62" y="304" font-size="11" fill="#6f685c" font-family="ui-monospace,monospace">θ = 0</text>
+    <text x="900" y="304" text-anchor="end" font-size="11" fill="#6f685c" font-family="ui-monospace,monospace">θ = 0.0300</text>
+    <text x="62" y="317" font-size="10" fill="#6f685c">magnitud mínima de pendiente / hueco micro</text>
+    <circle cx="62.0" cy="165.6" r="6" fill="#777" stroke="#15211c" stroke-width="1.5"><title>control · θ=0.0000 · k=1 · w=∞ · BE partial-half · neto +0.042R · $9,691</title></circle><circle cx="616.7" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-01 · θ=0.0196 · k=2 · w=0 · BE partial-half · neto —R · $10,000</title></circle><circle cx="357.1" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-02 · θ=0.0104 · k=3 · w=0 · BE partial-half · neto —R · $10,000</title></circle><circle cx="900.0" cy="173.0" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-03 · θ=0.0296 · k=3 · w=∞ · BE partial-half · neto +0.007R · $9,452</title></circle><circle cx="404.3" cy="197.1" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-04 · θ=0.0121 · k=2 · w=1 · BE partial-half · neto -0.105R · $5,902</title></circle><circle cx="569.5" cy="178.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-05 · θ=0.0179 · k=1 · w=∞ · BE partial-half · neto -0.018R · $4,563</title></circle><circle cx="144.6" cy="173.3" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-06 · θ=0.0029 · k=3 · w=2 · BE partial-half · neto +0.006R · $6,440</title></circle><circle cx="829.2" cy="211.8" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-07 · θ=0.0271 · k=1 · w=1 · BE partial-half · neto -0.174R · $9,983</title></circle><circle cx="121.0" cy="172.1" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-08 · θ=0.0021 · k=1 · w=2 · BE partial-half · neto +0.011R · $6,491</title></circle><circle cx="545.9" cy="197.1" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-09 · θ=0.0171 · k=1 · w=1 · BE partial-half · neto -0.105R · $9,590</title></circle><circle cx="687.5" cy="174.0" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-10 · θ=0.0221 · k=1 · w=2 · BE partial-half · neto +0.002R · $9,969</title></circle><circle cx="734.8" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-11 · θ=0.0238 · k=3 · w=1 · BE partial-half · neto —R · $10,000</title></circle><circle cx="73.8" cy="173.4" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-12 · θ=0.0004 · k=1 · w=0 · BE partial-half · neto +0.005R · $7,659</title></circle><circle cx="451.5" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-13 · θ=0.0138 · k=3 · w=1 · BE partial-half · neto —R · $10,000</title></circle><circle cx="191.8" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-14 · θ=0.0046 · k=3 · w=0 · BE partial-half · neto —R · $10,000</title></circle><circle cx="593.1" cy="263.6" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-15 · θ=0.0187 · k=3 · w=2 · BE partial-half · neto -0.414R · $5,518</title></circle><circle cx="522.3" cy="276.0" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-16 · θ=0.0163 · k=1 · w=0 · BE partial-half · neto -0.472R · $9,859</title></circle><circle cx="805.6" cy="205.4" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-17 · θ=0.0262 · k=2 · w=2 · BE partial-half · neto -0.144R · $9,909</title></circle><circle cx="498.7" cy="176.1" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-18 · θ=0.0154 · k=1 · w=∞ · BE partial-half · neto -0.008R · $4,536</title></circle><circle cx="852.8" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-19 · θ=0.0279 · k=3 · w=0 · BE partial-half · neto —R · $10,000</title></circle><circle cx="333.5" cy="174.3" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-20 · θ=0.0096 · k=2 · w=1 · BE partial-half · neto +0.001R · $7,603</title></circle><circle cx="782.0" cy="157.8" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-21 · θ=0.0254 · k=2 · w=2 · BE partial-half · neto +0.078R · $10,027</title></circle><circle cx="664.0" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-22 · θ=0.0213 · k=1 · w=0 · BE partial-half · neto —R · $10,000</title></circle><circle cx="168.2" cy="167.3" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-23 · θ=0.0037 · k=2 · w=∞ · BE partial-half · neto +0.034R · $7,983</title></circle><circle cx="239.0" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-24 · θ=0.0063 · k=2 · w=0 · BE partial-half · neto —R · $10,000</title></circle><circle cx="286.3" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-25 · θ=0.0079 · k=3 · w=1 · BE partial-half · neto —R · $10,000</title></circle><circle cx="711.2" cy="174.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-26 · θ=0.0229 · k=2 · w=0 · BE partial-half · neto —R · $10,000</title></circle><circle cx="262.6" cy="170.8" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-27 · θ=0.0071 · k=2 · w=2 · BE partial-half · neto +0.017R · $7,239</title></circle><circle cx="97.4" cy="168.9" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-28 · θ=0.0013 · k=2 · w=∞ · BE partial-half · neto +0.026R · $6,446</title></circle><circle cx="427.9" cy="177.3" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-29 · θ=0.0129 · k=3 · w=2 · BE partial-half · neto -0.013R · $6,835</title></circle><circle cx="309.9" cy="173.4" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-30 · θ=0.0088 · k=2 · w=1 · BE partial-half · neto +0.005R · $7,538</title></circle><circle cx="876.4" cy="211.8" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-31 · θ=0.0288 · k=1 · w=1 · BE partial-half · neto -0.174R · $9,983</title></circle><circle cx="475.1" cy="173.6" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-32 · θ=0.0146 · k=2 · w=∞ · BE partial-half · neto +0.004R · $5,178</title></circle><circle cx="380.7" cy="165.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-33 · θ=0.0112 · k=3 · w=∞ · BE partial-half · neto +0.042R · $9,865</title></circle><circle cx="758.4" cy="22.0" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-34 · θ=0.0246 · k=1 · w=2 · BE partial-half · neto +0.709R · $10,417</title></circle><circle cx="640.4" cy="167.8" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-35 · θ=0.0204 · k=1 · w=∞ · BE partial-half · neto +0.031R · $9,183</title></circle><circle cx="215.4" cy="165.5" r="4.5" fill="#777" stroke="#fbf8f1" stroke-width="1.5"><title>lhs-36 · θ=0.0054 · k=3 · w=∞ · BE partial-half · neto +0.042R · $9,689</title></circle>
+  </svg>
+      <div class="legend"><span><i class="dot a"></i>BE actual</span><span><i class="dot f"></i>BE con colchón de comisiones</span><span><i class="dot o"></i>Sin BE</span><span>Control = punto con borde oscuro</span></div>
+    </div>
+    <div class="panel box" style="margin-top:0">
+      <h3 style="margin-top:0">Cómo se diseñó</h3>
+      <ul>
+        <li><strong>θ (magnitud):</strong> 0–0.03 en 36 estratos Latin Hypercube, derivado del p95 observado de pendiente/hueco micro.</li>
+        <li><strong>RR mínimo:</strong> 3–4.5 en 36 estratos LHS.</li>
+        <li><strong>Persistencia k:</strong> 1, 2, 3 velas seguidas a favor.</li>
+        <li><strong>Frescura w:</strong> 0, 1, 2 o ∞ velas desde el último cambio de signo.</li>
+        <li><strong>BE:</strong> actual (SL a la entrada), con colchón de comisiones (SL al precio que cubre maker+taker), o sin BE.</li>
+        <li><strong>Control:</strong> θ=0, k=1, w=∞, BE actual, RR mínimo 3,0.</li>
+        <li>Todos: 520 símbolos, 60,05M velas M5, estructura universal, ancla fija, rejilla ON, sin Seguir. Comisiones reales: maker 0.020 % + taker 0.050 %.</li>
+      </ul>
+      <p class="muted" style="font-size:12px;margin-top:10px">Train = 2401 días iniciales; Test = 90 días finales. Resultado exploratorio: el ranking no es validación out-of-sample completa todavía.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Resultados por muestra</h2>
+    <p class="sub">Ordenado por expectativa neta (R) en el período completo. Los números de cuenta ya incluyen comisiones; las señales son operaciones normales sin Seguir.</p>
+    <div class="filters">
+      <div class="seg" id="beSeg" role="group" aria-label="Filtrar por política de BE">
+        <button type="button" data-be="all" aria-pressed="true">Todas</button>
+        <button type="button" data-be="actual" aria-pressed="false">BE actual</button>
+        <button type="button" data-be="fee-buffer" aria-pressed="false">BE fee-buffer</button>
+        <button type="button" data-be="off" aria-pressed="false">Sin BE</button>
+      </div>
+      <input type="search" id="q" placeholder="Filtrar id o θ…" aria-label="Filtrar">
+      <span class="count" id="cnt">37 muestras</span>
+    </div>
+    <div class="table-wrap">
+      <table id="tbl">
+        <thead><tr>
+          <th class="r">#</th><th>Muestra</th><th class="r">θ</th><th class="r">k</th><th class="r">w</th><th>BE</th><th class="r">RR mín</th>
+          <th class="r">Señales</th><th class="r">E[neto] R</th><th class="r">Balance</th><th class="r">Max DD</th><th class="r">PF neto</th><th class="r">Comisiones</th><th class="r">Train R</th><th class="r">Test R</th>
+        </tr></thead>
+        <tbody><tr class="" data-be="partial-half">
+        <td class="r mono muted">1</td>
+        <td class="mono">lhs-34</td>
+        <td class="r mono">0.0246</td>
+        <td class="r">1</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.56</td>
+        <td class="r">20</td>
+        <td class="r pos">+0.709</td>
+        <td class="r pos">$10,417</td>
+        <td class="r">2.6%</td>
+        <td class="r">2.24</td>
+        <td class="r muted">$21</td>
+        <td class="r">+0.709</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">2</td>
+        <td class="mono">lhs-21</td>
+        <td class="r mono">0.0254</td>
+        <td class="r">2</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.15</td>
+        <td class="r">13</td>
+        <td class="r pos">+0.078</td>
+        <td class="r pos">$10,027</td>
+        <td class="r">2.6%</td>
+        <td class="r">1.12</td>
+        <td class="r muted">$16</td>
+        <td class="r">+0.078</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">3</td>
+        <td class="mono">lhs-33</td>
+        <td class="r mono">0.0112</td>
+        <td class="r">3</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.10</td>
+        <td class="r">5,011</td>
+        <td class="r pos">+0.042</td>
+        <td class="r neg">$9,865</td>
+        <td class="r">72.7%</td>
+        <td class="r">1.00</td>
+        <td class="r muted">$8,592</td>
+        <td class="r">-0.002</td>
+        <td class="r">+0.404</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">4</td>
+        <td class="mono">lhs-36</td>
+        <td class="r mono">0.0054</td>
+        <td class="r">3</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.48</td>
+        <td class="r">5,484</td>
+        <td class="r pos">+0.042</td>
+        <td class="r neg">$9,689</td>
+        <td class="r">77.9%</td>
+        <td class="r">1.00</td>
+        <td class="r muted">$8,491</td>
+        <td class="r">+0.002</td>
+        <td class="r">+0.369</td>
+      </tr><tr class=" control" data-be="partial-half">
+        <td class="r mono muted">5</td>
+        <td class="mono">control <span class="pill">control</span></td>
+        <td class="r mono">0.0000</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.00</td>
+        <td class="r">6,636</td>
+        <td class="r pos">+0.042</td>
+        <td class="r neg">$9,691</td>
+        <td class="r">83.6%</td>
+        <td class="r">1.00</td>
+        <td class="r muted">$7,919</td>
+        <td class="r">-0.004</td>
+        <td class="r">+0.430</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">6</td>
+        <td class="mono">lhs-23</td>
+        <td class="r mono">0.0037</td>
+        <td class="r">2</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.94</td>
+        <td class="r">5,772</td>
+        <td class="r pos">+0.034</td>
+        <td class="r neg">$7,983</td>
+        <td class="r">82.4%</td>
+        <td class="r">0.97</td>
+        <td class="r muted">$7,797</td>
+        <td class="r">-0.003</td>
+        <td class="r">+0.349</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">7</td>
+        <td class="mono">lhs-35</td>
+        <td class="r mono">0.0204</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.73</td>
+        <td class="r">3,160</td>
+        <td class="r pos">+0.031</td>
+        <td class="r neg">$9,183</td>
+        <td class="r">63.4%</td>
+        <td class="r">0.98</td>
+        <td class="r muted">$7,757</td>
+        <td class="r">-0.011</td>
+        <td class="r">+0.342</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">8</td>
+        <td class="mono">lhs-28</td>
+        <td class="r mono">0.0013</td>
+        <td class="r">2</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.69</td>
+        <td class="r">5,979</td>
+        <td class="r pos">+0.026</td>
+        <td class="r neg">$6,446</td>
+        <td class="r">84.2%</td>
+        <td class="r">0.95</td>
+        <td class="r muted">$7,238</td>
+        <td class="r">-0.011</td>
+        <td class="r">+0.339</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">9</td>
+        <td class="mono">lhs-27</td>
+        <td class="r mono">0.0071</td>
+        <td class="r">2</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.19</td>
+        <td class="r">3,789</td>
+        <td class="r pos">+0.017</td>
+        <td class="r neg">$7,239</td>
+        <td class="r">78.9%</td>
+        <td class="r">0.95</td>
+        <td class="r muted">$5,966</td>
+        <td class="r">-0.024</td>
+        <td class="r">+0.383</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">10</td>
+        <td class="mono">lhs-08</td>
+        <td class="r mono">0.0021</td>
+        <td class="r">1</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.27</td>
+        <td class="r">4,150</td>
+        <td class="r pos">+0.011</td>
+        <td class="r neg">$6,491</td>
+        <td class="r">76.4%</td>
+        <td class="r">0.94</td>
+        <td class="r muted">$6,602</td>
+        <td class="r">-0.035</td>
+        <td class="r">+0.437</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">11</td>
+        <td class="mono">lhs-03</td>
+        <td class="r mono">0.0296</td>
+        <td class="r">3</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.35</td>
+        <td class="r">672</td>
+        <td class="r pos">+0.007</td>
+        <td class="r neg">$9,452</td>
+        <td class="r">29.7%</td>
+        <td class="r">0.97</td>
+        <td class="r muted">$1,369</td>
+        <td class="r">-0.015</td>
+        <td class="r">+0.133</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">12</td>
+        <td class="mono">lhs-06</td>
+        <td class="r mono">0.0029</td>
+        <td class="r">3</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.31</td>
+        <td class="r">3,086</td>
+        <td class="r pos">+0.006</td>
+        <td class="r neg">$6,440</td>
+        <td class="r">71.6%</td>
+        <td class="r">0.92</td>
+        <td class="r muted">$5,951</td>
+        <td class="r">-0.042</td>
+        <td class="r">+0.427</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">13</td>
+        <td class="mono">lhs-12</td>
+        <td class="r mono">0.0004</td>
+        <td class="r">1</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.35</td>
+        <td class="r">2,215</td>
+        <td class="r pos">+0.005</td>
+        <td class="r neg">$7,659</td>
+        <td class="r">59.3%</td>
+        <td class="r">0.94</td>
+        <td class="r muted">$6,447</td>
+        <td class="r">-0.061</td>
+        <td class="r">+0.683</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">14</td>
+        <td class="mono">lhs-30</td>
+        <td class="r mono">0.0088</td>
+        <td class="r">2</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.10</td>
+        <td class="r">2,027</td>
+        <td class="r pos">+0.005</td>
+        <td class="r neg">$7,538</td>
+        <td class="r">65.5%</td>
+        <td class="r">0.93</td>
+        <td class="r muted">$5,454</td>
+        <td class="r">-0.065</td>
+        <td class="r">+0.607</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">15</td>
+        <td class="mono">lhs-32</td>
+        <td class="r mono">0.0146</td>
+        <td class="r">2</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.15</td>
+        <td class="r">4,820</td>
+        <td class="r pos">+0.004</td>
+        <td class="r neg">$5,178</td>
+        <td class="r">80.0%</td>
+        <td class="r">0.92</td>
+        <td class="r muted">$6,875</td>
+        <td class="r">-0.042</td>
+        <td class="r">+0.350</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">16</td>
+        <td class="mono">lhs-10</td>
+        <td class="r mono">0.0221</td>
+        <td class="r">1</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.98</td>
+        <td class="r">64</td>
+        <td class="r pos">+0.002</td>
+        <td class="r neg">$9,969</td>
+        <td class="r">8.8%</td>
+        <td class="r">0.98</td>
+        <td class="r muted">$91</td>
+        <td class="r">-0.120</td>
+        <td class="r">+1.283</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">17</td>
+        <td class="mono">lhs-20</td>
+        <td class="r mono">0.0096</td>
+        <td class="r">2</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.40</td>
+        <td class="r">1,544</td>
+        <td class="r pos">+0.001</td>
+        <td class="r neg">$7,603</td>
+        <td class="r">67.1%</td>
+        <td class="r">0.92</td>
+        <td class="r muted">$5,780</td>
+        <td class="r">-0.087</td>
+        <td class="r">+0.752</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">18</td>
+        <td class="mono">lhs-18</td>
+        <td class="r mono">0.0154</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.60</td>
+        <td class="r">4,569</td>
+        <td class="r neg">-0.008</td>
+        <td class="r neg">$4,536</td>
+        <td class="r">77.4%</td>
+        <td class="r">0.91</td>
+        <td class="r muted">$7,551</td>
+        <td class="r">-0.044</td>
+        <td class="r">+0.272</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">19</td>
+        <td class="mono">lhs-29</td>
+        <td class="r mono">0.0129</td>
+        <td class="r">3</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.85</td>
+        <td class="r">1,753</td>
+        <td class="r neg">-0.013</td>
+        <td class="r neg">$6,835</td>
+        <td class="r">64.8%</td>
+        <td class="r">0.89</td>
+        <td class="r muted">$5,449</td>
+        <td class="r">-0.104</td>
+        <td class="r">+0.717</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">20</td>
+        <td class="mono">lhs-05</td>
+        <td class="r mono">0.0179</td>
+        <td class="r">1</td>
+        <td class="r">∞</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.06</td>
+        <td class="r">3,787</td>
+        <td class="r neg">-0.018</td>
+        <td class="r neg">$4,563</td>
+        <td class="r">77.4%</td>
+        <td class="r">0.88</td>
+        <td class="r muted">$6,483</td>
+        <td class="r">-0.055</td>
+        <td class="r">+0.259</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">21</td>
+        <td class="mono">lhs-09</td>
+        <td class="r mono">0.0171</td>
+        <td class="r">1</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.48</td>
+        <td class="r">93</td>
+        <td class="r neg">-0.105</td>
+        <td class="r neg">$9,590</td>
+        <td class="r">14.7%</td>
+        <td class="r">0.81</td>
+        <td class="r muted">$198</td>
+        <td class="r">-0.213</td>
+        <td class="r">+3.662</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">22</td>
+        <td class="mono">lhs-04</td>
+        <td class="r mono">0.0121</td>
+        <td class="r">2</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.52</td>
+        <td class="r">840</td>
+        <td class="r neg">-0.105</td>
+        <td class="r neg">$5,902</td>
+        <td class="r">56.6%</td>
+        <td class="r">0.76</td>
+        <td class="r muted">$4,791</td>
+        <td class="r">-0.166</td>
+        <td class="r">+0.414</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">23</td>
+        <td class="mono">lhs-17</td>
+        <td class="r mono">0.0262</td>
+        <td class="r">2</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.31</td>
+        <td class="r">15</td>
+        <td class="r neg">-0.144</td>
+        <td class="r neg">$9,909</td>
+        <td class="r">3.6%</td>
+        <td class="r">0.74</td>
+        <td class="r muted">$21</td>
+        <td class="r">-0.144</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">24</td>
+        <td class="mono">lhs-07</td>
+        <td class="r mono">0.0271</td>
+        <td class="r">1</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.65</td>
+        <td class="r">5</td>
+        <td class="r neg">-0.174</td>
+        <td class="r neg">$9,983</td>
+        <td class="r">0.5%</td>
+        <td class="r">0.00</td>
+        <td class="r muted">$5</td>
+        <td class="r">-0.174</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">25</td>
+        <td class="mono">lhs-31</td>
+        <td class="r mono">0.0288</td>
+        <td class="r">1</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.02</td>
+        <td class="r">3</td>
+        <td class="r neg">-0.174</td>
+        <td class="r neg">$9,983</td>
+        <td class="r">0.5%</td>
+        <td class="r">0.00</td>
+        <td class="r muted">$5</td>
+        <td class="r">-0.174</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">26</td>
+        <td class="mono">lhs-15</td>
+        <td class="r mono">0.0187</td>
+        <td class="r">3</td>
+        <td class="r">2</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.40</td>
+        <td class="r">310</td>
+        <td class="r neg">-0.414</td>
+        <td class="r neg">$5,518</td>
+        <td class="r">54.8%</td>
+        <td class="r">0.49</td>
+        <td class="r muted">$4,395</td>
+        <td class="r">-0.538</td>
+        <td class="r">+0.709</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">27</td>
+        <td class="mono">lhs-16</td>
+        <td class="r mono">0.0163</td>
+        <td class="r">1</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.44</td>
+        <td class="r">10</td>
+        <td class="r neg">-0.472</td>
+        <td class="r neg">$9,859</td>
+        <td class="r">1.8%</td>
+        <td class="r">0.00</td>
+        <td class="r muted">$17</td>
+        <td class="r">-0.472</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">28</td>
+        <td class="mono">lhs-01</td>
+        <td class="r mono">0.0196</td>
+        <td class="r">2</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.23</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">29</td>
+        <td class="mono">lhs-02</td>
+        <td class="r mono">0.0104</td>
+        <td class="r">3</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.27</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">30</td>
+        <td class="mono">lhs-11</td>
+        <td class="r mono">0.0238</td>
+        <td class="r">3</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.23</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">31</td>
+        <td class="mono">lhs-13</td>
+        <td class="r mono">0.0138</td>
+        <td class="r">3</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.81</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">32</td>
+        <td class="mono">lhs-14</td>
+        <td class="r mono">0.0046</td>
+        <td class="r">3</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.44</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">33</td>
+        <td class="mono">lhs-19</td>
+        <td class="r mono">0.0279</td>
+        <td class="r">3</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.02</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">34</td>
+        <td class="mono">lhs-22</td>
+        <td class="r mono">0.0213</td>
+        <td class="r">1</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">4.19</td>
+        <td class="r">1</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">35</td>
+        <td class="mono">lhs-24</td>
+        <td class="r mono">0.0063</td>
+        <td class="r">2</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.90</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">36</td>
+        <td class="mono">lhs-25</td>
+        <td class="r mono">0.0079</td>
+        <td class="r">3</td>
+        <td class="r">1</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.06</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr><tr class="" data-be="partial-half">
+        <td class="r mono muted">37</td>
+        <td class="mono">lhs-26</td>
+        <td class="r mono">0.0229</td>
+        <td class="r">2</td>
+        <td class="r">0</td>
+        <td><span class="be partialhalf">partial-half</span></td>
+        <td class="r">3.77</td>
+        <td class="r">0</td>
+        <td class="r neg">—</td>
+        <td class="r pos">$10,000</td>
+        <td class="r">0.0%</td>
+        <td class="r">—</td>
+        <td class="r muted">$0</td>
+        <td class="r">—</td>
+        <td class="r">—</td>
+      </tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>Generado 2026-12-28T11:09:11.512Z UTC · 37 corridas · datos en el lago local</span>
+    <span><a href="lhs-results.json">lhs-results.json</a> · <a href="lhs-config.json">lhs-config.json</a> · <a href="../../index.html">Inicio</a></span>
+  </footer>
+</main>
+<script>
+  const tbl = document.getElementById('tbl');
+  const q = document.getElementById('q');
+  const cnt = document.getElementById('cnt');
+  const seg = document.getElementById('beSeg');
+  if (tbl && q && cnt && seg) {
+    let be = 'all';
+    const apply = () => {
+      const term = q.value.trim().toLowerCase();
+      let n = 0;
+      for (const tr of tbl.tBodies[0].rows) {
+        const cells = [...tr.cells].map(c => c.textContent.toLowerCase());
+        const okBe = be === 'all' || tr.dataset.be === be;
+        const okQ = !term || cells.some(c => c.includes(term));
+        const show = okBe && okQ;
+        tr.style.display = show ? '' : 'none';
+        if (show) n++;
+      }
+      cnt.textContent = n.toLocaleString('en-US') + ' muestras';
+    };
+    q.addEventListener('input', apply);
+    for (const b of seg.querySelectorAll('button')) {
+      b.addEventListener('click', () => {
+        be = b.dataset.be;
+        for (const x of seg.querySelectorAll('button')) x.setAttribute('aria-pressed', String(x === b));
+        apply();
+      });
+    }
+    apply();
+  }
+</script>
+</body>
+</html>

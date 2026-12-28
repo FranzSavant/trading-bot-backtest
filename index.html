@@ -65,7 +65,27 @@
     <div class="note">Datos locales: 520 perpetuos USDT-M · M5 · 106.081.963 velas (2024-05-01 → 2026-12-26) · estructura universal congelada (sin optimización por símbolo) · ancla fija · rejilla ON · sin Seguir en la línea vigente. Comisiones reales de la cuenta: maker 0,020 % / taker 0,050 %.</div>
   </header>
   <section class="cards">
-    <a class="card risk" href="experiments/2026-12-28-m15-reescalado/index.html">
+    <a class="card risk" href="experiments/2026-12-28-habitaciones-micro-m5/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-28</div>
+        <div class="badges"><span class="tag">Micro</span><span class="tag">Habitaciones</span><span class="tag">M5</span><span class="tag">7 años</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Habitaciones micro por macro en M5: N=7 da +0,211 R y $19.214</h2>
+      <p class="desc">Barrido de N=2..10 habitaciones micro dentro de la macro (multBase micro = 10,63/N) sobre LHS03 + BE parcial 50 % en 7 años M5. N=7 gana: +0,211 R, $19.214 (+92,1 %), DD 24,7 %, top 5 18,7 %, 2/4 trimestres. N≤4 apaga el sistema; N≥9 pierde edge.</p>
+      <div class="metrics"><div class="m"><div class="ml">N=7 (mejor)</div><div class="mv">+0.211 R · $19,214 · DD 24.7%</div></div><div class="m"><div class="ml">N=6 (ref cercana)</div><div class="mv">+0.163 R · $14,902 · DD 28.0%</div></div><div class="m"><div class="ml">N=2 / 3 / 4</div><div class="mv">1 / 16 / 196 señales · sistema apagado</div></div><div class="m"><div class="ml">N=8 / 9 / 10</div><div class="mv">+0.104 / +0.042 / -0.053 R</div></div><div class="m"><div class="ml">Control 6,25</div><div class="mv">+0,169 R · $15.306 · DD 36,3 %</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-28-lhs-m15/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-28</div>
+        <div class="badges"><span class="tag">M15</span><span class="tag">LHS</span><span class="tag">Macro 400</span><span class="tag">Descartado</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>LHS de M15 con macro 400: ningún candidato</h2>
+      <p class="desc">36 muestras + control sobre M15 con estructura universal (macro 400, súper 1200, ultra 3600, micro 40) y BE parcial 50 %. Mejor con ≥50 ops: +0,042 R y balance −1,3 % a −3,1 % con DD 72-84 %; lhs-03 da +0,007 R; las positivas tienen 4-6 ops. M15 no reemplaza a M5.</p>
+      <div class="metrics"><div class="m"><div class="ml">Mejor con ≥50 ops</div><div class="mv">lhs-33 · +0.042 R · $9,865 · DD 72.7%</div></div><div class="m"><div class="ml">lhs-03 en M15</div><div class="mv">+0.007 R · $9,452 · DD 29.7%</div></div><div class="m"><div class="ml">Control M15</div><div class="mv">+0.042 R · $9,691</div></div><div class="m"><div class="ml">Mejor balance</div><div class="mv">$10,417 · lhs-34</div></div><div class="m"><div class="ml">Muestras</div><div class="mv">37 (36 + control)</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-28-m15-reescalado/index.html">
       <div class="card-top">
         <div class="date">2026-12-28</div>
         <div class="badges"><span class="tag">M15</span><span class="tag">Reescalado</span><span class="tag">LHS03</span><span class="tag">Descartado</span><span class="tag hot">Vigente</span></div>
@@ -307,7 +327,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-28T10:30:22.486Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-28T11:32:52.410Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
