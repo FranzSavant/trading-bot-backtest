@@ -18,6 +18,9 @@
 <a class="back" href="../../index.html">← Todos los experimentos</a>
 <p class="kicker">Backtest · Ablación BE de LHS03 · cascada dinámica corregida + ultra 3×</p>
 <h1>LHS03 con y sin BE: tres políticas, misma estrategia</h1>
+<!-- walkforward-warning -->
+<div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:16px 0;font-size:14px;border-left:4px solid #e0715d;line-height:1.45"><strong>Aviso de lectura — resultado en muestra:</strong> los números de esta página son reales para la ventana y las reglas probadas, pero fueron obtenidos <strong>eligiendo y evaluando sobre los mismos datos</strong> (sin validación fuera de muestra). El walk-forward con reglas congeladas mostró que este edge es frágil y dependiente de régimen (2023-2026, cargado a 2025) y que no sobrevive como regla automática. Ver el veredicto: <a href="../2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward con reglas congeladas</a>.</div>
+
 <p class="lede">Misma configuración exacta de <strong>LHS03</strong> (θ=2,958 %, persistencia 3, frescura sin filtro, RR≥3,354, sin Seguir, ultra 3×, dinámica corregida, 30 meses, comisiones reales): solo cambia qué pasa cuando el precio toca la paralela micro siguiente. <strong>BE actual</strong> mueve el stop a la entrada exacta; <strong>BE fee-buffer</strong> lo mueve al precio que cubre comisiones; <strong>BE off</strong> no mueve nada y deja correr hasta SL o TP original; <strong>BE parcial 50 %</strong> cierra la mitad de la posición en ese nivel y deja la otra mitad con su SL original hasta TP o SL, sin mover nunca el empate.</p>
 <div class="meta"><span>485 señales en las tres variantes</span><span>259 operaciones cerradas</span><span>Interés compuesto al 1 % · comisiones maker 0,020 % / taker 0,050 %</span></div>
 

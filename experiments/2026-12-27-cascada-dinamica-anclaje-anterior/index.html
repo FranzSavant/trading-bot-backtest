@@ -19,6 +19,9 @@
 <a class="back" href="../../index.html">← Todos los experimentos</a>
 <p class="kicker">Backtest · Cascada dinámica con anclaje en el cambio anterior · corrección de seeding</p>
 <h1>Anclaje anterior: sí sube la frecuencia, pero se cae el edge</h1>
+<!-- walkforward-warning -->
+<div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:16px 0;font-size:14px;border-left:4px solid #e0715d;line-height:1.45"><strong>Aviso de lectura — resultado en muestra:</strong> los números de esta página son reales para la ventana y las reglas probadas, pero fueron obtenidos <strong>eligiendo y evaluando sobre los mismos datos</strong> (sin validación fuera de muestra). El walk-forward con reglas congeladas mostró que este edge es frágil y dependiente de régimen (2023-2026, cargado a 2025) y que no sobrevive como regla automática. Ver el veredicto: <a href="../2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward con reglas congeladas</a>.</div>
+
 <p class="lede">Se ancla la hija en el <strong>cambio de pendiente anterior</strong> de la madre (en vez del actual) y se la calienta con velas ya conocidas hasta el evento, sin mirar el futuro. Además se corrigió un bug de seeding de la dinámica anterior: las estructuras con ancla vieja no se avanzaban al reconstruir. Se compara contra el ancla fija y la dinámica corregida, con <strong>lhs-18</strong>, ultra 3× y 10×, 30 meses, comisiones reales.</p>
 <div class="meta"><span>2024-06-26 → 2026-12-26 (913 días)</span><span>520 símbolos · 106M velas M5</span><span>Riesgo 1 % compuesto · comisiones reales</span></div>
 
