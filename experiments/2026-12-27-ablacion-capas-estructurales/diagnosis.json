@@ -1,0 +1,5482 @@
+{
+  "generatedAt": "2026-12-28T00:54:09.975Z",
+  "bounds": [
+    {
+      "index": 1,
+      "start": 1719360000000,
+      "end": 1739080800000,
+      "label": "T1 2024-06-26 -> 2025-02-09",
+      "startISO": "2024-06-26T00:00:00.000Z",
+      "endISO": "2025-02-09T06:00:00.000Z"
+    },
+    {
+      "index": 2,
+      "start": 1739080800000,
+      "end": 1758801600000,
+      "label": "T2 2025-02-09 -> 2025-09-25",
+      "startISO": "2025-02-09T06:00:00.000Z",
+      "endISO": "2025-09-25T12:00:00.000Z"
+    },
+    {
+      "index": 3,
+      "start": 1758801600000,
+      "end": 1778522400000,
+      "label": "T3 2025-09-25 -> 2026-05-11",
+      "startISO": "2025-09-25T12:00:00.000Z",
+      "endISO": "2026-05-11T18:00:00.000Z"
+    },
+    {
+      "index": 4,
+      "start": 1778522400000,
+      "end": 1798243200000,
+      "label": "T4 2026-05-11 -> 2026-12-26",
+      "startISO": "2026-05-11T18:00:00.000Z",
+      "endISO": "2026-12-26T00:00:00.000Z"
+    }
+  ],
+  "versions": {
+    "structural": {
+      "label": "LHS03 estructural (ultra+super+macro) + BE parcial 50%",
+      "signalsTotal": 291,
+      "filledTotal": 151,
+      "cancelledTotal": 140,
+      "touchPartialTotal": 97,
+      "year": {
+        "closedOps": 151,
+        "tp": 32,
+        "sl": 119,
+        "be": 0,
+        "touchedPartial": 97,
+        "finalEquity": 16295.17,
+        "totalReturnPct": 0.6295,
+        "maxDrawdownPct": 0.2408,
+        "profitFactor": 1.6145,
+        "expectancyR": 0.3744,
+        "sumR": 56.533,
+        "totalPnl": 6295.17,
+        "totalFees": 1473.81,
+        "bySide": {
+          "BUY": {
+            "ops": 33,
+            "wins": 4,
+            "losses": 29,
+            "bes": 0,
+            "winRate": 0.1212,
+            "winRateExclBe": 0.1212,
+            "sumR": -0.916,
+            "expectancyR": -0.0277,
+            "pnl": -492.19,
+            "touchPartial": 20
+          },
+          "SELL": {
+            "ops": 118,
+            "wins": 28,
+            "losses": 90,
+            "bes": 0,
+            "winRate": 0.2373,
+            "winRateExclBe": 0.2373,
+            "sumR": 57.449,
+            "expectancyR": 0.4869,
+            "pnl": 6787.36,
+            "touchPartial": 77
+          }
+        },
+        "rDist": {
+          "n": 151,
+          "meanR": 0.3744,
+          "medianR": -0.2043,
+          "stdevR": 1.9727,
+          "p10R": -1.0698,
+          "p25R": -1.0451,
+          "p75R": -0.1599,
+          "p90R": 3.936,
+          "minR": -1.1686,
+          "maxR": 6.0152,
+          "positiveOps": 32,
+          "negativeOps": 119,
+          "top5R": 27.95,
+          "top10R": 52.538,
+          "top5Pnl": 4146.32,
+          "top10Pnl": 7236.94,
+          "sharePnlTop1": 0.1573,
+          "sharePnlTop3": 0.4273,
+          "sharePnlTop5": 0.6587,
+          "sharePnlTop10": 1.1496,
+          "pnlWithoutTop1": 5305.24,
+          "pnlWithoutTop3": 3605.54,
+          "pnlWithoutTop5": 2148.84,
+          "pnlWithoutTop10": -941.77
+        },
+        "symbols": {
+          "symbolsTraded": 123,
+          "symbolsProfitable": 27,
+          "symbolsLosing": 96,
+          "grossPositivePnl": 15114.86,
+          "grossNegativePnl": -8819.72,
+          "top5PositiveShare": 0.2973,
+          "top5Winners": [
+            {
+              "symbol": "BANKUSDT",
+              "pnl": 989.92,
+              "trades": 1,
+              "wins": 1,
+              "losses": 0,
+              "sumR": 5.993,
+              "sides": {
+                "BUY": 0,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "IMXUSDT",
+              "pnl": 945.16,
+              "trades": 2,
+              "wins": 2,
+              "losses": 0,
+              "sumR": 7.24,
+              "sides": {
+                "BUY": 0,
+                "SELL": 2
+              }
+            },
+            {
+              "symbol": "TIAUSDT",
+              "pnl": 919.86,
+              "trades": 2,
+              "wins": 2,
+              "losses": 0,
+              "sumR": 7.869,
+              "sides": {
+                "BUY": 1,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "BSVUSDT",
+              "pnl": 834.59,
+              "trades": 2,
+              "wins": 2,
+              "losses": 0,
+              "sumR": 6.79,
+              "sides": {
+                "BUY": 0,
+                "SELL": 2
+              }
+            },
+            {
+              "symbol": "TRUSTUSDT",
+              "pnl": 803.62,
+              "trades": 1,
+              "wins": 1,
+              "losses": 0,
+              "sumR": 5.287,
+              "sides": {
+                "BUY": 0,
+                "SELL": 1
+              }
+            }
+          ],
+          "top5Losers": [
+            {
+              "symbol": "AVAXUSDT",
+              "pnl": -325.33,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -2.2,
+              "sides": {
+                "BUY": 1,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "QNTUSDT",
+              "pnl": -314.72,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -2.091,
+              "sides": {
+                "BUY": 1,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "MONUSDT",
+              "pnl": -212.94,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -1.256,
+              "sides": {
+                "BUY": 1,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "IRYSUSDT",
+              "pnl": -181.52,
+              "trades": 1,
+              "wins": 0,
+              "losses": 1,
+              "sumR": -1.061,
+              "sides": {
+                "BUY": 0,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "BERAUSDT",
+              "pnl": -178.6,
+              "trades": 1,
+              "wins": 0,
+              "losses": 1,
+              "sumR": -1.083,
+              "sides": {
+                "BUY": 0,
+                "SELL": 1
+              }
+            }
+          ]
+        }
+      },
+      "quarters": [
+        {
+          "index": 1,
+          "label": "T1 2024-06-26 -> 2025-02-09",
+          "startMs": 1719360000000,
+          "endMs": 1739080800000,
+          "signals": 42,
+          "signalsFilledRaw": 16,
+          "signalsCancelledRaw": 26,
+          "signalSides": {
+            "BUY": 9,
+            "SELL": 33
+          },
+          "closedOps": 16,
+          "tp": 8,
+          "sl": 8,
+          "be": 0,
+          "winRate": 0.5,
+          "winRateExclBe": 0.5,
+          "touchedPartial": 13,
+          "partialWinners": 8,
+          "partialLosers": 5,
+          "partialShare": 0.8125,
+          "finalEquity": 13657.56,
+          "totalReturnPct": 0.3658,
+          "maxDrawdownPct": 0.0332,
+          "profitFactor": 9.1458,
+          "expectancyR": 2.0775,
+          "sumR": 33.24,
+          "totalPnl": 3657.56,
+          "totalFees": 102.21,
+          "bySide": {
+            "BUY": {
+              "ops": 5,
+              "wins": 2,
+              "losses": 3,
+              "bes": 0,
+              "winRate": 0.4,
+              "winRateExclBe": 0.4,
+              "sumR": 6.85,
+              "expectancyR": 1.37,
+              "pnl": 719.9,
+              "touchPartial": 3
+            },
+            "SELL": {
+              "ops": 11,
+              "wins": 6,
+              "losses": 5,
+              "bes": 0,
+              "winRate": 0.5455,
+              "winRateExclBe": 0.5455,
+              "sumR": 26.39,
+              "expectancyR": 2.3991,
+              "pnl": 2937.66,
+              "touchPartial": 10
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 15,
+            "symbolsProfitable": 8,
+            "symbolsLosing": 7,
+            "grossPositivePnl": 3987.43,
+            "grossNegativePnl": -329.89,
+            "top5PositiveShare": 0.6898,
+            "top5Winners": [
+              {
+                "symbol": "CELOUSDT",
+                "pnl": 689.82,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 6.015,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BATUSDT",
+                "pnl": 578.48,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.046,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BSVUSDT",
+                "pnl": 511.44,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.46,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "TIAUSDT",
+                "pnl": 505.41,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.627,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "JTOUSDT",
+                "pnl": 465.5,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.54,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "CHRUSDT",
+                "pnl": -118.93,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.055,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "PYTHUSDT",
+                "pnl": -112.06,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.081,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "SNXUSDT",
+                "pnl": -20.57,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -0.185,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "IOTAUSDT",
+                "pnl": -20.03,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -0.18,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BLURUSDT",
+                "pnl": -19.83,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -0.176,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 16,
+            "meanR": 2.0775,
+            "medianR": 1.7391,
+            "stdevR": 2.7373,
+            "p10R": -1.0574,
+            "p25R": -0.1814,
+            "p75R": 4.5619,
+            "p90R": 5.0511,
+            "minR": -1.0811,
+            "maxR": 6.0152,
+            "positiveOps": 8,
+            "negativeOps": 8,
+            "top5R": 25.285,
+            "top10R": 36.978,
+            "top5Pnl": 2827.07,
+            "top10Pnl": 4068.1,
+            "sharePnlTop1": 0.1886,
+            "sharePnlTop3": 0.4949,
+            "sharePnlTop5": 0.7729,
+            "sharePnlTop10": 1.1122,
+            "pnlWithoutTop1": 2967.73,
+            "pnlWithoutTop3": 1847.34,
+            "pnlWithoutTop5": 830.49,
+            "pnlWithoutTop10": -410.54,
+            "topTrades": [
+              {
+                "symbol": "CELOUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 6.015,
+                "pnl": 689.82,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "BATUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.046,
+                "pnl": 578.48,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "ENJUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.056,
+                "pnl": 541.92,
+                "exit": "2024-08-04",
+                "partial": true
+              },
+              {
+                "symbol": "BSVUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.46,
+                "pnl": 511.44,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "TIAUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 4.627,
+                "pnl": 505.41,
+                "exit": "2024-11-23",
+                "partial": true
+              },
+              {
+                "symbol": "JTOUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 4.54,
+                "pnl": 465.5,
+                "exit": "2024-07-29",
+                "partial": true
+              },
+              {
+                "symbol": "AXLUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.931,
+                "pnl": 449.24,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "UMAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.648,
+                "pnl": 364.75,
+                "exit": "2024-07-04",
+                "partial": true
+              },
+              {
+                "symbol": "ACEUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.169,
+                "pnl": -18.84,
+                "exit": "2024-10-04",
+                "partial": true
+              },
+              {
+                "symbol": "RPLUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.177,
+                "pnl": -19.63,
+                "exit": "2024-10-04",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 8,
+            "slTouchedPartial": 5,
+            "slTouchedMeanR": -0.1774,
+            "slTouchedSumR": -0.887,
+            "slUntouched": 3,
+            "slUntouchedMeanR": -1.0653,
+            "slUntouchedSumR": -3.196,
+            "tpTouched": 8,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "ENJUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -1.06,
+                "pnl": -119.13,
+                "partial": false
+              },
+              {
+                "symbol": "CHRUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.055,
+                "pnl": -118.93,
+                "partial": false
+              },
+              {
+                "symbol": "PYTHUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -1.081,
+                "pnl": -112.06,
+                "partial": false
+              },
+              {
+                "symbol": "SNXUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.185,
+                "pnl": -20.57,
+                "partial": true
+              },
+              {
+                "symbol": "IOTAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.18,
+                "pnl": -20.03,
+                "partial": true
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "PYTHUSDT",
+                "status": "sl",
+                "rMultiple": -1.081,
+                "pnl": -112.06,
+                "partial": false,
+                "exit": "2024-07-20"
+              },
+              {
+                "symbol": "JTOUSDT",
+                "status": "tp",
+                "rMultiple": 4.54,
+                "pnl": 465.5,
+                "partial": true,
+                "exit": "2024-07-29"
+              },
+              {
+                "symbol": "BLURUSDT",
+                "status": "sl",
+                "rMultiple": -0.176,
+                "pnl": -19.83,
+                "partial": true,
+                "exit": "2024-09-20"
+              },
+              {
+                "symbol": "ENJUSDT",
+                "status": "sl",
+                "rMultiple": -1.06,
+                "pnl": -119.13,
+                "partial": false,
+                "exit": "2024-09-27"
+              },
+              {
+                "symbol": "TIAUSDT",
+                "status": "tp",
+                "rMultiple": 4.627,
+                "pnl": 505.41,
+                "partial": true,
+                "exit": "2024-11-23"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2024-07",
+              "ops": 3,
+              "wins": 2,
+              "losses": 1,
+              "pnl": 718.2,
+              "sumR": 7.107
+            },
+            {
+              "month": "2024-08",
+              "ops": 1,
+              "wins": 1,
+              "losses": 0,
+              "pnl": 541.92,
+              "sumR": 5.056
+            },
+            {
+              "month": "2024-09",
+              "ops": 2,
+              "wins": 0,
+              "losses": 2,
+              "pnl": -138.96,
+              "sumR": -1.236
+            },
+            {
+              "month": "2024-10",
+              "ops": 5,
+              "wins": 0,
+              "losses": 5,
+              "pnl": -198,
+              "sumR": -1.766
+            },
+            {
+              "month": "2024-11",
+              "ops": 1,
+              "wins": 1,
+              "losses": 0,
+              "pnl": 505.41,
+              "sumR": 4.627
+            },
+            {
+              "month": "2025-02",
+              "ops": 4,
+              "wins": 4,
+              "losses": 0,
+              "pnl": 2228.98,
+              "sumR": 19.453
+            }
+          ],
+          "causes": {
+            "buyPnl": 719.9,
+            "sellPnl": 2937.66,
+            "buysShareOps": 0.3125,
+            "buysShareOfNegativePnl": null,
+            "worstSymbol": {
+              "symbol": "CHRUSDT",
+              "pnl": -118.93
+            },
+            "bestSymbol": {
+              "symbol": "CELOUSDT",
+              "pnl": 689.82
+            },
+            "pnlWithoutWorstSymbol": 3776.49,
+            "pnlWithoutBestSymbol": 2967.73,
+            "pnlWithoutTop3Trades": 1847.34,
+            "pnlWithoutTop5Trades": 830.49,
+            "pnlWithoutTop10Trades": -410.54,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 5,
+              "pnl": 685.96,
+              "expectancyR": 1.37,
+              "finalEquity": 10685.96
+            },
+            "sellOnly": {
+              "ops": 11,
+              "pnl": 2780.84,
+              "expectancyR": 2.3991,
+              "finalEquity": 12780.84
+            },
+            "simNoWorstSymbol": {
+              "symbol": "CHRUSDT",
+              "ops": 15,
+              "pnl": 3806.26,
+              "finalEquity": 13806.26,
+              "expectancyR": 2.2864
+            }
+          }
+        },
+        {
+          "index": 2,
+          "label": "T2 2025-02-09 -> 2025-09-25",
+          "startMs": 1739080800000,
+          "endMs": 1758801600000,
+          "signals": 51,
+          "signalsFilledRaw": 30,
+          "signalsCancelledRaw": 21,
+          "signalSides": {
+            "BUY": 13,
+            "SELL": 38
+          },
+          "closedOps": 30,
+          "tp": 5,
+          "sl": 25,
+          "be": 0,
+          "winRate": 0.1667,
+          "winRateExclBe": 0.1667,
+          "touchedPartial": 16,
+          "partialWinners": 5,
+          "partialLosers": 11,
+          "partialShare": 0.5333,
+          "finalEquity": 9827.31,
+          "totalReturnPct": -0.0173,
+          "maxDrawdownPct": 0.0625,
+          "profitFactor": 0.8975,
+          "expectancyR": -0.044,
+          "sumR": -1.319,
+          "totalPnl": -172.69,
+          "totalFees": 172.47,
+          "bySide": {
+            "BUY": {
+              "ops": 13,
+              "wins": 2,
+              "losses": 11,
+              "bes": 0,
+              "winRate": 0.1538,
+              "winRateExclBe": 0.1538,
+              "sumR": 0.065,
+              "expectancyR": 0.005,
+              "pnl": -6.12,
+              "touchPartial": 8
+            },
+            "SELL": {
+              "ops": 17,
+              "wins": 3,
+              "losses": 14,
+              "bes": 0,
+              "winRate": 0.1765,
+              "winRateExclBe": 0.1765,
+              "sumR": -1.384,
+              "expectancyR": -0.0814,
+              "pnl": -166.57,
+              "touchPartial": 8
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 30,
+            "symbolsProfitable": 5,
+            "symbolsLosing": 25,
+            "grossPositivePnl": 1511.71,
+            "grossNegativePnl": -1684.38,
+            "top5PositiveShare": 1,
+            "top5Winners": [
+              {
+                "symbol": "ARCUSDT",
+                "pnl": 492.99,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.044,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BTCUSDT",
+                "pnl": 491.3,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.002,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "BSVUSDT",
+                "pnl": 236.61,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 2.33,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "CAKEUSDT",
+                "pnl": 156.84,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 1.604,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BICOUSDT",
+                "pnl": 133.97,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 1.331,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "ANKRUSDT",
+                "pnl": -110.01,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.07,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "GUNUSDT",
+                "pnl": -109.87,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.054,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "REDUSDT",
+                "pnl": -108.68,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.059,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "MOVEUSDT",
+                "pnl": -106.91,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.049,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "PHAUSDT",
+                "pnl": -106.85,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.063,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 30,
+            "meanR": -0.044,
+            "medianR": -0.2007,
+            "stdevR": 1.6191,
+            "p10R": -1.0638,
+            "p25R": -1.0509,
+            "p75R": -0.1599,
+            "p90R": 1.6767,
+            "minR": -1.0731,
+            "maxR": 5.0441,
+            "positiveOps": 5,
+            "negativeOps": 25,
+            "top5R": 15.311,
+            "top10R": 14.531,
+            "top5Pnl": 1511.71,
+            "top10Pnl": 1432.31,
+            "sharePnlTop1": -2.8547,
+            "sharePnlTop3": -7.0697,
+            "sharePnlTop5": -8.7537,
+            "sharePnlTop10": -8.294,
+            "pnlWithoutTop1": -665.68,
+            "pnlWithoutTop3": -1393.59,
+            "pnlWithoutTop5": -1684.4,
+            "pnlWithoutTop10": -1605.01,
+            "topTrades": [
+              {
+                "symbol": "ARCUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.044,
+                "pnl": 492.99,
+                "exit": "2025-03-07",
+                "partial": true
+              },
+              {
+                "symbol": "BTCUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 5.002,
+                "pnl": 491.3,
+                "exit": "2025-04-22",
+                "partial": true
+              },
+              {
+                "symbol": "BSVUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 2.33,
+                "pnl": 236.61,
+                "exit": "2025-06-01",
+                "partial": true
+              },
+              {
+                "symbol": "CAKEUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 1.604,
+                "pnl": 156.84,
+                "exit": "2025-09-01",
+                "partial": true
+              },
+              {
+                "symbol": "BICOUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 1.331,
+                "pnl": 133.97,
+                "exit": "2025-07-28",
+                "partial": true
+              },
+              {
+                "symbol": "CHILLGUYUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.139,
+                "pnl": -14.32,
+                "exit": "2025-04-28",
+                "partial": true
+              },
+              {
+                "symbol": "TURBOUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -15.73,
+                "exit": "2025-04-21",
+                "partial": true
+              },
+              {
+                "symbol": "ALICEUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.158,
+                "pnl": -16.25,
+                "exit": "2025-06-23",
+                "partial": true
+              },
+              {
+                "symbol": "ZECUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -16.46,
+                "exit": "2025-05-09",
+                "partial": true
+              },
+              {
+                "symbol": "SYRUPUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.163,
+                "pnl": -16.63,
+                "exit": "2025-05-25",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 25,
+            "slTouchedPartial": 11,
+            "slTouchedMeanR": -0.1719,
+            "slTouchedSumR": -1.89,
+            "slUntouched": 14,
+            "slUntouchedMeanR": -1.0528,
+            "slUntouchedSumR": -14.739,
+            "tpTouched": 5,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "ANKRUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -1.07,
+                "pnl": -110.01,
+                "partial": false
+              },
+              {
+                "symbol": "GUNUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.054,
+                "pnl": -109.87,
+                "partial": false
+              },
+              {
+                "symbol": "REDUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.059,
+                "pnl": -108.68,
+                "partial": false
+              },
+              {
+                "symbol": "MOVEUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.049,
+                "pnl": -106.91,
+                "partial": false
+              },
+              {
+                "symbol": "PHAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.063,
+                "pnl": -106.85,
+                "partial": false
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "TAOUSDT",
+                "status": "sl",
+                "rMultiple": -1.036,
+                "pnl": -103.58,
+                "partial": false,
+                "exit": "2025-02-21"
+              },
+              {
+                "symbol": "TURBOUSDT",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -15.73,
+                "partial": true,
+                "exit": "2025-04-21"
+              },
+              {
+                "symbol": "BTCUSDT",
+                "status": "tp",
+                "rMultiple": 5.002,
+                "pnl": 491.3,
+                "partial": true,
+                "exit": "2025-04-22"
+              },
+              {
+                "symbol": "CHILLGUYUSDT",
+                "status": "sl",
+                "rMultiple": -0.139,
+                "pnl": -14.32,
+                "partial": true,
+                "exit": "2025-04-28"
+              },
+              {
+                "symbol": "ZECUSDT",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -16.46,
+                "partial": true,
+                "exit": "2025-05-09"
+              },
+              {
+                "symbol": "ANKRUSDT",
+                "status": "sl",
+                "rMultiple": -1.07,
+                "pnl": -110.01,
+                "partial": false,
+                "exit": "2025-05-10"
+              },
+              {
+                "symbol": "SYRUPUSDT",
+                "status": "sl",
+                "rMultiple": -0.163,
+                "pnl": -16.63,
+                "partial": true,
+                "exit": "2025-05-25"
+              },
+              {
+                "symbol": "AAVEUSDT",
+                "status": "sl",
+                "rMultiple": -0.21,
+                "pnl": -21.47,
+                "partial": true,
+                "exit": "2025-07-09"
+              },
+              {
+                "symbol": "AXLUSDT",
+                "status": "sl",
+                "rMultiple": -1.046,
+                "pnl": -106.53,
+                "partial": false,
+                "exit": "2025-07-18"
+              },
+              {
+                "symbol": "AEROUSDT",
+                "status": "sl",
+                "rMultiple": -0.183,
+                "pnl": -18.45,
+                "partial": true,
+                "exit": "2025-07-21"
+              },
+              {
+                "symbol": "BICOUSDT",
+                "status": "tp",
+                "rMultiple": 1.331,
+                "pnl": 133.97,
+                "partial": true,
+                "exit": "2025-07-28"
+              },
+              {
+                "symbol": "KMNOUSDT",
+                "status": "sl",
+                "rMultiple": -1.028,
+                "pnl": -101.59,
+                "partial": false,
+                "exit": "2025-08-14"
+              },
+              {
+                "symbol": "AVAXUSDT",
+                "status": "sl",
+                "rMultiple": -1.073,
+                "pnl": -106.61,
+                "partial": false,
+                "exit": "2025-09-09"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2025-02",
+              "ops": 2,
+              "wins": 0,
+              "losses": 2,
+              "pnl": -209.57,
+              "sumR": -2.107
+            },
+            {
+              "month": "2025-03",
+              "ops": 4,
+              "wins": 1,
+              "losses": 3,
+              "pnl": 260.56,
+              "sumR": 2.761
+            },
+            {
+              "month": "2025-04",
+              "ops": 5,
+              "wins": 1,
+              "losses": 4,
+              "pnl": 248.53,
+              "sumR": 2.586
+            },
+            {
+              "month": "2025-05",
+              "ops": 3,
+              "wins": 0,
+              "losses": 3,
+              "pnl": -143.11,
+              "sumR": -1.393
+            },
+            {
+              "month": "2025-06",
+              "ops": 6,
+              "wins": 1,
+              "losses": 5,
+              "pnl": 54.43,
+              "sumR": 0.574
+            },
+            {
+              "month": "2025-07",
+              "ops": 4,
+              "wins": 1,
+              "losses": 3,
+              "pnl": -12.49,
+              "sumR": -0.108
+            },
+            {
+              "month": "2025-08",
+              "ops": 4,
+              "wins": 0,
+              "losses": 4,
+              "pnl": -421.29,
+              "sumR": -4.164
+            },
+            {
+              "month": "2025-09",
+              "ops": 2,
+              "wins": 1,
+              "losses": 1,
+              "pnl": 50.24,
+              "sumR": 0.531
+            }
+          ],
+          "causes": {
+            "buyPnl": -6.12,
+            "sellPnl": -166.57,
+            "buysShareOps": 0.4333,
+            "buysShareOfNegativePnl": 1,
+            "worstSymbol": {
+              "symbol": "ANKRUSDT",
+              "pnl": -110.01
+            },
+            "bestSymbol": {
+              "symbol": "ARCUSDT",
+              "pnl": 492.99
+            },
+            "pnlWithoutWorstSymbol": -62.68,
+            "pnlWithoutBestSymbol": -665.68,
+            "pnlWithoutTop3Trades": -1393.59,
+            "pnlWithoutTop5Trades": -1684.4,
+            "pnlWithoutTop10Trades": -1605.01,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 13,
+              "pnl": -9.37,
+              "expectancyR": 0.005,
+              "finalEquity": 9990.63
+            },
+            "sellOnly": {
+              "ops": 17,
+              "pnl": -163.48,
+              "expectancyR": -0.0814,
+              "finalEquity": 9836.52
+            },
+            "simNoWorstSymbol": {
+              "symbol": "ANKRUSDT",
+              "ops": 29,
+              "pnl": -66.42,
+              "finalEquity": 9933.58,
+              "expectancyR": -0.0086
+            }
+          }
+        },
+        {
+          "index": 3,
+          "label": "T3 2025-09-25 -> 2026-05-11",
+          "startMs": 1758801600000,
+          "endMs": 1778522400000,
+          "signals": 98,
+          "signalsFilledRaw": 47,
+          "signalsCancelledRaw": 51,
+          "signalSides": {
+            "BUY": 10,
+            "SELL": 88
+          },
+          "closedOps": 47,
+          "tp": 13,
+          "sl": 34,
+          "be": 0,
+          "winRate": 0.2766,
+          "winRateExclBe": 0.2766,
+          "touchedPartial": 31,
+          "partialWinners": 13,
+          "partialLosers": 18,
+          "partialShare": 0.6596,
+          "finalEquity": 12573.43,
+          "totalReturnPct": 0.2573,
+          "maxDrawdownPct": 0.0631,
+          "profitFactor": 2.1395,
+          "expectancyR": 0.5595,
+          "sumR": 26.297,
+          "totalPnl": 2573.43,
+          "totalFees": 313.1,
+          "bySide": {
+            "BUY": {
+              "ops": 4,
+              "wins": 0,
+              "losses": 4,
+              "bes": 0,
+              "winRate": 0,
+              "winRateExclBe": 0,
+              "sumR": -1.583,
+              "expectancyR": -0.3958,
+              "pnl": -188.5,
+              "touchPartial": 3
+            },
+            "SELL": {
+              "ops": 43,
+              "wins": 13,
+              "losses": 30,
+              "bes": 0,
+              "winRate": 0.3023,
+              "winRateExclBe": 0.3023,
+              "sumR": 27.88,
+              "expectancyR": 0.6484,
+              "pnl": 2761.93,
+              "touchPartial": 28
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 44,
+            "symbolsProfitable": 13,
+            "symbolsLosing": 31,
+            "grossPositivePnl": 4683.24,
+            "grossNegativePnl": -2109.84,
+            "top5PositiveShare": 0.5294,
+            "top5Winners": [
+              {
+                "symbol": "BANKUSDT",
+                "pnl": 737.55,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.993,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "4USDT",
+                "pnl": 571.37,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.869,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "CETUSUSDT",
+                "pnl": 433.65,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 3.769,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "LUMIAUSDT",
+                "pnl": 421.83,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 3.728,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "IMXUSDT",
+                "pnl": 314.7,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 3.304,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "BICOUSDT",
+                "pnl": -142.32,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.091,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "IRYSUSDT",
+                "pnl": -135.25,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.061,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "FUSDT",
+                "pnl": -129.3,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.079,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "FLOCKUSDT",
+                "pnl": -125.67,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.071,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "SANTOSUSDT",
+                "pnl": -125.05,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.053,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 47,
+            "meanR": 0.5595,
+            "medianR": -0.1999,
+            "stdevR": 1.9779,
+            "p10R": -1.0546,
+            "p25R": -1.0303,
+            "p75R": 2.8278,
+            "p90R": 3.3473,
+            "minR": -1.091,
+            "maxR": 5.9931,
+            "positiveOps": 13,
+            "negativeOps": 34,
+            "top5R": 21.771,
+            "top10R": 37.802,
+            "top5Pnl": 2484.01,
+            "top10Pnl": 4002.06,
+            "sharePnlTop1": 0.2866,
+            "sharePnlTop3": 0.6771,
+            "sharePnlTop5": 0.9653,
+            "sharePnlTop10": 1.5551,
+            "pnlWithoutTop1": 1835.88,
+            "pnlWithoutTop3": 830.87,
+            "pnlWithoutTop5": 89.43,
+            "pnlWithoutTop10": -1428.63,
+            "topTrades": [
+              {
+                "symbol": "BANKUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.993,
+                "pnl": 737.55,
+                "exit": "2026-02-03",
+                "partial": true
+              },
+              {
+                "symbol": "4USDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.869,
+                "pnl": 571.37,
+                "exit": "2026-01-31",
+                "partial": true
+              },
+              {
+                "symbol": "CETUSUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.769,
+                "pnl": 433.65,
+                "exit": "2025-12-01",
+                "partial": true
+              },
+              {
+                "symbol": "LUMIAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.728,
+                "pnl": 421.83,
+                "exit": "2026-01-29",
+                "partial": true
+              },
+              {
+                "symbol": "AVNTUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.412,
+                "pnl": 319.61,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "IMXUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.304,
+                "pnl": 314.7,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "TIAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.242,
+                "pnl": 308.8,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "ACHUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.191,
+                "pnl": 302,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "INJUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.137,
+                "pnl": 296.86,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "UMAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.156,
+                "pnl": 295.69,
+                "exit": "2025-11-03",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 34,
+            "slTouchedPartial": 18,
+            "slTouchedMeanR": -0.195,
+            "slTouchedSumR": -3.509,
+            "slUntouched": 16,
+            "slUntouchedMeanR": -1.0471,
+            "slUntouchedSumR": -16.754,
+            "tpTouched": 13,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "BICOUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.091,
+                "pnl": -142.32,
+                "partial": false
+              },
+              {
+                "symbol": "IRYSUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.061,
+                "pnl": -135.25,
+                "partial": false
+              },
+              {
+                "symbol": "FUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.079,
+                "pnl": -129.3,
+                "partial": false
+              },
+              {
+                "symbol": "FLOCKUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.071,
+                "pnl": -125.67,
+                "partial": false
+              },
+              {
+                "symbol": "SANTOSUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.053,
+                "pnl": -125.05,
+                "partial": false
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "SKYAIUSDT",
+                "status": "sl",
+                "rMultiple": -1.026,
+                "pnl": -117.32,
+                "partial": false,
+                "exit": "2026-01-19"
+              },
+              {
+                "symbol": "MONUSDT",
+                "status": "sl",
+                "rMultiple": -0.2,
+                "pnl": -25.73,
+                "partial": true,
+                "exit": "2026-03-15"
+              },
+              {
+                "symbol": "WOOUSDT",
+                "status": "sl",
+                "rMultiple": -0.207,
+                "pnl": -26.62,
+                "partial": true,
+                "exit": "2026-03-16"
+              },
+              {
+                "symbol": "CHILLGUYUSDT",
+                "status": "sl",
+                "rMultiple": -0.15,
+                "pnl": -18.83,
+                "partial": true,
+                "exit": "2026-04-21"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2025-10",
+              "ops": 7,
+              "wins": 0,
+              "losses": 7,
+              "pnl": -631.44,
+              "sumR": -6.377
+            },
+            {
+              "month": "2025-11",
+              "ops": 17,
+              "wins": 9,
+              "losses": 8,
+              "pnl": 2137.72,
+              "sumR": 23.329
+            },
+            {
+              "month": "2025-12",
+              "ops": 9,
+              "wins": 1,
+              "losses": 8,
+              "pnl": 43.05,
+              "sumR": 0.469
+            },
+            {
+              "month": "2026-01",
+              "ops": 4,
+              "wins": 2,
+              "losses": 2,
+              "pnl": 757.41,
+              "sumR": 6.545
+            },
+            {
+              "month": "2026-02",
+              "ops": 2,
+              "wins": 1,
+              "losses": 1,
+              "pnl": 595.24,
+              "sumR": 4.902
+            },
+            {
+              "month": "2026-03",
+              "ops": 5,
+              "wins": 0,
+              "losses": 5,
+              "pnl": -149.33,
+              "sumR": -1.162
+            },
+            {
+              "month": "2026-04",
+              "ops": 3,
+              "wins": 0,
+              "losses": 3,
+              "pnl": -179.22,
+              "sumR": -1.409
+            }
+          ],
+          "causes": {
+            "buyPnl": -188.5,
+            "sellPnl": 2761.93,
+            "buysShareOps": 0.0851,
+            "buysShareOfNegativePnl": null,
+            "worstSymbol": {
+              "symbol": "BICOUSDT",
+              "pnl": -142.32
+            },
+            "bestSymbol": {
+              "symbol": "BANKUSDT",
+              "pnl": 737.55
+            },
+            "pnlWithoutWorstSymbol": 2715.75,
+            "pnlWithoutBestSymbol": 1835.88,
+            "pnlWithoutTop3Trades": 830.87,
+            "pnlWithoutTop5Trades": 89.43,
+            "pnlWithoutTop10Trades": -1428.63,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 4,
+              "pnl": -157.63,
+              "expectancyR": -0.3958,
+              "finalEquity": 9842.37
+            },
+            "sellOnly": {
+              "ops": 43,
+              "pnl": 2774.8,
+              "expectancyR": 0.6484,
+              "finalEquity": 12774.8
+            },
+            "simNoWorstSymbol": {
+              "symbol": "BICOUSDT",
+              "ops": 46,
+              "pnl": 2712.12,
+              "finalEquity": 12712.12,
+              "expectancyR": 0.5954
+            }
+          }
+        },
+        {
+          "index": 4,
+          "label": "T4 2026-05-11 -> 2026-12-26",
+          "startMs": 1778522400000,
+          "endMs": 1798243200000,
+          "signals": 100,
+          "signalsFilledRaw": 58,
+          "signalsCancelledRaw": 42,
+          "signalSides": {
+            "BUY": 16,
+            "SELL": 84
+          },
+          "closedOps": 58,
+          "tp": 6,
+          "sl": 52,
+          "be": 0,
+          "winRate": 0.1034,
+          "winRateExclBe": 0.1034,
+          "touchedPartial": 37,
+          "partialWinners": 6,
+          "partialLosers": 31,
+          "partialShare": 0.6379,
+          "finalEquity": 9656,
+          "totalReturnPct": -0.0344,
+          "maxDrawdownPct": 0.2149,
+          "profitFactor": 0.8699,
+          "expectancyR": -0.0291,
+          "sumR": -1.685,
+          "totalPnl": -344,
+          "totalFees": 424.17,
+          "bySide": {
+            "BUY": {
+              "ops": 11,
+              "wins": 0,
+              "losses": 11,
+              "bes": 0,
+              "winRate": 0,
+              "winRateExclBe": 0,
+              "sumR": -6.247,
+              "expectancyR": -0.568,
+              "pnl": -563.37,
+              "touchPartial": 6
+            },
+            "SELL": {
+              "ops": 47,
+              "wins": 6,
+              "losses": 41,
+              "bes": 0,
+              "winRate": 0.1277,
+              "winRateExclBe": 0.1277,
+              "sumR": 4.562,
+              "expectancyR": 0.0971,
+              "pnl": 219.38,
+              "touchPartial": 31
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 54,
+            "symbolsProfitable": 6,
+            "symbolsLosing": 48,
+            "grossPositivePnl": 2300.91,
+            "grossNegativePnl": -2644.95,
+            "top5PositiveShare": 0.8654,
+            "top5Winners": [
+              {
+                "symbol": "YFIUSDT",
+                "pnl": 530.99,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.599,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "TRUSTUSDT",
+                "pnl": 476.2,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.287,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "ARPAUSDT",
+                "pnl": 347.13,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.407,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "MEUSDT",
+                "pnl": 319.44,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.057,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "HYPERUSDT",
+                "pnl": 317.37,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.035,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "ENJUSDT",
+                "pnl": -198.79,
+                "trades": 2,
+                "wins": 0,
+                "losses": 2,
+                "sumR": -2.215,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "AVAXUSDT",
+                "pnl": -106.5,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.127,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BERAUSDT",
+                "pnl": -105.83,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.083,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "MONUSDT",
+                "pnl": -105.71,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.056,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "YBUSDT",
+                "pnl": -104.66,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.071,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 58,
+            "meanR": -0.0291,
+            "medianR": -0.2242,
+            "stdevR": 1.6364,
+            "p10R": -1.1022,
+            "p25R": -1.0532,
+            "p75R": -0.1817,
+            "p90R": 1.0714,
+            "minR": -1.1686,
+            "maxR": 5.5988,
+            "positiveOps": 6,
+            "negativeOps": 52,
+            "top5R": 23.385,
+            "top10R": 26.673,
+            "top5Pnl": 1991.13,
+            "top10Pnl": 2245.62,
+            "sharePnlTop1": -1.5436,
+            "sharePnlTop3": -3.937,
+            "sharePnlTop5": -5.7882,
+            "sharePnlTop10": -6.528,
+            "pnlWithoutTop1": -874.99,
+            "pnlWithoutTop3": -1698.32,
+            "pnlWithoutTop5": -2335.13,
+            "pnlWithoutTop10": -2589.61,
+            "topTrades": [
+              {
+                "symbol": "YFIUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.599,
+                "pnl": 530.99,
+                "exit": "2026-11-14",
+                "partial": true
+              },
+              {
+                "symbol": "TRUSTUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.287,
+                "pnl": 476.2,
+                "exit": "2026-11-14",
+                "partial": true
+              },
+              {
+                "symbol": "ARPAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.407,
+                "pnl": 347.13,
+                "exit": "2026-10-18",
+                "partial": true
+              },
+              {
+                "symbol": "MEUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.057,
+                "pnl": 319.44,
+                "exit": "2026-10-18",
+                "partial": true
+              },
+              {
+                "symbol": "HYPERUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.035,
+                "pnl": 317.37,
+                "exit": "2026-10-18",
+                "partial": true
+              },
+              {
+                "symbol": "IMXUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.936,
+                "pnl": 309.78,
+                "exit": "2026-10-18",
+                "partial": true
+              },
+              {
+                "symbol": "COLLECTUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.156,
+                "pnl": -12.95,
+                "exit": "2026-08-27",
+                "partial": true
+              },
+              {
+                "symbol": "PENDLEUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.172,
+                "pnl": -14,
+                "exit": "2026-10-15",
+                "partial": true
+              },
+              {
+                "symbol": "BILLUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -14.03,
+                "exit": "2026-07-08",
+                "partial": true
+              },
+              {
+                "symbol": "ICPUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.171,
+                "pnl": -14.33,
+                "exit": "2026-08-21",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 52,
+            "slTouchedPartial": 31,
+            "slTouchedMeanR": -0.2062,
+            "slTouchedSumR": -6.391,
+            "slUntouched": 21,
+            "slUntouchedMeanR": -1.0769,
+            "slUntouchedSumR": -22.614,
+            "tpTouched": 6,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "AVAXUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.127,
+                "pnl": -106.5,
+                "partial": false
+              },
+              {
+                "symbol": "BERAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.083,
+                "pnl": -105.83,
+                "partial": false
+              },
+              {
+                "symbol": "MONUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.056,
+                "pnl": -105.71,
+                "partial": false
+              },
+              {
+                "symbol": "YBUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.071,
+                "pnl": -104.66,
+                "partial": false
+              },
+              {
+                "symbol": "ADAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.106,
+                "pnl": -104.62,
+                "partial": false
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "CROSSUSDT",
+                "status": "sl",
+                "rMultiple": -1.025,
+                "pnl": -102.33,
+                "partial": false,
+                "exit": "2026-05-14"
+              },
+              {
+                "symbol": "QNTUSDT",
+                "status": "sl",
+                "rMultiple": -1.051,
+                "pnl": -103.8,
+                "partial": false,
+                "exit": "2026-05-16"
+              },
+              {
+                "symbol": "BTRUSDT",
+                "status": "sl",
+                "rMultiple": -1.042,
+                "pnl": -89.54,
+                "partial": false,
+                "exit": "2026-08-07"
+              },
+              {
+                "symbol": "ICPUSDT",
+                "status": "sl",
+                "rMultiple": -0.171,
+                "pnl": -14.33,
+                "partial": true,
+                "exit": "2026-08-21"
+              },
+              {
+                "symbol": "NEARUSDT",
+                "status": "sl",
+                "rMultiple": -1.038,
+                "pnl": -87.01,
+                "partial": false,
+                "exit": "2026-08-21"
+              },
+              {
+                "symbol": "COLLECTUSDT",
+                "status": "sl",
+                "rMultiple": -0.156,
+                "pnl": -12.95,
+                "partial": true,
+                "exit": "2026-08-27"
+              },
+              {
+                "symbol": "SUSDT",
+                "status": "sl",
+                "rMultiple": -1.056,
+                "pnl": -87.34,
+                "partial": false,
+                "exit": "2026-09-06"
+              },
+              {
+                "symbol": "ZRXUSDT",
+                "status": "sl",
+                "rMultiple": -0.185,
+                "pnl": -15.06,
+                "partial": true,
+                "exit": "2026-09-23"
+              },
+              {
+                "symbol": "GUAUSDT",
+                "status": "sl",
+                "rMultiple": -0.163,
+                "pnl": -16.03,
+                "partial": true,
+                "exit": "2026-12-03"
+              },
+              {
+                "symbol": "COWUSDT",
+                "status": "sl",
+                "rMultiple": -0.179,
+                "pnl": -17.46,
+                "partial": true,
+                "exit": "2026-12-20"
+              },
+              {
+                "symbol": "VVVUSDT",
+                "status": "sl",
+                "rMultiple": -0.18,
+                "pnl": -17.55,
+                "partial": true,
+                "exit": "2026-12-21"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2026-05",
+              "ops": 12,
+              "wins": 0,
+              "losses": 12,
+              "pnl": -998.11,
+              "sumR": -10.333
+            },
+            {
+              "month": "2026-06",
+              "ops": 3,
+              "wins": 0,
+              "losses": 3,
+              "pnl": -125.67,
+              "sumR": -1.395
+            },
+            {
+              "month": "2026-07",
+              "ops": 5,
+              "wins": 0,
+              "losses": 5,
+              "pnl": -259.84,
+              "sumR": -2.957
+            },
+            {
+              "month": "2026-08",
+              "ops": 7,
+              "wins": 0,
+              "losses": 7,
+              "pnl": -346.97,
+              "sumR": -4.09
+            },
+            {
+              "month": "2026-09",
+              "ops": 4,
+              "wins": 0,
+              "losses": 4,
+              "pnl": -138.95,
+              "sumR": -1.688
+            },
+            {
+              "month": "2026-10",
+              "ops": 13,
+              "wins": 4,
+              "losses": 9,
+              "pnl": 1002.19,
+              "sumR": 12.9
+            },
+            {
+              "month": "2026-11",
+              "ops": 6,
+              "wins": 2,
+              "losses": 4,
+              "pnl": 672.71,
+              "sumR": 7.411
+            },
+            {
+              "month": "2026-12",
+              "ops": 8,
+              "wins": 0,
+              "losses": 8,
+              "pnl": -149.36,
+              "sumR": -1.532
+            }
+          ],
+          "causes": {
+            "buyPnl": -563.37,
+            "sellPnl": 219.38,
+            "buysShareOps": 0.1897,
+            "buysShareOfNegativePnl": 0.7197,
+            "worstSymbol": {
+              "symbol": "ENJUSDT",
+              "pnl": -198.79
+            },
+            "bestSymbol": {
+              "symbol": "YFIUSDT",
+              "pnl": 530.99
+            },
+            "pnlWithoutWorstSymbol": -145.21,
+            "pnlWithoutBestSymbol": -874.99,
+            "pnlWithoutTop3Trades": -1698.32,
+            "pnlWithoutTop5Trades": -2335.13,
+            "pnlWithoutTop10Trades": -2589.61,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 11,
+              "pnl": -608.47,
+              "expectancyR": -0.568,
+              "finalEquity": 9391.53
+            },
+            "sellOnly": {
+              "ops": 47,
+              "pnl": 281.61,
+              "expectancyR": 0.0971,
+              "finalEquity": 10281.61
+            },
+            "simNoWorstSymbol": {
+              "symbol": "ENJUSDT",
+              "ops": 56,
+              "pnl": -122.36,
+              "finalEquity": 9877.64,
+              "expectancyR": 0.0095
+            }
+          }
+        }
+      ]
+    },
+    "partial": {
+      "label": "LHS03 parcial sin gate ultra + BE parcial 50%",
+      "signalsTotal": 485,
+      "filledTotal": 259,
+      "cancelledTotal": 226,
+      "touchPartialTotal": 168,
+      "year": {
+        "closedOps": 259,
+        "tp": 53,
+        "sl": 206,
+        "be": 0,
+        "touchedPartial": 168,
+        "finalEquity": 18345.69,
+        "totalReturnPct": 0.8346,
+        "maxDrawdownPct": 0.3625,
+        "profitFactor": 1.4406,
+        "expectancyR": 0.2992,
+        "sumR": 77.48,
+        "totalPnl": 8345.69,
+        "totalFees": 2786.8,
+        "bySide": {
+          "BUY": {
+            "ops": 62,
+            "wins": 9,
+            "losses": 53,
+            "bes": 0,
+            "winRate": 0.1452,
+            "winRateExclBe": 0.1452,
+            "sumR": -2.352,
+            "expectancyR": -0.0379,
+            "pnl": -1066.47,
+            "touchPartial": 38
+          },
+          "SELL": {
+            "ops": 197,
+            "wins": 44,
+            "losses": 153,
+            "bes": 0,
+            "winRate": 0.2234,
+            "winRateExclBe": 0.2234,
+            "sumR": 79.832,
+            "expectancyR": 0.4052,
+            "pnl": 9412.16,
+            "touchPartial": 130
+          }
+        },
+        "rDist": {
+          "n": 259,
+          "meanR": 0.2992,
+          "medianR": -0.2049,
+          "stdevR": 1.8709,
+          "p10R": -1.0709,
+          "p25R": -1.0483,
+          "p75R": -0.1602,
+          "p90R": 3.6637,
+          "minR": -1.1686,
+          "maxR": 7.8105,
+          "positiveOps": 53,
+          "negativeOps": 206,
+          "top5R": 30.704,
+          "top10R": 55.721,
+          "top5Pnl": 4983.43,
+          "top10Pnl": 8476.13,
+          "sharePnlTop1": 0.1421,
+          "sharePnlTop3": 0.3826,
+          "sharePnlTop5": 0.5971,
+          "sharePnlTop10": 1.0156,
+          "pnlWithoutTop1": 7160.08,
+          "pnlWithoutTop3": 5152.65,
+          "pnlWithoutTop5": 3362.27,
+          "pnlWithoutTop10": -130.44
+        },
+        "symbols": {
+          "symbolsTraded": 189,
+          "symbolsProfitable": 47,
+          "symbolsLosing": 142,
+          "grossPositivePnl": 24326.24,
+          "grossNegativePnl": -15980.49,
+          "top5PositiveShare": 0.2071,
+          "top5Winners": [
+            {
+              "symbol": "BANKUSDT",
+              "pnl": 1185.62,
+              "trades": 1,
+              "wins": 1,
+              "losses": 0,
+              "sumR": 5.993,
+              "sides": {
+                "BUY": 0,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "EULUSDT",
+              "pnl": 1031.9,
+              "trades": 1,
+              "wins": 1,
+              "losses": 0,
+              "sumR": 7.81,
+              "sides": {
+                "BUY": 0,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "IMXUSDT",
+              "pnl": 963.82,
+              "trades": 2,
+              "wins": 2,
+              "losses": 0,
+              "sumR": 7.24,
+              "sides": {
+                "BUY": 0,
+                "SELL": 2
+              }
+            },
+            {
+              "symbol": "TIAUSDT",
+              "pnl": 938.37,
+              "trades": 2,
+              "wins": 2,
+              "losses": 0,
+              "sumR": 7.869,
+              "sides": {
+                "BUY": 1,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "4USDT",
+              "pnl": 918.47,
+              "trades": 1,
+              "wins": 1,
+              "losses": 0,
+              "sumR": 4.869,
+              "sides": {
+                "BUY": 0,
+                "SELL": 1
+              }
+            }
+          ],
+          "top5Losers": [
+            {
+              "symbol": "LINEAUSDT",
+              "pnl": -435.11,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -2.169,
+              "sides": {
+                "BUY": 0,
+                "SELL": 2
+              }
+            },
+            {
+              "symbol": "AVAUSDT",
+              "pnl": -371.76,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -2.194,
+              "sides": {
+                "BUY": 0,
+                "SELL": 2
+              }
+            },
+            {
+              "symbol": "AVAXUSDT",
+              "pnl": -350.34,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -2.2,
+              "sides": {
+                "BUY": 1,
+                "SELL": 1
+              }
+            },
+            {
+              "symbol": "POWERUSDT",
+              "pnl": -339.64,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -2.124,
+              "sides": {
+                "BUY": 0,
+                "SELL": 2
+              }
+            },
+            {
+              "symbol": "QNTUSDT",
+              "pnl": -338.79,
+              "trades": 2,
+              "wins": 0,
+              "losses": 2,
+              "sumR": -2.091,
+              "sides": {
+                "BUY": 1,
+                "SELL": 1
+              }
+            }
+          ]
+        }
+      },
+      "quarters": [
+        {
+          "index": 1,
+          "label": "T1 2024-06-26 -> 2025-02-09",
+          "startMs": 1719360000000,
+          "endMs": 1739080800000,
+          "signals": 66,
+          "signalsFilledRaw": 31,
+          "signalsCancelledRaw": 35,
+          "signalSides": {
+            "BUY": 16,
+            "SELL": 50
+          },
+          "closedOps": 31,
+          "tp": 13,
+          "sl": 18,
+          "be": 0,
+          "winRate": 0.4194,
+          "winRateExclBe": 0.4194,
+          "touchedPartial": 24,
+          "partialWinners": 13,
+          "partialLosers": 11,
+          "partialShare": 0.7742,
+          "finalEquity": 14658.98,
+          "totalReturnPct": 0.4659,
+          "maxDrawdownPct": 0.0674,
+          "profitFactor": 5.2699,
+          "expectancyR": 1.3381,
+          "sumR": 41.48,
+          "totalPnl": 4658.98,
+          "totalFees": 207.67,
+          "bySide": {
+            "BUY": {
+              "ops": 10,
+              "wins": 5,
+              "losses": 5,
+              "bes": 0,
+              "winRate": 0.5,
+              "winRateExclBe": 0.5,
+              "sumR": 10.297,
+              "expectancyR": 1.0297,
+              "pnl": 1124.15,
+              "touchPartial": 7
+            },
+            "SELL": {
+              "ops": 21,
+              "wins": 8,
+              "losses": 13,
+              "bes": 0,
+              "winRate": 0.381,
+              "winRateExclBe": 0.381,
+              "sumR": 31.183,
+              "expectancyR": 1.4849,
+              "pnl": 3534.83,
+              "touchPartial": 17
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 28,
+            "symbolsProfitable": 13,
+            "symbolsLosing": 15,
+            "grossPositivePnl": 5479.39,
+            "grossNegativePnl": -820.4,
+            "top5PositiveShare": 0.5302,
+            "top5Winners": [
+              {
+                "symbol": "CELOUSDT",
+                "pnl": 712.25,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 6.015,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BATUSDT",
+                "pnl": 597.29,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.046,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "XLMUSDT",
+                "pnl": 557.4,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.71,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BSVUSDT",
+                "pnl": 528.07,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.46,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "TIAUSDT",
+                "pnl": 510.18,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.627,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "ACHUSDT",
+                "pnl": -123.79,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.052,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "PIXELUSDT",
+                "pnl": -122.95,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.045,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "CHRUSDT",
+                "pnl": -122.64,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.055,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "CFXUSDT",
+                "pnl": -121.21,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.087,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "WUSDT",
+                "pnl": -120.41,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.07,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 31,
+            "meanR": 1.3381,
+            "medianR": -0.1761,
+            "stdevR": 2.4415,
+            "p10R": -1.0598,
+            "p25R": -0.1948,
+            "p75R": 4.0808,
+            "p90R": 4.7102,
+            "minR": -1.0873,
+            "maxR": 6.0152,
+            "positiveOps": 13,
+            "negativeOps": 18,
+            "top5R": 25.455,
+            "top10R": 46.264,
+            "top5Pnl": 2958.11,
+            "top10Pnl": 5210.33,
+            "sharePnlTop1": 0.1529,
+            "sharePnlTop3": 0.4019,
+            "sharePnlTop5": 0.6349,
+            "sharePnlTop10": 1.1183,
+            "pnlWithoutTop1": 3946.73,
+            "pnlWithoutTop3": 2786.35,
+            "pnlWithoutTop5": 1700.87,
+            "pnlWithoutTop10": -551.35,
+            "topTrades": [
+              {
+                "symbol": "CELOUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 6.015,
+                "pnl": 712.25,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "BATUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.046,
+                "pnl": 597.29,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "ENJUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.056,
+                "pnl": 563.1,
+                "exit": "2024-08-04",
+                "partial": true
+              },
+              {
+                "symbol": "XLMUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.71,
+                "pnl": 557.4,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "BSVUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.46,
+                "pnl": 528.07,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "TIAUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 4.627,
+                "pnl": 510.18,
+                "exit": "2024-11-23",
+                "partial": true
+              },
+              {
+                "symbol": "JTOUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 4.54,
+                "pnl": 488.92,
+                "exit": "2024-07-29",
+                "partial": true
+              },
+              {
+                "symbol": "AXLUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.931,
+                "pnl": 463.85,
+                "exit": "2025-02-02",
+                "partial": true
+              },
+              {
+                "symbol": "CYBERUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.231,
+                "pnl": 424.52,
+                "exit": "2024-07-05",
+                "partial": true
+              },
+              {
+                "symbol": "UMAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.648,
+                "pnl": 364.75,
+                "exit": "2024-07-04",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 18,
+            "slTouchedPartial": 11,
+            "slTouchedMeanR": -0.1821,
+            "slTouchedSumR": -2.003,
+            "slUntouched": 7,
+            "slUntouchedMeanR": -1.0626,
+            "slUntouchedSumR": -7.438,
+            "tpTouched": 13,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "ENJUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.069,
+                "pnl": -125.97,
+                "partial": false
+              },
+              {
+                "symbol": "ENJUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -1.06,
+                "pnl": -124.62,
+                "partial": false
+              },
+              {
+                "symbol": "ACHUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -1.052,
+                "pnl": -123.79,
+                "partial": false
+              },
+              {
+                "symbol": "PIXELUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -1.045,
+                "pnl": -122.95,
+                "partial": false
+              },
+              {
+                "symbol": "CHRUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.055,
+                "pnl": -122.64,
+                "partial": false
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "JTOUSDT",
+                "status": "tp",
+                "rMultiple": 4.54,
+                "pnl": 488.92,
+                "partial": true,
+                "exit": "2024-07-29"
+              },
+              {
+                "symbol": "DUSKUSDT",
+                "status": "sl",
+                "rMultiple": -0.193,
+                "pnl": -22.62,
+                "partial": true,
+                "exit": "2024-08-23"
+              },
+              {
+                "symbol": "BELUSDT",
+                "status": "tp",
+                "rMultiple": 0.901,
+                "pnl": 105.18,
+                "partial": true,
+                "exit": "2024-09-14"
+              },
+              {
+                "symbol": "BLURUSDT",
+                "status": "sl",
+                "rMultiple": -0.176,
+                "pnl": -20.75,
+                "partial": true,
+                "exit": "2024-09-20"
+              },
+              {
+                "symbol": "ACHUSDT",
+                "status": "sl",
+                "rMultiple": -1.052,
+                "pnl": -123.79,
+                "partial": false,
+                "exit": "2024-09-27"
+              },
+              {
+                "symbol": "ENJUSDT",
+                "status": "sl",
+                "rMultiple": -1.06,
+                "pnl": -124.62,
+                "partial": false,
+                "exit": "2024-09-27"
+              },
+              {
+                "symbol": "PIXELUSDT",
+                "status": "sl",
+                "rMultiple": -1.045,
+                "pnl": -122.95,
+                "partial": false,
+                "exit": "2024-09-27"
+              },
+              {
+                "symbol": "TIAUSDT",
+                "status": "tp",
+                "rMultiple": 4.627,
+                "pnl": 510.18,
+                "partial": true,
+                "exit": "2024-11-23"
+              },
+              {
+                "symbol": "NMRUSDT",
+                "status": "tp",
+                "rMultiple": 2.212,
+                "pnl": 255.21,
+                "partial": true,
+                "exit": "2024-12-01"
+              },
+              {
+                "symbol": "HBARUSDT",
+                "status": "tp",
+                "rMultiple": 1.544,
+                "pnl": 179.39,
+                "partial": true,
+                "exit": "2025-01-18"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2024-07",
+              "ops": 5,
+              "wins": 3,
+              "losses": 2,
+              "pnl": 1137.08,
+              "sumR": 11.157
+            },
+            {
+              "month": "2024-08",
+              "ops": 2,
+              "wins": 1,
+              "losses": 1,
+              "pnl": 540.47,
+              "sumR": 4.863
+            },
+            {
+              "month": "2024-09",
+              "ops": 5,
+              "wins": 1,
+              "losses": 4,
+              "pnl": -286.93,
+              "sumR": -2.433
+            },
+            {
+              "month": "2024-10",
+              "ops": 7,
+              "wins": 0,
+              "losses": 7,
+              "pnl": -243.01,
+              "sumR": -2.112
+            },
+            {
+              "month": "2024-11",
+              "ops": 2,
+              "wins": 1,
+              "losses": 1,
+              "pnl": 388.97,
+              "sumR": 3.54
+            },
+            {
+              "month": "2024-12",
+              "ops": 3,
+              "wins": 1,
+              "losses": 2,
+              "pnl": 106.1,
+              "sumR": 0.947
+            },
+            {
+              "month": "2025-01",
+              "ops": 2,
+              "wins": 1,
+              "losses": 1,
+              "pnl": 157.44,
+              "sumR": 1.355
+            },
+            {
+              "month": "2025-02",
+              "ops": 5,
+              "wins": 5,
+              "losses": 0,
+              "pnl": 2858.85,
+              "sumR": 24.163
+            }
+          ],
+          "causes": {
+            "buyPnl": 1124.15,
+            "sellPnl": 3534.83,
+            "buysShareOps": 0.3226,
+            "buysShareOfNegativePnl": null,
+            "worstSymbol": {
+              "symbol": "ACHUSDT",
+              "pnl": -123.79
+            },
+            "bestSymbol": {
+              "symbol": "CELOUSDT",
+              "pnl": 712.25
+            },
+            "pnlWithoutWorstSymbol": 4782.77,
+            "pnlWithoutBestSymbol": 3946.73,
+            "pnlWithoutTop3Trades": 2786.35,
+            "pnlWithoutTop5Trades": 1700.87,
+            "pnlWithoutTop10Trades": -551.35,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 10,
+              "pnl": 1051.92,
+              "expectancyR": 1.0297,
+              "finalEquity": 11051.92
+            },
+            "sellOnly": {
+              "ops": 21,
+              "pnl": 3263.74,
+              "expectancyR": 1.4849,
+              "finalEquity": 13263.74
+            },
+            "simNoWorstSymbol": {
+              "symbol": "ACHUSDT",
+              "ops": 30,
+              "pnl": 4818.24,
+              "finalEquity": 14818.24,
+              "expectancyR": 1.4177
+            }
+          }
+        },
+        {
+          "index": 2,
+          "label": "T2 2025-02-09 -> 2025-09-25",
+          "startMs": 1739080800000,
+          "endMs": 1758801600000,
+          "signals": 80,
+          "signalsFilledRaw": 49,
+          "signalsCancelledRaw": 31,
+          "signalSides": {
+            "BUY": 21,
+            "SELL": 59
+          },
+          "closedOps": 49,
+          "tp": 7,
+          "sl": 42,
+          "be": 0,
+          "winRate": 0.1429,
+          "winRateExclBe": 0.1429,
+          "touchedPartial": 28,
+          "partialWinners": 7,
+          "partialLosers": 21,
+          "partialShare": 0.5714,
+          "finalEquity": 9557.54,
+          "totalReturnPct": -0.0442,
+          "maxDrawdownPct": 0.0929,
+          "profitFactor": 0.8317,
+          "expectancyR": -0.0733,
+          "sumR": -3.589,
+          "totalPnl": -442.46,
+          "totalFees": 333.43,
+          "bySide": {
+            "BUY": {
+              "ops": 20,
+              "wins": 2,
+              "losses": 18,
+              "bes": 0,
+              "winRate": 0.1,
+              "winRateExclBe": 0.1,
+              "sumR": -4.254,
+              "expectancyR": -0.2127,
+              "pnl": -439.28,
+              "touchPartial": 12
+            },
+            "SELL": {
+              "ops": 29,
+              "wins": 5,
+              "losses": 24,
+              "bes": 0,
+              "winRate": 0.1724,
+              "winRateExclBe": 0.1724,
+              "sumR": 0.665,
+              "expectancyR": 0.0229,
+              "pnl": -3.18,
+              "touchPartial": 16
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 45,
+            "symbolsProfitable": 7,
+            "symbolsLosing": 38,
+            "grossPositivePnl": 2047.35,
+            "grossNegativePnl": -2489.8,
+            "top5PositiveShare": 0.8842,
+            "top5Winners": [
+              {
+                "symbol": "ARCUSDT",
+                "pnl": 481.84,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.044,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "BTCUSDT",
+                "pnl": 474.12,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.002,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "MOCAUSDT",
+                "pnl": 385.68,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.022,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "ONGUSDT",
+                "pnl": 313.21,
+                "trades": 2,
+                "wins": 1,
+                "losses": 1,
+                "sumR": 3.279,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "CAKEUSDT",
+                "pnl": 155.35,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 1.604,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "AXLUSDT",
+                "pnl": -124.67,
+                "trades": 2,
+                "wins": 0,
+                "losses": 2,
+                "sumR": -1.219,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "1000XECUSDT",
+                "pnl": -111.79,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.156,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "GUNUSDT",
+                "pnl": -111,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.054,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "MASKUSDT",
+                "pnl": -107.47,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.05,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "MOVEUSDT",
+                "pnl": -107.24,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.049,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 49,
+            "meanR": -0.0733,
+            "medianR": -0.1935,
+            "stdevR": 1.5326,
+            "p10R": -1.0701,
+            "p25R": -1.0535,
+            "p75R": -0.1635,
+            "p90R": 1.7493,
+            "minR": -1.1562,
+            "maxR": 5.0441,
+            "positiveOps": 7,
+            "negativeOps": 42,
+            "top5R": 19.87,
+            "top10R": 22.355,
+            "top5Pnl": 1896.94,
+            "top10Pnl": 2143.05,
+            "sharePnlTop1": -1.089,
+            "sharePnlTop3": -3.0322,
+            "sharePnlTop5": -4.2872,
+            "sharePnlTop10": -4.8435,
+            "pnlWithoutTop1": -924.31,
+            "pnlWithoutTop3": -1784.11,
+            "pnlWithoutTop5": -2339.4,
+            "pnlWithoutTop10": -2585.52,
+            "topTrades": [
+              {
+                "symbol": "ARCUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.044,
+                "pnl": 481.84,
+                "exit": "2025-03-07",
+                "partial": true
+              },
+              {
+                "symbol": "BTCUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 5.002,
+                "pnl": 474.12,
+                "exit": "2025-04-22",
+                "partial": true
+              },
+              {
+                "symbol": "MOCAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.022,
+                "pnl": 385.68,
+                "exit": "2025-05-31",
+                "partial": true
+              },
+              {
+                "symbol": "ONGUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.472,
+                "pnl": 331.88,
+                "exit": "2025-06-01",
+                "partial": true
+              },
+              {
+                "symbol": "BSVUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 2.33,
+                "pnl": 223.42,
+                "exit": "2025-06-01",
+                "partial": true
+              },
+              {
+                "symbol": "CAKEUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 1.604,
+                "pnl": 155.35,
+                "exit": "2025-09-01",
+                "partial": true
+              },
+              {
+                "symbol": "BICOUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 1.331,
+                "pnl": 134.42,
+                "exit": "2025-07-28",
+                "partial": true
+              },
+              {
+                "symbol": "CHILLGUYUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.139,
+                "pnl": -13.67,
+                "exit": "2025-04-28",
+                "partial": true
+              },
+              {
+                "symbol": "ALCHUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -0.153,
+                "pnl": -14.82,
+                "exit": "2025-02-24",
+                "partial": true
+              },
+              {
+                "symbol": "TURBOUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -15.18,
+                "exit": "2025-04-21",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 42,
+            "slTouchedPartial": 21,
+            "slTouchedMeanR": -0.1968,
+            "slTouchedSumR": -4.133,
+            "slUntouched": 21,
+            "slUntouchedMeanR": -1.0601,
+            "slUntouchedSumR": -22.262,
+            "tpTouched": 7,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "1000XECUSDT",
+                "side": "BUY",
+                "status": "sl",
+                "rMultiple": -1.156,
+                "pnl": -111.79,
+                "partial": false
+              },
+              {
+                "symbol": "GUNUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.054,
+                "pnl": -111,
+                "partial": false
+              },
+              {
+                "symbol": "MASKUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.05,
+                "pnl": -107.47,
+                "partial": false
+              },
+              {
+                "symbol": "MOVEUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.049,
+                "pnl": -107.24,
+                "partial": false
+              },
+              {
+                "symbol": "1000PEPEUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.047,
+                "pnl": -107.11,
+                "partial": false
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "TAOUSDT",
+                "status": "sl",
+                "rMultiple": -1.036,
+                "pnl": -103.58,
+                "partial": false,
+                "exit": "2025-02-21"
+              },
+              {
+                "symbol": "TURBOUSDT",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -15.18,
+                "partial": true,
+                "exit": "2025-04-21"
+              },
+              {
+                "symbol": "BTCUSDT",
+                "status": "tp",
+                "rMultiple": 5.002,
+                "pnl": 474.12,
+                "partial": true,
+                "exit": "2025-04-22"
+              },
+              {
+                "symbol": "MINAUSDT",
+                "status": "sl",
+                "rMultiple": -1.071,
+                "pnl": -106.64,
+                "partial": false,
+                "exit": "2025-04-25"
+              },
+              {
+                "symbol": "CHILLGUYUSDT",
+                "status": "sl",
+                "rMultiple": -0.139,
+                "pnl": -13.67,
+                "partial": true,
+                "exit": "2025-04-28"
+              },
+              {
+                "symbol": "BSVUSDT",
+                "status": "sl",
+                "rMultiple": -0.171,
+                "pnl": -16.79,
+                "partial": true,
+                "exit": "2025-05-09"
+              },
+              {
+                "symbol": "ZECUSDT",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -15.77,
+                "partial": true,
+                "exit": "2025-05-09"
+              },
+              {
+                "symbol": "BSVUSDT",
+                "status": "sl",
+                "rMultiple": -1.06,
+                "pnl": -103.89,
+                "partial": false,
+                "exit": "2025-05-10"
+              },
+              {
+                "symbol": "ANKRUSDT",
+                "status": "sl",
+                "rMultiple": -1.07,
+                "pnl": -104.85,
+                "partial": false,
+                "exit": "2025-05-10"
+              },
+              {
+                "symbol": "EDUUSDT",
+                "status": "sl",
+                "rMultiple": -0.18,
+                "pnl": -17.29,
+                "partial": true,
+                "exit": "2025-05-22"
+              },
+              {
+                "symbol": "SYRUPUSDT",
+                "status": "sl",
+                "rMultiple": -0.163,
+                "pnl": -15.65,
+                "partial": true,
+                "exit": "2025-05-25"
+              },
+              {
+                "symbol": "PAXGUSDT",
+                "status": "sl",
+                "rMultiple": -0.493,
+                "pnl": -50.99,
+                "partial": true,
+                "exit": "2025-06-22"
+              },
+              {
+                "symbol": "AAVEUSDT",
+                "status": "sl",
+                "rMultiple": -0.21,
+                "pnl": -21.58,
+                "partial": true,
+                "exit": "2025-07-09"
+              },
+              {
+                "symbol": "PROMUSDT",
+                "status": "sl",
+                "rMultiple": -0.187,
+                "pnl": -19.18,
+                "partial": true,
+                "exit": "2025-07-15"
+              },
+              {
+                "symbol": "AXLUSDT",
+                "status": "sl",
+                "rMultiple": -1.046,
+                "pnl": -106.89,
+                "partial": false,
+                "exit": "2025-07-18"
+              },
+              {
+                "symbol": "AEROUSDT",
+                "status": "sl",
+                "rMultiple": -0.183,
+                "pnl": -18.52,
+                "partial": true,
+                "exit": "2025-07-21"
+              },
+              {
+                "symbol": "BICOUSDT",
+                "status": "tp",
+                "rMultiple": 1.331,
+                "pnl": 134.42,
+                "partial": true,
+                "exit": "2025-07-28"
+              },
+              {
+                "symbol": "KMNOUSDT",
+                "status": "sl",
+                "rMultiple": -1.028,
+                "pnl": -100.65,
+                "partial": false,
+                "exit": "2025-08-14"
+              },
+              {
+                "symbol": "AVAXUSDT",
+                "status": "sl",
+                "rMultiple": -1.073,
+                "pnl": -104.89,
+                "partial": false,
+                "exit": "2025-09-09"
+              },
+              {
+                "symbol": "1000XECUSDT",
+                "status": "sl",
+                "rMultiple": -1.156,
+                "pnl": -111.79,
+                "partial": false,
+                "exit": "2025-09-13"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2025-02",
+              "ops": 5,
+              "wins": 0,
+              "losses": 5,
+              "pnl": -430.89,
+              "sumR": -4.371
+            },
+            {
+              "month": "2025-03",
+              "ops": 5,
+              "wins": 1,
+              "losses": 4,
+              "pnl": 149.24,
+              "sumR": 1.688
+            },
+            {
+              "month": "2025-04",
+              "ops": 7,
+              "wins": 1,
+              "losses": 6,
+              "pnl": 114.54,
+              "sumR": 1.321
+            },
+            {
+              "month": "2025-05",
+              "ops": 7,
+              "wins": 1,
+              "losses": 6,
+              "pnl": 111.43,
+              "sumR": 1.218
+            },
+            {
+              "month": "2025-06",
+              "ops": 8,
+              "wins": 2,
+              "losses": 6,
+              "pnl": 320.26,
+              "sumR": 3.553
+            },
+            {
+              "month": "2025-07",
+              "ops": 5,
+              "wins": 1,
+              "losses": 4,
+              "pnl": -31.75,
+              "sumR": -0.295
+            },
+            {
+              "month": "2025-08",
+              "ops": 8,
+              "wins": 0,
+              "losses": 8,
+              "pnl": -582.6,
+              "sumR": -5.759
+            },
+            {
+              "month": "2025-09",
+              "ops": 4,
+              "wins": 1,
+              "losses": 3,
+              "pnl": -92.7,
+              "sumR": -0.945
+            }
+          ],
+          "causes": {
+            "buyPnl": -439.28,
+            "sellPnl": -3.18,
+            "buysShareOps": 0.4082,
+            "buysShareOfNegativePnl": 1,
+            "worstSymbol": {
+              "symbol": "AXLUSDT",
+              "pnl": -124.67
+            },
+            "bestSymbol": {
+              "symbol": "ARCUSDT",
+              "pnl": 481.84
+            },
+            "pnlWithoutWorstSymbol": -317.79,
+            "pnlWithoutBestSymbol": -924.31,
+            "pnlWithoutTop3Trades": -1784.11,
+            "pnlWithoutTop5Trades": -2339.4,
+            "pnlWithoutTop10Trades": -2585.52,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 20,
+              "pnl": -434.73,
+              "expectancyR": -0.2127,
+              "finalEquity": 9565.27
+            },
+            "sellOnly": {
+              "ops": 29,
+              "pnl": -7.91,
+              "expectancyR": 0.0229,
+              "finalEquity": 9992.09
+            },
+            "simNoWorstSymbol": {
+              "symbol": "AXLUSDT",
+              "ops": 47,
+              "pnl": -323.95,
+              "finalEquity": 9676.05,
+              "expectancyR": -0.0504
+            }
+          }
+        },
+        {
+          "index": 3,
+          "label": "T3 2025-09-25 -> 2026-05-11",
+          "startMs": 1758801600000,
+          "endMs": 1778522400000,
+          "signals": 159,
+          "signalsFilledRaw": 75,
+          "signalsCancelledRaw": 84,
+          "signalSides": {
+            "BUY": 22,
+            "SELL": 137
+          },
+          "closedOps": 75,
+          "tp": 20,
+          "sl": 55,
+          "be": 0,
+          "winRate": 0.2667,
+          "winRateExclBe": 0.2667,
+          "touchedPartial": 48,
+          "partialWinners": 20,
+          "partialLosers": 28,
+          "partialShare": 0.64,
+          "finalEquity": 13279.09,
+          "totalReturnPct": 0.3279,
+          "maxDrawdownPct": 0.1127,
+          "profitFactor": 1.7835,
+          "expectancyR": 0.5004,
+          "sumR": 37.53,
+          "totalPnl": 3279.09,
+          "totalFees": 539.54,
+          "bySide": {
+            "BUY": {
+              "ops": 9,
+              "wins": 0,
+              "losses": 9,
+              "bes": 0,
+              "winRate": 0,
+              "winRateExclBe": 0,
+              "sumR": -5.075,
+              "expectancyR": -0.5639,
+              "pnl": -690.29,
+              "touchPartial": 5
+            },
+            "SELL": {
+              "ops": 66,
+              "wins": 20,
+              "losses": 46,
+              "bes": 0,
+              "winRate": 0.303,
+              "winRateExclBe": 0.303,
+              "sumR": 42.605,
+              "expectancyR": 0.6455,
+              "pnl": 3969.39,
+              "touchPartial": 43
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 71,
+            "symbolsProfitable": 20,
+            "symbolsLosing": 51,
+            "grossPositivePnl": 7309.58,
+            "grossNegativePnl": -4030.5,
+            "top5PositiveShare": 0.4409,
+            "top5Winners": [
+              {
+                "symbol": "BANKUSDT",
+                "pnl": 846.24,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.993,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "EULUSDT",
+                "pnl": 736.52,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 7.81,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "4USDT",
+                "pnl": 655.57,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.869,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "CETUSUSDT",
+                "pnl": 500.36,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 3.769,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "LUMIAUSDT",
+                "pnl": 483.99,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 3.728,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "LINEAUSDT",
+                "pnl": -310.56,
+                "trades": 2,
+                "wins": 0,
+                "losses": 2,
+                "sumR": -2.169,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "BICOUSDT",
+                "pnl": -163.29,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.091,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "LITUSDT",
+                "pnl": -157.66,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.067,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "TAKEUSDT",
+                "pnl": -154.9,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.066,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "FUSDT",
+                "pnl": -149.2,
+                "trades": 1,
+                "wins": 0,
+                "losses": 1,
+                "sumR": -1.079,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 75,
+            "meanR": 0.5004,
+            "medianR": -0.1993,
+            "stdevR": 2.0083,
+            "p10R": -1.0592,
+            "p25R": -1.0364,
+            "p75R": 2.2666,
+            "p90R": 3.222,
+            "minR": -1.091,
+            "maxR": 7.8105,
+            "positiveOps": 20,
+            "negativeOps": 55,
+            "top5R": 26.17,
+            "top10R": 42.476,
+            "top5Pnl": 3222.68,
+            "top10Pnl": 4753.86,
+            "sharePnlTop1": 0.2581,
+            "sharePnlTop3": 0.6826,
+            "sharePnlTop5": 0.9828,
+            "sharePnlTop10": 1.4497,
+            "pnlWithoutTop1": 2432.85,
+            "pnlWithoutTop3": 1040.76,
+            "pnlWithoutTop5": 56.41,
+            "pnlWithoutTop10": -1474.77,
+            "topTrades": [
+              {
+                "symbol": "BANKUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.993,
+                "pnl": 846.24,
+                "exit": "2026-02-03",
+                "partial": true
+              },
+              {
+                "symbol": "EULUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 7.81,
+                "pnl": 736.52,
+                "exit": "2025-11-04",
+                "partial": true
+              },
+              {
+                "symbol": "4USDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.869,
+                "pnl": 655.57,
+                "exit": "2026-01-31",
+                "partial": true
+              },
+              {
+                "symbol": "CETUSUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.769,
+                "pnl": 500.36,
+                "exit": "2025-12-01",
+                "partial": true
+              },
+              {
+                "symbol": "LUMIAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.728,
+                "pnl": 483.99,
+                "exit": "2026-01-29",
+                "partial": true
+              },
+              {
+                "symbol": "AVNTUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.412,
+                "pnl": 316.13,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "IMXUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.304,
+                "pnl": 313.13,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "TIAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.242,
+                "pnl": 305.62,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "ACHUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.191,
+                "pnl": 300.71,
+                "exit": "2025-11-03",
+                "partial": true
+              },
+              {
+                "symbol": "INJUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.137,
+                "pnl": 295.59,
+                "exit": "2025-11-03",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 55,
+            "slTouchedPartial": 28,
+            "slTouchedMeanR": -0.1915,
+            "slTouchedSumR": -5.363,
+            "slUntouched": 27,
+            "slUntouchedMeanR": -1.0512,
+            "slUntouchedSumR": -28.383,
+            "tpTouched": 20,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "BICOUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.091,
+                "pnl": -163.29,
+                "partial": false
+              },
+              {
+                "symbol": "LITUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.067,
+                "pnl": -157.66,
+                "partial": false
+              },
+              {
+                "symbol": "LINEAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.088,
+                "pnl": -157.23,
+                "partial": false
+              },
+              {
+                "symbol": "TAKEUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.066,
+                "pnl": -154.9,
+                "partial": false
+              },
+              {
+                "symbol": "LINEAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.081,
+                "pnl": -153.34,
+                "partial": false
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "KERNELUSDT",
+                "status": "sl",
+                "rMultiple": -0.16,
+                "pnl": -21.08,
+                "partial": true,
+                "exit": "2026-01-07"
+              },
+              {
+                "symbol": "SKYAIUSDT",
+                "status": "sl",
+                "rMultiple": -1.026,
+                "pnl": -134.6,
+                "partial": false,
+                "exit": "2026-01-19"
+              },
+              {
+                "symbol": "MONUSDT",
+                "status": "sl",
+                "rMultiple": -0.2,
+                "pnl": -29.16,
+                "partial": true,
+                "exit": "2026-03-15"
+              },
+              {
+                "symbol": "WOOUSDT",
+                "status": "sl",
+                "rMultiple": -0.207,
+                "pnl": -30.17,
+                "partial": true,
+                "exit": "2026-03-16"
+              },
+              {
+                "symbol": "CHILLGUYUSDT",
+                "status": "sl",
+                "rMultiple": -0.15,
+                "pnl": -20.57,
+                "partial": true,
+                "exit": "2026-04-21"
+              },
+              {
+                "symbol": "AIXBTUSDT",
+                "status": "sl",
+                "rMultiple": -1.039,
+                "pnl": -142.63,
+                "partial": false,
+                "exit": "2026-04-29"
+              },
+              {
+                "symbol": "SCRUSDT",
+                "status": "sl",
+                "rMultiple": -1.056,
+                "pnl": -143.97,
+                "partial": false,
+                "exit": "2026-05-09"
+              },
+              {
+                "symbol": "CELRUSDT",
+                "status": "sl",
+                "rMultiple": -1.047,
+                "pnl": -142.31,
+                "partial": false,
+                "exit": "2026-05-09"
+              },
+              {
+                "symbol": "BMTUSDT",
+                "status": "sl",
+                "rMultiple": -0.19,
+                "pnl": -25.8,
+                "partial": true,
+                "exit": "2026-05-09"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2025-10",
+              "ops": 8,
+              "wins": 0,
+              "losses": 8,
+              "pnl": -733.58,
+              "sumR": -7.412
+            },
+            {
+              "month": "2025-11",
+              "ops": 30,
+              "wins": 16,
+              "losses": 14,
+              "pnl": 4010.09,
+              "sumR": 44.363
+            },
+            {
+              "month": "2025-12",
+              "ops": 11,
+              "wins": 1,
+              "losses": 10,
+              "pnl": -3.92,
+              "sumR": 0.068
+            },
+            {
+              "month": "2026-01",
+              "ops": 5,
+              "wins": 2,
+              "losses": 3,
+              "pnl": 847.73,
+              "sumR": 6.385
+            },
+            {
+              "month": "2026-02",
+              "ops": 4,
+              "wins": 1,
+              "losses": 3,
+              "pnl": 502.3,
+              "sumR": 3.68
+            },
+            {
+              "month": "2026-03",
+              "ops": 9,
+              "wins": 0,
+              "losses": 9,
+              "pnl": -667.01,
+              "sumR": -4.626
+            },
+            {
+              "month": "2026-04",
+              "ops": 5,
+              "wins": 0,
+              "losses": 5,
+              "pnl": -364.44,
+              "sumR": -2.635
+            },
+            {
+              "month": "2026-05",
+              "ops": 3,
+              "wins": 0,
+              "losses": 3,
+              "pnl": -312.07,
+              "sumR": -2.293
+            }
+          ],
+          "causes": {
+            "buyPnl": -690.29,
+            "sellPnl": 3969.39,
+            "buysShareOps": 0.12,
+            "buysShareOfNegativePnl": null,
+            "worstSymbol": {
+              "symbol": "LINEAUSDT",
+              "pnl": -310.56
+            },
+            "bestSymbol": {
+              "symbol": "BANKUSDT",
+              "pnl": 846.24
+            },
+            "pnlWithoutWorstSymbol": 3589.66,
+            "pnlWithoutBestSymbol": 2432.85,
+            "pnlWithoutTop3Trades": 1040.76,
+            "pnlWithoutTop5Trades": 56.41,
+            "pnlWithoutTop10Trades": -1474.77,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 9,
+              "pnl": -498.77,
+              "expectancyR": -0.5639,
+              "finalEquity": 9501.23
+            },
+            "sellOnly": {
+              "ops": 66,
+              "pnl": 3976.18,
+              "expectancyR": 0.6455,
+              "finalEquity": 13976.18
+            },
+            "simNoWorstSymbol": {
+              "symbol": "LINEAUSDT",
+              "ops": 73,
+              "pnl": 3574.6,
+              "finalEquity": 13574.6,
+              "expectancyR": 0.5438
+            }
+          }
+        },
+        {
+          "index": 4,
+          "label": "T4 2026-05-11 -> 2026-12-26",
+          "startMs": 1778522400000,
+          "endMs": 1798243200000,
+          "signals": 180,
+          "signalsFilledRaw": 104,
+          "signalsCancelledRaw": 76,
+          "signalSides": {
+            "BUY": 40,
+            "SELL": 140
+          },
+          "closedOps": 104,
+          "tp": 13,
+          "sl": 91,
+          "be": 0,
+          "winRate": 0.125,
+          "winRateExclBe": 0.125,
+          "touchedPartial": 68,
+          "partialWinners": 13,
+          "partialLosers": 55,
+          "partialShare": 0.6538,
+          "finalEquity": 9860.89,
+          "totalReturnPct": -0.0139,
+          "maxDrawdownPct": 0.2838,
+          "profitFactor": 0.9682,
+          "expectancyR": 0.0198,
+          "sumR": 2.059,
+          "totalPnl": -139.11,
+          "totalFees": 717.27,
+          "bySide": {
+            "BUY": {
+              "ops": 23,
+              "wins": 2,
+              "losses": 21,
+              "bes": 0,
+              "winRate": 0.087,
+              "winRateExclBe": 0.087,
+              "sumR": -3.32,
+              "expectancyR": -0.1443,
+              "pnl": -311.51,
+              "touchPartial": 14
+            },
+            "SELL": {
+              "ops": 81,
+              "wins": 11,
+              "losses": 70,
+              "bes": 0,
+              "winRate": 0.1358,
+              "winRateExclBe": 0.1358,
+              "sumR": 5.379,
+              "expectancyR": 0.0664,
+              "pnl": 172.4,
+              "touchPartial": 54
+            }
+          },
+          "symbols": {
+            "symbolsTraded": 87,
+            "symbolsProfitable": 13,
+            "symbolsLosing": 74,
+            "grossPositivePnl": 4182.03,
+            "grossNegativePnl": -4321.15,
+            "top5PositiveShare": 0.4693,
+            "top5Winners": [
+              {
+                "symbol": "YFIUSDT",
+                "pnl": 506.44,
+                "trades": 2,
+                "wins": 1,
+                "losses": 1,
+                "sumR": 5.39,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "TRUSTUSDT",
+                "pnl": 468.65,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 5.287,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              },
+              {
+                "symbol": "PROMUSDT",
+                "pnl": 344.83,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.183,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "1000CATUSDT",
+                "pnl": 326.06,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.068,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 0
+                }
+              },
+              {
+                "symbol": "ARPAUSDT",
+                "pnl": 316.49,
+                "trades": 1,
+                "wins": 1,
+                "losses": 0,
+                "sumR": 4.407,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 1
+                }
+              }
+            ],
+            "top5Losers": [
+              {
+                "symbol": "AVAUSDT",
+                "pnl": -199.82,
+                "trades": 2,
+                "wins": 0,
+                "losses": 2,
+                "sumR": -2.194,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "ENJUSDT",
+                "pnl": -193.79,
+                "trades": 2,
+                "wins": 0,
+                "losses": 2,
+                "sumR": -2.215,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "POWERUSDT",
+                "pnl": -182.56,
+                "trades": 2,
+                "wins": 0,
+                "losses": 2,
+                "sumR": -2.124,
+                "sides": {
+                  "BUY": 0,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "CELOUSDT",
+                "pnl": -125.02,
+                "trades": 3,
+                "wins": 0,
+                "losses": 3,
+                "sumR": -1.528,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 2
+                }
+              },
+              {
+                "symbol": "POLYXUSDT",
+                "pnl": -115.06,
+                "trades": 2,
+                "wins": 0,
+                "losses": 2,
+                "sumR": -1.358,
+                "sides": {
+                  "BUY": 1,
+                  "SELL": 1
+                }
+              }
+            ]
+          },
+          "rDist": {
+            "n": 104,
+            "meanR": 0.0198,
+            "medianR": -0.2337,
+            "stdevR": 1.5939,
+            "p10R": -1.0822,
+            "p25R": -1.0534,
+            "p75R": -0.1801,
+            "p90R": 3.1505,
+            "minR": -1.1686,
+            "maxR": 5.5988,
+            "positiveOps": 13,
+            "negativeOps": 91,
+            "top5R": 23.549,
+            "top10R": 43.184,
+            "top5Pnl": 1980.38,
+            "top10Pnl": 3448.05,
+            "sharePnlTop1": -3.7693,
+            "sharePnlTop3": -9.617,
+            "sharePnlTop5": -14.2359,
+            "sharePnlTop10": -24.7861,
+            "pnlWithoutTop1": -663.46,
+            "pnlWithoutTop3": -1476.95,
+            "pnlWithoutTop5": -2119.49,
+            "pnlWithoutTop10": -3587.16,
+            "topTrades": [
+              {
+                "symbol": "YFIUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.599,
+                "pnl": 524.35,
+                "exit": "2026-11-14",
+                "partial": true
+              },
+              {
+                "symbol": "TRUSTUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 5.287,
+                "pnl": 468.65,
+                "exit": "2026-11-14",
+                "partial": true
+              },
+              {
+                "symbol": "PROMUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 4.183,
+                "pnl": 344.83,
+                "exit": "2026-07-19",
+                "partial": true
+              },
+              {
+                "symbol": "1000CATUSDT",
+                "side": "BUY",
+                "status": "tp",
+                "rMultiple": 4.068,
+                "pnl": 326.06,
+                "exit": "2026-08-22",
+                "partial": true
+              },
+              {
+                "symbol": "ARPAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.407,
+                "pnl": 316.49,
+                "exit": "2026-10-18",
+                "partial": true
+              },
+              {
+                "symbol": "GTCUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.193,
+                "pnl": 297.99,
+                "exit": "2026-11-16",
+                "partial": true
+              },
+              {
+                "symbol": "哈基米USDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 3.052,
+                "pnl": 297.45,
+                "exit": "2026-12-16",
+                "partial": true
+              },
+              {
+                "symbol": "MIRAUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.073,
+                "pnl": 292,
+                "exit": "2026-10-18",
+                "partial": true
+              },
+              {
+                "symbol": "MEUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.057,
+                "pnl": 291.24,
+                "exit": "2026-10-18",
+                "partial": true
+              },
+              {
+                "symbol": "HYPERUSDT",
+                "side": "SELL",
+                "status": "tp",
+                "rMultiple": 4.035,
+                "pnl": 288.98,
+                "exit": "2026-10-18",
+                "partial": true
+              }
+            ]
+          },
+          "losingOps": {
+            "slTotal": 91,
+            "slTouchedPartial": 55,
+            "slTouchedMeanR": -0.2095,
+            "slTouchedSumR": -11.522,
+            "slUntouched": 36,
+            "slUntouchedMeanR": -1.0744,
+            "slUntouchedSumR": -38.678,
+            "tpTouched": 13,
+            "tpUntouched": 0,
+            "beTouched": 0,
+            "worstTrades": [
+              {
+                "symbol": "MONUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.056,
+                "pnl": -107.2,
+                "partial": false
+              },
+              {
+                "symbol": "BERAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.083,
+                "pnl": -105.83,
+                "partial": false
+              },
+              {
+                "symbol": "AVAUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.074,
+                "pnl": -105.81,
+                "partial": false
+              },
+              {
+                "symbol": "AVAXUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.127,
+                "pnl": -105.67,
+                "partial": false
+              },
+              {
+                "symbol": "ASTERUSDT",
+                "side": "SELL",
+                "status": "sl",
+                "rMultiple": -1.048,
+                "pnl": -105.34,
+                "partial": false
+              }
+            ],
+            "buyTrades": [
+              {
+                "symbol": "CROSSUSDT",
+                "status": "sl",
+                "rMultiple": -1.025,
+                "pnl": -102.33,
+                "partial": false,
+                "exit": "2026-05-14"
+              },
+              {
+                "symbol": "QNTUSDT",
+                "status": "sl",
+                "rMultiple": -1.051,
+                "pnl": -103.8,
+                "partial": false,
+                "exit": "2026-05-16"
+              },
+              {
+                "symbol": "VVVUSDT",
+                "status": "sl",
+                "rMultiple": -0.157,
+                "pnl": -13.95,
+                "partial": true,
+                "exit": "2026-05-31"
+              },
+              {
+                "symbol": "AEROUSDT",
+                "status": "sl",
+                "rMultiple": -0.154,
+                "pnl": -13.28,
+                "partial": true,
+                "exit": "2026-06-17"
+              },
+              {
+                "symbol": "AAVEUSDT",
+                "status": "sl",
+                "rMultiple": -0.172,
+                "pnl": -14.6,
+                "partial": true,
+                "exit": "2026-06-27"
+              },
+              {
+                "symbol": "PROMUSDT",
+                "status": "tp",
+                "rMultiple": 4.183,
+                "pnl": 344.83,
+                "partial": true,
+                "exit": "2026-07-19"
+              },
+              {
+                "symbol": "BTRUSDT",
+                "status": "sl",
+                "rMultiple": -1.042,
+                "pnl": -85.6,
+                "partial": false,
+                "exit": "2026-08-07"
+              },
+              {
+                "symbol": "ICPUSDT",
+                "status": "sl",
+                "rMultiple": -0.171,
+                "pnl": -13.74,
+                "partial": true,
+                "exit": "2026-08-21"
+              },
+              {
+                "symbol": "XLMUSDT",
+                "status": "sl",
+                "rMultiple": -1.053,
+                "pnl": -84.98,
+                "partial": false,
+                "exit": "2026-08-21"
+              },
+              {
+                "symbol": "NEARUSDT",
+                "status": "sl",
+                "rMultiple": -1.038,
+                "pnl": -83.46,
+                "partial": false,
+                "exit": "2026-08-21"
+              },
+              {
+                "symbol": "1000CATUSDT",
+                "status": "tp",
+                "rMultiple": 4.068,
+                "pnl": 326.06,
+                "partial": true,
+                "exit": "2026-08-22"
+              },
+              {
+                "symbol": "COLLECTUSDT",
+                "status": "sl",
+                "rMultiple": -0.156,
+                "pnl": -12.75,
+                "partial": true,
+                "exit": "2026-08-27"
+              },
+              {
+                "symbol": "WUSDT",
+                "status": "sl",
+                "rMultiple": -0.229,
+                "pnl": -18.62,
+                "partial": true,
+                "exit": "2026-09-05"
+              },
+              {
+                "symbol": "COTIUSDT",
+                "status": "sl",
+                "rMultiple": -1.036,
+                "pnl": -84.35,
+                "partial": false,
+                "exit": "2026-09-05"
+              },
+              {
+                "symbol": "SUSDT",
+                "status": "sl",
+                "rMultiple": -1.056,
+                "pnl": -84.94,
+                "partial": false,
+                "exit": "2026-09-06"
+              },
+              {
+                "symbol": "CELOUSDT",
+                "status": "sl",
+                "rMultiple": -1.072,
+                "pnl": -86.19,
+                "partial": false,
+                "exit": "2026-09-06"
+              },
+              {
+                "symbol": "USUALUSDT",
+                "status": "sl",
+                "rMultiple": -1.107,
+                "pnl": -86.97,
+                "partial": false,
+                "exit": "2026-09-13"
+              },
+              {
+                "symbol": "CETUSUSDT",
+                "status": "sl",
+                "rMultiple": -0.154,
+                "pnl": -11.9,
+                "partial": true,
+                "exit": "2026-09-22"
+              },
+              {
+                "symbol": "POLYXUSDT",
+                "status": "sl",
+                "rMultiple": -0.19,
+                "pnl": -14.7,
+                "partial": true,
+                "exit": "2026-09-23"
+              },
+              {
+                "symbol": "ZRXUSDT",
+                "status": "sl",
+                "rMultiple": -0.185,
+                "pnl": -14.27,
+                "partial": true,
+                "exit": "2026-09-23"
+              },
+              {
+                "symbol": "GUAUSDT",
+                "status": "sl",
+                "rMultiple": -0.163,
+                "pnl": -16.22,
+                "partial": true,
+                "exit": "2026-12-03"
+              },
+              {
+                "symbol": "COWUSDT",
+                "status": "sl",
+                "rMultiple": -0.179,
+                "pnl": -17.83,
+                "partial": true,
+                "exit": "2026-12-20"
+              },
+              {
+                "symbol": "VVVUSDT",
+                "status": "sl",
+                "rMultiple": -0.18,
+                "pnl": -17.92,
+                "partial": true,
+                "exit": "2026-12-21"
+              }
+            ]
+          },
+          "monthlyExit": [
+            {
+              "month": "2026-05",
+              "ops": 16,
+              "wins": 0,
+              "losses": 16,
+              "pnl": -1152.72,
+              "sumR": -12.024
+            },
+            {
+              "month": "2026-06",
+              "ops": 11,
+              "wins": 0,
+              "losses": 11,
+              "pnl": -475.55,
+              "sumR": -5.474
+            },
+            {
+              "month": "2026-07",
+              "ops": 10,
+              "wins": 1,
+              "losses": 9,
+              "pnl": -135.1,
+              "sumR": -1.511
+            },
+            {
+              "month": "2026-08",
+              "ops": 9,
+              "wins": 1,
+              "losses": 8,
+              "pnl": -91.32,
+              "sumR": -1.075
+            },
+            {
+              "month": "2026-09",
+              "ops": 11,
+              "wins": 0,
+              "losses": 11,
+              "pnl": -452.77,
+              "sumR": -5.679
+            },
+            {
+              "month": "2026-10",
+              "ops": 28,
+              "wins": 7,
+              "losses": 21,
+              "pnl": 1295.36,
+              "sumR": 18.019
+            },
+            {
+              "month": "2026-11",
+              "ops": 8,
+              "wins": 3,
+              "losses": 5,
+              "pnl": 937.75,
+              "sumR": 10.425
+            },
+            {
+              "month": "2026-12",
+              "ops": 11,
+              "wins": 1,
+              "losses": 10,
+              "pnl": -64.77,
+              "sumR": -0.623
+            }
+          ],
+          "causes": {
+            "buyPnl": -311.51,
+            "sellPnl": 172.4,
+            "buysShareOps": 0.2212,
+            "buysShareOfNegativePnl": 0.6437,
+            "worstSymbol": {
+              "symbol": "AVAUSDT",
+              "pnl": -199.82
+            },
+            "bestSymbol": {
+              "symbol": "YFIUSDT",
+              "pnl": 506.44
+            },
+            "pnlWithoutWorstSymbol": 60.71,
+            "pnlWithoutBestSymbol": -645.55,
+            "pnlWithoutTop3Trades": -1476.95,
+            "pnlWithoutTop5Trades": -2119.49,
+            "pnlWithoutTop10Trades": -3587.16,
+            "buyOnlySimEquity": null,
+            "buyOnly": {
+              "ops": 23,
+              "pnl": -342.79,
+              "expectancyR": -0.1443,
+              "finalEquity": 9657.21
+            },
+            "sellOnly": {
+              "ops": 81,
+              "pnl": 210.9,
+              "expectancyR": 0.0664,
+              "finalEquity": 10210.9
+            },
+            "simNoWorstSymbol": {
+              "symbol": "AVAUSDT",
+              "ops": 102,
+              "pnl": 81.12,
+              "finalEquity": 10081.12,
+              "expectancyR": 0.0417
+            }
+          }
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "structuralSubsetOfPartial": false,
+    "structuralNotInPartial": 1,
+    "sharedMismatch": 1,
+    "totalRemoved": 195,
+    "totalAdded": 1,
+    "addedDetail": [
+      {
+        "symbol": "PYTHUSDT",
+        "side": "BUY",
+        "time": "2024-07-20",
+        "status": "sl",
+        "rMultiple": -1,
+        "quarter": 1
+      }
+    ],
+    "removedByQuarter": [
+      {
+        "index": 1,
+        "label": "T1 2024-06-26 -> 2025-02-09",
+        "kept": {
+          "signals": 42,
+          "closedRaw": 16,
+          "tp": 8,
+          "sl": 8,
+          "BUY": 9,
+          "SELL": 33,
+          "BUYclosed": 5,
+          "SELLclosed": 11,
+          "rawMeanR": 3.8476,
+          "rawSumR": 61.562,
+          "rawPnlIf1pctRisk": 6156.23,
+          "BUYrawSumR": 14.013,
+          "SELLrawSumR": 47.549,
+          "BUYtp": 2,
+          "BUYsl": 3,
+          "SELLtp": 6,
+          "SELLsl": 5
+        },
+        "removed": {
+          "signals": 25,
+          "closedRaw": 16,
+          "tp": 5,
+          "sl": 11,
+          "BUY": 8,
+          "SELL": 17,
+          "BUYclosed": 6,
+          "SELLclosed": 10,
+          "rawMeanR": 0.8115,
+          "rawSumR": 12.984,
+          "rawPnlIf1pctRisk": 1298.36,
+          "BUYrawSumR": 4.369,
+          "SELLrawSumR": 8.615,
+          "BUYtp": 3,
+          "BUYsl": 3,
+          "SELLtp": 2,
+          "SELLsl": 8
+        },
+        "removedStandaloneSim": {
+          "ops": 16,
+          "pnl": 712.29,
+          "expectancyR": 0.4474,
+          "BUY": {
+            "ops": 6,
+            "pnl": 232.97,
+            "expectancyR": 0.3942
+          },
+          "SELL": {
+            "ops": 10,
+            "pnl": 468.41,
+            "expectancyR": 0.4793
+          }
+        },
+        "removedTopSymbols": {
+          "worst": [
+            {
+              "symbol": "ARKMUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "DUSKUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "WUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "PIXELUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "ACHUSDT",
+              "sumR": -1
+            }
+          ],
+          "best": [
+            {
+              "symbol": "XLMUSDT",
+              "sumR": 8.81
+            },
+            {
+              "symbol": "CYBERUSDT",
+              "sumR": 7.81
+            },
+            {
+              "symbol": "NMRUSDT",
+              "sumR": 3.78
+            },
+            {
+              "symbol": "HBARUSDT",
+              "sumR": 2.4
+            },
+            {
+              "symbol": "BELUSDT",
+              "sumR": 0.19
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "label": "T2 2025-02-09 -> 2025-09-25",
+        "kept": {
+          "signals": 51,
+          "closedRaw": 30,
+          "tp": 5,
+          "sl": 25,
+          "BUY": 13,
+          "SELL": 38,
+          "BUYclosed": 13,
+          "SELLclosed": 17,
+          "rawMeanR": 0.0919,
+          "rawSumR": 2.756,
+          "rawPnlIf1pctRisk": 275.59,
+          "BUYrawSumR": 0.716,
+          "SELLrawSumR": 2.04,
+          "BUYtp": 2,
+          "BUYsl": 11,
+          "SELLtp": 3,
+          "SELLsl": 14
+        },
+        "removed": {
+          "signals": 29,
+          "closedRaw": 19,
+          "tp": 2,
+          "sl": 17,
+          "BUY": 8,
+          "SELL": 21,
+          "BUYclosed": 7,
+          "SELLclosed": 12,
+          "rawMeanR": -0.1717,
+          "rawSumR": -3.262,
+          "rawPnlIf1pctRisk": -326.21,
+          "BUYrawSumR": -7,
+          "SELLrawSumR": 3.738,
+          "BUYtp": 0,
+          "BUYsl": 7,
+          "SELLtp": 2,
+          "SELLsl": 10
+        },
+        "removedStandaloneSim": {
+          "ops": 19,
+          "pnl": -253.88,
+          "expectancyR": -0.1195,
+          "BUY": {
+            "ops": 7,
+            "pnl": -424.59,
+            "expectancyR": -0.617
+          },
+          "SELL": {
+            "ops": 12,
+            "pnl": 178.29,
+            "expectancyR": 0.1707
+          }
+        },
+        "removedTopSymbols": {
+          "worst": [
+            {
+              "symbol": "BSVUSDT",
+              "sumR": -2
+            },
+            {
+              "symbol": "FILUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "JUPUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "MASKUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "PAXGUSDT",
+              "sumR": -1
+            }
+          ],
+          "best": [
+            {
+              "symbol": "MOCAUSDT",
+              "sumR": 7.41
+            },
+            {
+              "symbol": "ONGUSDT",
+              "sumR": 5.33
+            },
+            {
+              "symbol": "EDUUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "ALCHUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "MINAUSDT",
+              "sumR": -1
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "label": "T3 2025-09-25 -> 2026-05-11",
+        "kept": {
+          "signals": 98,
+          "closedRaw": 47,
+          "tp": 13,
+          "sl": 34,
+          "BUY": 10,
+          "SELL": 88,
+          "BUYclosed": 4,
+          "SELLclosed": 43,
+          "rawMeanR": 1.0799,
+          "rawSumR": 50.757,
+          "rawPnlIf1pctRisk": 5075.73,
+          "BUYrawSumR": -4,
+          "SELLrawSumR": 54.757,
+          "BUYtp": 0,
+          "BUYsl": 4,
+          "SELLtp": 13,
+          "SELLsl": 30
+        },
+        "removed": {
+          "signals": 61,
+          "closedRaw": 28,
+          "tp": 7,
+          "sl": 21,
+          "BUY": 12,
+          "SELL": 49,
+          "BUYclosed": 5,
+          "SELLclosed": 23,
+          "rawMeanR": 0.852,
+          "rawSumR": 23.857,
+          "rawPnlIf1pctRisk": 2385.71,
+          "BUYrawSumR": -5,
+          "SELLrawSumR": 28.857,
+          "BUYtp": 0,
+          "BUYsl": 5,
+          "SELLtp": 7,
+          "SELLsl": 16
+        },
+        "removedStandaloneSim": {
+          "ops": 28,
+          "pnl": 950.76,
+          "expectancyR": 0.4012,
+          "BUY": {
+            "ops": 5,
+            "pnl": -346.6,
+            "expectancyR": -0.6984
+          },
+          "SELL": {
+            "ops": 23,
+            "pnl": 1343.94,
+            "expectancyR": 0.6402
+          }
+        },
+        "removedTopSymbols": {
+          "worst": [
+            {
+              "symbol": "LINEAUSDT",
+              "sumR": -2
+            },
+            {
+              "symbol": "KERNELUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "SCRUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "ZKUSDT",
+              "sumR": -1
+            },
+            {
+              "symbol": "BEATUSDT",
+              "sumR": -1
+            }
+          ],
+          "best": [
+            {
+              "symbol": "EULUSDT",
+              "sumR": 14.97
+            },
+            {
+              "symbol": "1000LUNCUSDT",
+              "sumR": 5.58
+            },
+            {
+              "symbol": "DOLOUSDT",
+              "sumR": 5.44
+            },
+            {
+              "symbol": "CVXUSDT",
+              "sumR": 5.38
+            },
+            {
+              "symbol": "TLMUSDT",
+              "sumR": 5.35
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "label": "T4 2026-05-11 -> 2026-12-26",
+        "kept": {
+          "signals": 100,
+          "closedRaw": 58,
+          "tp": 6,
+          "sl": 52,
+          "BUY": 16,
+          "SELL": 84,
+          "BUYclosed": 11,
+          "SELLclosed": 47,
+          "rawMeanR": -0.0111,
+          "rawSumR": -0.642,
+          "rawPnlIf1pctRisk": -64.17,
+          "BUYrawSumR": -11,
+          "SELLrawSumR": 10.358,
+          "BUYtp": 0,
+          "BUYsl": 11,
+          "SELLtp": 6,
+          "SELLsl": 41
+        },
+        "removed": {
+          "signals": 80,
+          "closedRaw": 46,
+          "tp": 7,
+          "sl": 39,
+          "BUY": 24,
+          "SELL": 56,
+          "BUYclosed": 12,
+          "SELLclosed": 34,
+          "rawMeanR": 0.1445,
+          "rawSumR": 6.647,
+          "rawPnlIf1pctRisk": 664.7,
+          "BUYrawSumR": 5.238,
+          "SELLrawSumR": 1.409,
+          "BUYtp": 2,
+          "BUYsl": 10,
+          "SELLtp": 5,
+          "SELLsl": 29
+        },
+        "removedStandaloneSim": {
+          "ops": 46,
+          "pnl": 326.25,
+          "expectancyR": 0.0814,
+          "BUY": {
+            "ops": 12,
+            "pnl": 281.27,
+            "expectancyR": 0.244
+          },
+          "SELL": {
+            "ops": 34,
+            "pnl": 43.75,
+            "expectancyR": 0.024
+          }
+        },
+        "removedTopSymbols": {
+          "worst": [
+            {
+              "symbol": "LUNA2USDT",
+              "sumR": -2
+            },
+            {
+              "symbol": "AVAUSDT",
+              "sumR": -2
+            },
+            {
+              "symbol": "AEVOUSDT",
+              "sumR": -2
+            },
+            {
+              "symbol": "MEWUSDT",
+              "sumR": -2
+            },
+            {
+              "symbol": "POWERUSDT",
+              "sumR": -2
+            }
+          ],
+          "best": [
+            {
+              "symbol": "PROMUSDT",
+              "sumR": 7.75
+            },
+            {
+              "symbol": "MIRAUSDT",
+              "sumR": 7.6
+            },
+            {
+              "symbol": "1000CATUSDT",
+              "sumR": 7.49
+            },
+            {
+              "symbol": "ZRXUSDT",
+              "sumR": 6.53
+            },
+            {
+              "symbol": "GTCUSDT",
+              "sumR": 5.74
+            }
+          ]
+        }
+      }
+    ],
+    "overall": {
+      "kept": {
+        "signals": 291,
+        "closed": 151,
+        "tp": 32,
+        "sl": 119,
+        "sumR": 114.434,
+        "meanR": 0.7578,
+        "BUY": 48,
+        "SELL": 243
+      },
+      "removed": {
+        "signals": 195,
+        "closed": 109,
+        "tp": 21,
+        "sl": 88,
+        "sumR": 40.226,
+        "meanR": 0.369,
+        "BUY": 52,
+        "SELL": 143
+      }
+    },
+    "quarterDiff": [
+      {
+        "index": 1,
+        "opsStructural": 16,
+        "opsPartial": 31,
+        "opsLost": 15,
+        "opsLostPct": 0.4839,
+        "signalsStructural": 42,
+        "signalsPartial": 66,
+        "signalsLost": 24,
+        "BUYopsStructural": 5,
+        "BUYopsPartial": 10,
+        "BUYopsLost": 5,
+        "SELLopsStructural": 11,
+        "SELLopsPartial": 21,
+        "SELLopsLost": 10,
+        "pnlStructural": 3657.56,
+        "pnlPartial": 4658.98,
+        "pnlDiff": -1001.42,
+        "expectancyStructural": 2.0775,
+        "expectancyPartial": 1.3381,
+        "returnStructural": 0.3658,
+        "returnPartial": 0.4659
+      },
+      {
+        "index": 2,
+        "opsStructural": 30,
+        "opsPartial": 49,
+        "opsLost": 19,
+        "opsLostPct": 0.3878,
+        "signalsStructural": 51,
+        "signalsPartial": 80,
+        "signalsLost": 29,
+        "BUYopsStructural": 13,
+        "BUYopsPartial": 20,
+        "BUYopsLost": 7,
+        "SELLopsStructural": 17,
+        "SELLopsPartial": 29,
+        "SELLopsLost": 12,
+        "pnlStructural": -172.69,
+        "pnlPartial": -442.46,
+        "pnlDiff": 269.77,
+        "expectancyStructural": -0.044,
+        "expectancyPartial": -0.0733,
+        "returnStructural": -0.0173,
+        "returnPartial": -0.0442
+      },
+      {
+        "index": 3,
+        "opsStructural": 47,
+        "opsPartial": 75,
+        "opsLost": 28,
+        "opsLostPct": 0.3733,
+        "signalsStructural": 98,
+        "signalsPartial": 159,
+        "signalsLost": 61,
+        "BUYopsStructural": 4,
+        "BUYopsPartial": 9,
+        "BUYopsLost": 5,
+        "SELLopsStructural": 43,
+        "SELLopsPartial": 66,
+        "SELLopsLost": 23,
+        "pnlStructural": 2573.43,
+        "pnlPartial": 3279.09,
+        "pnlDiff": -705.66,
+        "expectancyStructural": 0.5595,
+        "expectancyPartial": 0.5004,
+        "returnStructural": 0.2573,
+        "returnPartial": 0.3279
+      },
+      {
+        "index": 4,
+        "opsStructural": 58,
+        "opsPartial": 104,
+        "opsLost": 46,
+        "opsLostPct": 0.4423,
+        "signalsStructural": 100,
+        "signalsPartial": 180,
+        "signalsLost": 80,
+        "BUYopsStructural": 11,
+        "BUYopsPartial": 23,
+        "BUYopsLost": 12,
+        "SELLopsStructural": 47,
+        "SELLopsPartial": 81,
+        "SELLopsLost": 34,
+        "pnlStructural": -344,
+        "pnlPartial": -139.11,
+        "pnlDiff": -204.89,
+        "expectancyStructural": -0.0291,
+        "expectancyPartial": 0.0198,
+        "returnStructural": -0.0344,
+        "returnPartial": -0.0139
+      }
+    ]
+  }
+}
