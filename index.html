@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card cascade" href="experiments/2026-12-29-grifo4-trigger-pct/index.html">
+    <a class="card risk" href="experiments/2026-12-29-grifo6-entry-shift/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Grifo 6</span><span class="tag">Llenado</span><span class="tag">entryShiftFrac</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Grifo 6: acercar la entrada al 25 % hacia el cierre suma 16 operaciones, sube el retorno y baja el drawdown</h2>
+      <p class="desc">Barrido de una sola variable sobre Base 2.0: entryShiftFrac 0 (control), 0,25, 0,50, 0,75 y 1,00 (cierre de la señal). Con 25 %: 119 ops vs 103, retorno +110,6 % vs +97,6 %, DD 9,1 % vs 11,2 %, E +0,678 vs +0,720, 4/4 (T1 plano). Con 50 %+ las ops suben pero el retorno cae; con 100 % E +0,183 y DD 17,2 %. Candidato prometedor en muestra; no adoptado.</p>
+      <div class="metrics"><div class="m"><div class="ml">25 % hacia el cierre</div><div class="mv">119 ops · E +0,678 · ret +110,6 % · DD 9,1 %</div></div><div class="m"><div class="ml">Base 2.0 (0 %)</div><div class="mv">103 ops · E +0,720 · ret +97,6 % · DD 11,2 %</div></div><div class="m"><div class="ml">50 % / 100 %</div><div class="mv">143 / 215 ops pero ret +82,8 % / +41,7 %</div></div><div class="m"><div class="ml">Riesgo 25 %</div><div class="mv">MC DD med 3,3 % · p99 8,3 % · Pneg 10,1 %</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">candidato prometedor en muestra · falta validar</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card cascade" href="experiments/2026-12-29-grifo4-trigger-pct/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Grifo 4</span><span class="tag">triggerPct</span><span class="tag">Base 2.0</span><span class="tag">Barrido</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
@@ -508,7 +518,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T15:57:28.599Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T16:27:43.490Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
