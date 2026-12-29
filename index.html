@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card lhs" href="experiments/2026-12-29-mapa-grifos-estado-plan/index.html">
+    <a class="card validation" href="experiments/2026-12-29-grifo-super-ultra-validacion/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Ultra</span><span class="tag">Ultra-grid-off</span><span class="tag">Validación</span><span class="tag">Selección múltiple</span><span class="tag">Walk-forward</span><span class="tag">Externo</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>ultra-grid-off: pasa toda la batería interna (vecinos, múltiple, WF, ancla) y falla la validación externa</h2>
+      <p class="desc">Validación completa de ultra-grid-off (Base 2.0 con ultra 3x solo por pendiente y sin rejilla de ultra): 161 ops, E +0,674, ret +171,4 %, DD 10,6 %, 4/4, top 5 24,3 %. Vecinos: atr/mult inertes, n 3000/4200 E +0,52/+0,53, ultra 10x cae a +0,368. Selección múltiple: suma de R p=0,0005–0,003; con E[R] medio el mejor de la familia es el control. Walk-forward fijo +171,4 % vs base +97,6 % y ref-020 +117,3 %; ancla 6/6 positiva y 4/4 en los seis skips. Falla externo en los 4 venues (spot 2020-26 -3,0 %, M15 -12,8 %, Forex -21,6 %, spot 2017-19 -4,4 %). Candidato fuerte en muestra, no adoptado; Base 2.0 congelada.</p>
+      <div class="metrics"><div class="m"><div class="ml">Candidato interno</div><div class="mv">161 ops · E +0,674 · ret +171,4 % · DD 10,6 % · 4/4</div></div><div class="m"><div class="ml">Selección múltiple</div><div class="mv">suma de R p=0,0005–0,003 · bootstrap P(E≤0)=0 % · drop20 +0,063</div></div><div class="m"><div class="ml">Walk-forward fijo</div><div class="mv">+171,4 % vs base +97,6 % · 6/7 ventanas positivas</div></div><div class="m"><div class="ml">Ancla skip 100–8000</div><div class="mv">6/6 positivo y 4/4 trimestres · E +0,607 a +0,679</div></div><div class="m"><div class="ml">Externo</div><div class="mv">FALLA 4/4: spot 2020-26 −3,0 % · M15 −12,8 % · Forex −21,6 % · spot 2017-19 −4,4 %</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">candidato fuerte en muestra · no adoptado · Base 2.0 congelada</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card lhs" href="experiments/2026-12-29-mapa-grifos-estado-plan/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Mapa</span><span class="tag">Grifos</span><span class="tag">Candidatos</span><span class="tag">Plan</span><span class="tag">Estado</span><span class="tag hot">Vigente</span></div>
@@ -638,7 +648,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T21:31:34.492Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T22:13:14.466Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
