@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card cascade" href="experiments/2026-12-29-grifo5-max-open/index.html">
+    <a class="card cascade" href="experiments/2026-12-29-grifo2-toque-vida/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Grifo 2</span><span class="tag">Toque</span><span class="tag">Vida del setup</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Grifo 2: la tolerancia de toque no cambia nada; estirar la vida suma caudal pero baja calidad; no abandonar por habitación perjudica</h2>
+      <p class="desc">Ficha del grifo 2 sobre Base 2.0: touchTolerancePct 0,05/0,10/0,20 (señales 232/233/233, mismas 103 ops y métricas idénticas al control); deathThresholdPct 0,50 (123 ops, E +0,570, ret +89,8 %, DD 8,3 %, 3/4) y 0,75 (151 ops, E +0,406, ret +73,4 %, 2/4); roomChangeAbandon false (81 ops, E +0,616, ret +58,5 %, top 5 36,6 %). Toque inerte; vida abre caudal a costa de calidad; abandono por habitación se queda. Nada se adopta.</p>
+      <div class="metrics"><div class="m"><div class="ml">Toque 0,05/0,10/0,20</div><div class="mv">103 ops y métricas idénticas al control (232/233 señales)</div></div><div class="m"><div class="ml">Vida 0,50 / 0,75</div><div class="mv">123 / 151 ops · E +0,570 / +0,406 · ret +89,8 % / +73,4 %</div></div><div class="m"><div class="ml">Base 2.0</div><div class="mv">103 ops · E +0,720 · ret +97,6 % · DD 11,2 % · 4/4</div></div><div class="m"><div class="ml">No abandonar habitación</div><div class="mv">81 ops · E +0,616 · ret +58,5 % · top 5 36,6 %</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">toque inerte · vida no compensa · abandonar se queda</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card cascade" href="experiments/2026-12-29-grifo5-max-open/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Grifo 5</span><span class="tag">Cupo por símbolo</span><span class="tag">Primera señal gana</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
@@ -608,7 +618,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T19:32:56.351Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T20:05:53.612Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
