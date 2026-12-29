@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card cascade" href="experiments/2026-12-29-grifo3-breakout-pct/index.html">
+    <a class="card cascade" href="experiments/2026-12-29-grifo4-pendiente-fuga/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Grifo 4</span><span class="tag">Pendiente micro</span><span class="tag">Fuga</span><span class="tag">Seguir</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Grifo 4: soltar la magnitud de la pendiente abre caudal y destruye el edge; la persistencia no hace nada y el Seguir baja calidad</h2>
+      <p class="desc">Ficha del grifo 4 sobre Base 2.0: slopeMinRatio 0 y 0,02 vs control 0,03987; slopePersist 1/2/3; includeFollow true vs false. Bajar magnitud a 0 o 0,02 lleva las ops a 2.678 / 1.023 pero E −0,004 / −0,034, DD 68 % / 54 %. Persistencia 1/2/3 idéntica a la base (no restringe). Seguir suma 37 ops (140) pero E +0,527, DD 14,5 %, ret igual. La magnitud se queda; nada se adopta.</p>
+      <div class="metrics"><div class="m"><div class="ml">Magnitud 0 / 0,02</div><div class="mv">2.678 / 1.023 ops · E −0,004 / −0,034 · DD 68 % / 54 %</div></div><div class="m"><div class="ml">Control magnitud 0,03987</div><div class="mv">103 ops · E +0,720 · DD 11,2 % · 4/4</div></div><div class="m"><div class="ml">Persistencia 1 / 2 / 3</div><div class="mv">idénticas a la base (no restringe)</div></div><div class="m"><div class="ml">Seguir incluido</div><div class="mv">140 ops · E +0,527 · DD 14,5 % · ret +96,2 %</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">magnitud esencial · persistencia neutra · Seguir no compensa</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card cascade" href="experiments/2026-12-29-grifo3-breakout-pct/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Grifo 3</span><span class="tag">Ruptura 34 %</span><span class="tag">breakoutPct</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
@@ -588,7 +598,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T18:42:59.788Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T19:12:23.989Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
