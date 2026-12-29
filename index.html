@@ -66,7 +66,16 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    
+    <a class="card cascade" href="experiments/2026-12-29-horario-caudal/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Horario</span><span class="tag">Sesión</span><span class="tag">Caudal</span><span class="tag">Habitación inferior</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Laboratorio de horario: filtrar el caudal por sesión lo rescata mucho, pero no alcanza a Base 2.0 ni a ref-020</h2>
+      <p class="desc">Ventana horaria UTC de la vela de señal (causal) sobre caudal abierto (habitación inferior apagada) en Base 2.0 y ref-020. Londres 8–12: E +0,503/+0,453, ret +90,7 %/+91,9 %, DD 10,3 %/9,8 %, pero 2/4. Londres+NY 8–21: 478/525 ops, E +0,162/+0,132, DD 20,3 %/16,1 %, 3/4. Núcleo 9–18 peor. El horario limpia el caudal, pero no supera a la Base (+97,6 %, 4/4) ni a ref-020 (+117,3 %, 4/4). No se adopta.</p>
+      <div class="metrics"><div class="m"><div class="ml">Caudal base sin filtro</div><div class="mv">806 ops · E +0,058 · ret +24,4 % · DD 30,7 % · 3/4</div></div><div class="m"><div class="ml">Caudal base + Londres 8–12</div><div class="mv">144 ops · E +0,503 · ret +90,7 % · DD 10,3 % · 2/4</div></div><div class="m"><div class="ml">Caudal ref-020 + Londres</div><div class="mv">161 ops · E +0,453 · ret +91,9 % · DD 9,8 % · 2/4</div></div><div class="m"><div class="ml">Caudal + Londres+NY 8–21</div><div class="mv">478/525 ops · E +0,162/+0,132 · DD 20,3 %/16,1 % · 3/4</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">rescata el caudal pero no supera candidatos · no se adopta</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
 <a class="card validation" href="experiments/2026-12-29-grifo-super-ultra-validacion/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
@@ -649,7 +658,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T22:41:34.809Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T22:43:00.488Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
