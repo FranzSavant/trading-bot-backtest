@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card risk" href="experiments/2026-12-29-grifo6-ref020-ancla/index.html">
+    <a class="card cascade" href="experiments/2026-12-29-grifo1-habitacion-inferior/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Grifo 1</span><span class="tag">Habitación inferior</span><span class="tag">Ablación</span><span class="tag">Base 2.0</span><span class="tag">Horario</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Grifo 1: abrir la habitación inferior multiplica por 8 las operaciones pero deja la expectativa casi en cero</h2>
+      <p class="desc">Ablación con lowerRoomGate=false sobre Base 2.0 y ref-020. Base: 1.707 señales, 806 ops (vs 103), ret +24,4 %, pero E +0,058 vs +0,720, DD 30,7 % vs 11,2 %, 3/4 y retorno negativo en costos moderado/duro. ref-020: 880 ops, E +0,051, DD 34,8 %, 2/4. Primera mirada por horario: Londres 8–12 UTC concentra la ganancia (E +0,437 en base, +0,325 en ref-020); Asia y tarde 22–23 pierden. Llave se queda cerrada; caudal guardado como laboratorio para micro-filtrar por horario.</p>
+      <div class="metrics"><div class="m"><div class="ml">Base sin hab. inferior</div><div class="mv">806 ops · E +0,058 · ret +24,4 % · DD 30,7 %</div></div><div class="m"><div class="ml">ref-020 sin hab. inferior</div><div class="mv">880 ops · E +0,051 · ret +24,8 % · DD 34,8 % · 2/4</div></div><div class="m"><div class="ml">Costo de abrir</div><div class="mv">E 0,720 → 0,058 · DD 11,2 % → 30,7 %</div></div><div class="m"><div class="ml">Mapa horario prelim.</div><div class="mv">Londres 8–12: E +0,437 (+$6.273) · Asia y 22–23 pierden</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">llave cerrada · caudal como laboratorio de horario</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-29-grifo6-ref020-ancla/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Ancla</span><span class="tag">anchor-skip</span><span class="tag">ref-020</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
@@ -568,7 +578,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T18:10:37.608Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T18:17:41.902Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
