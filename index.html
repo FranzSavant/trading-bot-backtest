@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card cascade" href="experiments/2026-12-29-grifo4-pendiente-fuga/index.html">
+    <a class="card cascade" href="experiments/2026-12-29-grifo5-max-open/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Grifo 5</span><span class="tag">Cupo por símbolo</span><span class="tag">Primera señal gana</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Grifo 5: la regla de una posición por símbolo no filtra nada — liberar el cupo no cambia una sola operación</h2>
+      <p class="desc">Ficha del grifo 5: maxOpenPerSymbol 1 (control), 2, 3, 5 y 999 sobre Base 2.0. Los cinco dan exactamente 231 señales, 103 ops, E +0,720, ret +97,6 %, DD 11,2 %, 4/4, top 5 29,2 %. La regla de una posición por símbolo no es cuello de botella; el hueco de 1.254 disparos a 231 señales son mayormente propuestas de Seguir. Flag queda para combinaciones futuras; nada se adopta.</p>
+      <div class="metrics"><div class="m"><div class="ml">Cupo 1/2/3/5/999</div><div class="mv">idénticos: 231 señales · 103 ops · E +0,720</div></div><div class="m"><div class="ml">Control Base 2.0</div><div class="mv">ret +97,6 % · DD 11,2 % · 4/4 · top 5 29,2 %</div></div><div class="m"><div class="ml">Gap 1.254 → 231</div><div class="mv">propuestas de Seguir, no bloqueo por posición</div></div><div class="m"><div class="ml">Uso del flag</div><div class="mv">capacidad para combinaciones futuras</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">grifo inerte en Base 2.0 · cupo 1 · nada se adopta</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card cascade" href="experiments/2026-12-29-grifo4-pendiente-fuga/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Grifo 4</span><span class="tag">Pendiente micro</span><span class="tag">Fuga</span><span class="tag">Seguir</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
@@ -598,7 +608,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T19:12:23.989Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T19:32:56.351Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
