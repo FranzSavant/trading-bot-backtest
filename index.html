@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card risk" href="experiments/2026-12-29-grifo6-ref-020-validacion/index.html">
+    <a class="card cascade" href="experiments/2026-12-29-grifo1-credential-off/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Grifo 1</span><span class="tag">Credencial</span><span class="tag">Ablación</span><span class="tag">Base 2.0</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Grifo 1: apagar la credencial da más volumen y retorno, pero baja la expectativa y dispara el drawdown</h2>
+      <p class="desc">Ablación con credentialGate=false sobre Base 2.0 y ref-020. Base sin credencial: 352 señales vs 231, 157 ops vs 103, ret +134,6 % vs +97,6 %, pero E +0,594 vs +0,720, DD 15,9 % vs 11,2 %, MC p99 12,7 % vs 8,7 %, P(año negativo) 16,3 % vs 11,7 %. ref-020 sin credencial: 177 ops, ret +145,7 %, E +0,556, DD 15,0 %, 3/4. La credencial filtra calidad y riesgo; se queda.</p>
+      <div class="metrics"><div class="m"><div class="ml">Base sin credencial</div><div class="mv">157 ops · E +0,594 · ret +134,6 % · DD 15,9 %</div></div><div class="m"><div class="ml">Base 2.0</div><div class="mv">103 ops · E +0,720 · ret +97,6 % · DD 11,2 %</div></div><div class="m"><div class="ml">ref-020 sin credencial</div><div class="mv">177 ops · E +0,556 · ret +145,7 % · DD 15,0 % · 3/4</div></div><div class="m"><div class="ml">Riesgo base sin cred.</div><div class="mv">MC p99 12,7 % vs 8,7 % · Pneg 16,3 % vs 11,7 %</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">filtra calidad · se queda · Base 2.0 congelada</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card risk" href="experiments/2026-12-29-grifo6-ref-020-validacion/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Grifo 6</span><span class="tag">ref-020</span><span class="tag">Validación</span><span class="tag">Selección múltiple</span><span class="tag">Walk-forward</span><span class="tag">Base 2.0</span><span class="tag hot">Vigente</span></div>
@@ -538,7 +548,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-29T17:31:17.911Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-29T17:36:30.022Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
