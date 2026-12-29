@@ -1,0 +1,2822 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-29T02:54:03.360Z",
+    "root": "C:\\Users\\usuario\\Desktop\\trading-backtest-spot",
+    "lhsRun": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261228T232500Z-spot-2020-2026",
+    "snapshotId": "manual-20261226T152957Z",
+    "measureStart": "2017-09-01",
+    "measureEnd": "2026-12-01",
+    "measureStartMs": 1504224000000,
+    "measureEndMs": 1796083200000,
+    "initialCapital": 10000,
+    "riskPct": 0.01,
+    "scenarios": [
+      {
+        "id": "base",
+        "label": "Base (comisiones reales, sin slippage/funding)",
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0005,
+        "slippagePct": 0,
+        "fundingRate8h": 0
+      },
+      {
+        "id": "fees+20",
+        "label": "Comisiones +20 %",
+        "makerFeeRate": 0.00024,
+        "takerFeeRate": 0.0006,
+        "slippagePct": 0,
+        "fundingRate8h": 0
+      },
+      {
+        "id": "fees+50",
+        "label": "Comisiones +50 %",
+        "makerFeeRate": 0.0003,
+        "takerFeeRate": 0.00075,
+        "slippagePct": 0,
+        "fundingRate8h": 0
+      },
+      {
+        "id": "slip-0.01",
+        "label": "Slippage salida 0,01 %",
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0005,
+        "slippagePct": 0.0001,
+        "fundingRate8h": 0
+      },
+      {
+        "id": "slip-0.02",
+        "label": "Slippage salida 0,02 %",
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0005,
+        "slippagePct": 0.0002,
+        "fundingRate8h": 0
+      },
+      {
+        "id": "slip-0.05",
+        "label": "Slippage salida 0,05 %",
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0005,
+        "slippagePct": 0.0005,
+        "fundingRate8h": 0
+      },
+      {
+        "id": "funding-0.01",
+        "label": "Funding 0,01 % por 8 h",
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0005,
+        "slippagePct": 0,
+        "fundingRate8h": 0.0001
+      },
+      {
+        "id": "moderado",
+        "label": "Combinado moderado (+20 % fees, slip 0,02 %, funding 0,01 %/8 h)",
+        "makerFeeRate": 0.00024,
+        "takerFeeRate": 0.0006,
+        "slippagePct": 0.0002,
+        "fundingRate8h": 0.0001
+      },
+      {
+        "id": "duro",
+        "label": "Combinado duro (+50 % fees, slip 0,05 %, funding 0,02 %/8 h)",
+        "makerFeeRate": 0.0003,
+        "takerFeeRate": 0.00075,
+        "slippagePct": 0.0005,
+        "fundingRate8h": 0.0002
+      }
+    ],
+    "samples": [
+      "base2-spot",
+      "base1-spot"
+    ]
+  },
+  "samples": [
+    {
+      "id": "base2-spot",
+      "label": "Base 2.0 (lhs-06) en spot 2017-2019",
+      "config": {
+        "slopeMinRatio": 0.03987,
+        "slopePersist": 3,
+        "slopeFreshness": null,
+        "bePolicy": "partial-half",
+        "minRr": 3.796,
+        "includeFollow": false,
+        "ultraGridGate": true,
+        "timeframe": "5m",
+        "candles": "ha",
+        "cascade": "dynamic",
+        "microN": 41,
+        "microAtrLen": 34,
+        "microLevels": 6,
+        "microMultBase": 1.518571,
+        "slExtensionPct": 0.395
+      },
+      "signals": 49,
+      "scenarios": {
+        "base": {
+          "id": "base",
+          "label": "Base (comisiones reales, sin slippage/funding)",
+          "year": {
+            "finalEquity": 9558.631441211955,
+            "totalReturnPct": -0.044136855878804455,
+            "maxDrawdownPct": 0.06933460834430838,
+            "profitFactor": 0.6020097678385391,
+            "expectancyR": -0.168014527243471,
+            "totalFees": 222.97798228284856,
+            "totalSlippage": 0,
+            "totalFunding": 0,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.1738825132780031,
+            "trendR2": 0.7430830456881551
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9884.03488361709,
+                "totalReturnPct": -0.01159651163829094,
+                "maxDrawdownPct": 0.019058714957711193,
+                "profitFactor": 0.5905668375891655,
+                "expectancyR": -0.16292291701531977,
+                "totalFees": 30.80313990515721,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.16900521556489592,
+                "trendR2": 0.5235415913530952
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9650.452358686949,
+                "totalReturnPct": -0.03495476413130509,
+                "maxDrawdownPct": 0.03495476413130509,
+                "profitFactor": 0.28396612289367634,
+                "expectancyR": -0.35292246261254806,
+                "totalFees": 114.6293636698492,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.2774901942615504,
+                "trendR2": 0.6537434883541741
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10021.062619629092,
+                "totalReturnPct": 0.0021062619629092297,
+                "maxDrawdownPct": 0.020993718993435672,
+                "profitFactor": 1.0585308312916983,
+                "expectancyR": 0.03347859298916361,
+                "totalFees": 82.69061412363887,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.2639160230102424,
+                "trendR2": 0.20806983843220114
+              }
+            }
+          ]
+        },
+        "fees+20": {
+          "id": "fees+20",
+          "label": "Comisiones +20 %",
+          "year": {
+            "finalEquity": 9514.53516952794,
+            "totalReturnPct": -0.04854648304720595,
+            "maxDrawdownPct": 0.07228063948277443,
+            "profitFactor": 0.5769729863985886,
+            "expectancyR": -0.18574347209267744,
+            "totalFees": 266.9982001275507,
+            "totalSlippage": 0,
+            "totalFunding": 0,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.1876923686811818,
+            "trendR2": 0.7677782093896462
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9877.91945561733,
+                "totalReturnPct": -0.012208054438267026,
+                "maxDrawdownPct": 0.019326400114748364,
+                "profitFactor": 0.5768542666837094,
+                "expectancyR": -0.17174408206603214,
+                "totalFees": 36.95406511722685,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.179045202195346,
+                "trendR2": 0.5568841369427278
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9627.777482641499,
+                "totalReturnPct": -0.037222251735850115,
+                "maxDrawdownPct": 0.037222251735850115,
+                "profitFactor": 0.2693225511832581,
+                "expectancyR": -0.37635220644320844,
+                "totalFees": 137.41830806453774,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.29461320663499685,
+                "trendR2": 0.6788653793741602
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10004.515257280038,
+                "totalReturnPct": 0.00045152572800379856,
+                "maxDrawdownPct": 0.02164524406114053,
+                "profitFactor": 1.012065908171727,
+                "expectancyR": 0.015155596053855101,
+                "totalFees": 99.15988104360268,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.2450976568789122,
+                "trendR2": 0.18367204631198025
+              }
+            }
+          ]
+        },
+        "fees+50": {
+          "id": "fees+50",
+          "label": "Comisiones +50 %",
+          "year": {
+            "finalEquity": 9448.748343579888,
+            "totalReturnPct": -0.05512516564201123,
+            "maxDrawdownPct": 0.07668384791193235,
+            "profitFactor": 0.5426009356252771,
+            "expectancyR": -0.21233688936648717,
+            "totalFees": 332.6725554976097,
+            "totalSlippage": 0,
+            "totalFunding": 0,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.20831790192868527,
+            "trendR2": 0.7965598926799452
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9868.752328736588,
+                "totalReturnPct": -0.013124767126341249,
+                "maxDrawdownPct": 0.0197278425559218,
+                "profitFactor": 0.5572124658217357,
+                "expectancyR": -0.18497582964210071,
+                "totalFees": 46.17439524566869,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.19409524578441972,
+                "trendR2": 0.6027213943134806
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9593.85017148107,
+                "totalReturnPct": -0.040614982851893,
+                "maxDrawdownPct": 0.040614982851893,
+                "profitFactor": 0.24955855540981442,
+                "expectancyR": -0.4114968221891992,
+                "totalFees": 171.5165030479383,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.3202596694849382,
+                "trendR2": 0.7114413277383875
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 9979.737099630938,
+                "totalReturnPct": -0.002026290036906175,
+                "maxDrawdownPct": 0.022622229149353152,
+                "profitFactor": 0.9487947123045953,
+                "expectancyR": -0.012328899349107617,
+                "totalFees": 123.82086972155426,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.2169200145895292,
+                "trendR2": 0.14845497325907428
+              }
+            }
+          ]
+        },
+        "slip-0.01": {
+          "id": "slip-0.01",
+          "label": "Slippage salida 0,01 %",
+          "year": {
+            "finalEquity": 9527.113335835698,
+            "totalReturnPct": -0.04728866641643017,
+            "maxDrawdownPct": 0.07145190893226527,
+            "profitFactor": 0.5839453191918317,
+            "expectancyR": -0.18067710872868686,
+            "totalFees": 222.64161731799885,
+            "totalSlippage": 31.79805196031878,
+            "totalFunding": 0,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.1837510843878805,
+            "trendR2": 0.7612211619985798
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9879.678645654523,
+                "totalReturnPct": -0.012032135434547672,
+                "maxDrawdownPct": 0.01926125512554153,
+                "profitFactor": 0.5807515952446303,
+                "expectancyR": -0.16920602372643925,
+                "totalFees": 30.796443219981963,
+                "totalSlippage": 4.3882054678126,
+                "totalFunding": 0,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.17615760600110714,
+                "trendR2": 0.5475231101869729
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9634.236804409898,
+                "totalReturnPct": -0.036576319559010154,
+                "maxDrawdownPct": 0.036576319559010154,
+                "profitFactor": 0.27336400852680665,
+                "expectancyR": -0.3696716051115574,
+                "totalFees": 114.54910350044085,
+                "totalSlippage": 16.376677054772816,
+                "totalFunding": 0,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.289736987000235,
+                "trendR2": 0.6720024162783231
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10009.242152845161,
+                "totalReturnPct": 0.00092421528451614,
+                "maxDrawdownPct": 0.021536057456233035,
+                "profitFactor": 1.0249704141112863,
+                "expectancyR": 0.020394821139421027,
+                "totalFees": 82.65573230558591,
+                "totalSlippage": 11.798531805920263,
+                "totalFunding": 0,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.25047448480009016,
+                "trendR2": 0.19057458336996372
+              }
+            }
+          ]
+        },
+        "slip-0.02": {
+          "id": "slip-0.02",
+          "label": "Slippage salida 0,02 %",
+          "year": {
+            "finalEquity": 9495.692339645699,
+            "totalReturnPct": -0.05043076603543013,
+            "maxDrawdownPct": 0.07356485908925844,
+            "profitFactor": 0.5667889299077951,
+            "expectancyR": -0.19333969021390518,
+            "totalFees": 222.3058813651408,
+            "totalSlippage": 63.498810604841786,
+            "totalFunding": 0,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.19359542667371007,
+            "trendR2": 0.7768916572609822
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9875.324035556454,
+                "totalReturnPct": -0.012467596444354604,
+                "maxDrawdownPct": 0.019463768619871258,
+                "profitFactor": 0.5711936184504941,
+                "expectancyR": -0.17548913043755568,
+                "totalFees": 30.789748292589568,
+                "totalSlippage": 8.774769790539652,
+                "totalFunding": 0,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.1833073071946292,
+                "trendR2": 0.570377687991893
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9618.04428346113,
+                "totalReturnPct": -0.03819557165388705,
+                "maxDrawdownPct": 0.03819557165388705,
+                "profitFactor": 0.2633966701445667,
+                "expectancyR": -0.38642074761057305,
+                "totalFees": 114.46890966301035,
+                "totalSlippage": 32.730196523926345,
+                "totalFunding": 0,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.3019734294873604,
+                "trendR2": 0.6887964304418618
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 9997.43312735715,
+                "totalReturnPct": -0.0002566872642850285,
+                "maxDrawdownPct": 0.022078263152490556,
+                "profitFactor": 0.993251870353248,
+                "expectancyR": 0.007311049289676285,
+                "totalFees": 82.62086575857579,
+                "totalSlippage": 23.585600802776884,
+                "totalFunding": 0,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.23704618485320553,
+                "trendR2": 0.17340748436127554
+              }
+            }
+          ]
+        },
+        "slip-0.05": {
+          "id": "slip-0.05",
+          "label": "Slippage salida 0,05 %",
+          "year": {
+            "finalEquity": 9402.009217755767,
+            "totalReturnPct": -0.059799078224423284,
+            "maxDrawdownPct": 0.07987768737438802,
+            "profitFactor": 0.5201316440898939,
+            "expectancyR": -0.23132743466955424,
+            "totalFees": 221.30243537614868,
+            "totalSlippage": 158.0201161922643,
+            "totalFunding": 0,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.22298365533039538,
+            "trendR2": 0.8123850821311627
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9862.269967438804,
+                "totalReturnPct": -0.013773003256119591,
+                "maxDrawdownPct": 0.020071149078119504,
+                "profitFactor": 0.5439658722748602,
+                "expectancyR": -0.19433845057091034,
+                "totalFees": 30.7696740525938,
+                "totalSlippage": 21.92462093182846,
+                "totalFunding": 0,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.2047402834891294,
+                "trendR2": 0.6321774781427454
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9569.604648651712,
+                "totalReturnPct": -0.04303953513482884,
+                "maxDrawdownPct": 0.04303953513482884,
+                "profitFactor": 0.23678005353966475,
+                "expectancyR": -0.43666817510760436,
+                "totalFees": 114.22872563326011,
+                "totalSlippage": 81.65208228582213,
+                "totalFunding": 0,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.3386207256460955,
+                "trendR2": 0.7315135174916773
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 9962.074608904135,
+                "totalReturnPct": -0.0037925391095865054,
+                "maxDrawdownPct": 0.023704083664491366,
+                "profitFactor": 0.9077459147697701,
+                "expectancyR": -0.03194026625955505,
+                "totalFees": 82.51635769128094,
+                "totalSlippage": 58.87812088513047,
+                "totalFunding": 0,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.19684062558928436,
+                "trendR2": 0.12463878030884018
+              }
+            }
+          ]
+        },
+        "funding-0.01": {
+          "id": "funding-0.01",
+          "label": "Funding 0,01 % por 8 h",
+          "year": {
+            "finalEquity": 9544.345151129924,
+            "totalReturnPct": -0.045565484887007554,
+            "maxDrawdownPct": 0.07007996354837988,
+            "profitFactor": 0.591595385609216,
+            "expectancyR": -0.17385359527152253,
+            "totalFees": 222.84936716594294,
+            "totalSlippage": 0,
+            "totalFunding": 14.45739048346997,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.17839238397568685,
+            "trendR2": 0.7546296149531685
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9883.278194459432,
+                "totalReturnPct": -0.01167218055405683,
+                "maxDrawdownPct": 0.019076089609732706,
+                "profitFactor": 0.5881361033861223,
+                "expectancyR": -0.16403041541680086,
+                "totalFees": 30.80201546881374,
+                "totalSlippage": 0,
+                "totalFunding": 0.7679666898865044,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.17027616955587152,
+                "trendR2": 0.5287727306076428
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9644.864681802963,
+                "totalReturnPct": -0.035513531819703716,
+                "maxDrawdownPct": 0.035513531819703716,
+                "profitFactor": 0.28003464876565487,
+                "expectancyR": -0.358698584026074,
+                "totalFees": 114.6023206314496,
+                "totalSlippage": 0,
+                "totalFunding": 5.651884600532064,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.2817508722024424,
+                "trendR2": 0.6585370516049894
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10012.64866442501,
+                "totalReturnPct": 0.0012648664425010793,
+                "maxDrawdownPct": 0.020993718993435447,
+                "profitFactor": 1.0349697282968573,
+                "expectancyR": 0.02388947456875112,
+                "totalFees": 82.64824707806359,
+                "totalSlippage": 0,
+                "totalFunding": 8.50111635603719,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.25261093703350535,
+                "trendR2": 0.19822057969129658
+              }
+            }
+          ]
+        },
+        "moderado": {
+          "id": "moderado",
+          "label": "Combinado moderado (+20 % fees, slip 0,02 %, funding 0,01 %/8 h)",
+          "year": {
+            "finalEquity": 9437.729424551273,
+            "totalReturnPct": -0.05622705754487269,
+            "maxDrawdownPct": 0.0772391108530114,
+            "profitFactor": 0.5349654362543075,
+            "expectancyR": -0.2169084885239349,
+            "totalFees": 266.0405698232006,
+            "totalSlippage": 63.32587966110312,
+            "totalFunding": 14.368732342047181,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.2118093112314159,
+            "trendR2": 0.802693828247921
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9868.457860681869,
+                "totalReturnPct": -0.013154213931813138,
+                "maxDrawdownPct": 0.019748708634663374,
+                "profitFactor": 0.5558788310202165,
+                "expectancyR": -0.18541726328252087,
+                "totalFees": 36.93665225870327,
+                "totalSlippage": 8.772145731341174,
+                "totalFunding": 0.7675005236691927,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.194608412497609,
+                "trendR2": 0.605064760450476
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9589.87190799792,
+                "totalReturnPct": -0.04101280920020799,
+                "maxDrawdownPct": 0.04101280920020799,
+                "profitFactor": 0.24719017339534283,
+                "expectancyR": -0.41562692393139794,
+                "totalFees": 137.19359925008985,
+                "totalSlippage": 32.689913937408576,
+                "totalFunding": 5.638982130534801,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.3233179560412655,
+                "trendR2": 0.7133975389558422
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 9972.531685287271,
+                "totalReturnPct": -0.0027468314712728896,
+                "maxDrawdownPct": 0.02272960833069118,
+                "profitFactor": 0.9307308271004029,
+                "expectancyR": -0.020603402147853597,
+                "totalFees": 99.02548459993338,
+                "totalSlippage": 23.557141468467325,
+                "totalFunding": 8.491821492853054,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.2069979493002508,
+                "trendR2": 0.14019089308094954
+              }
+            }
+          ]
+        },
+        "duro": {
+          "id": "duro",
+          "label": "Combinado duro (+50 % fees, slip 0,05 %, funding 0,02 %/8 h)",
+          "year": {
+            "finalEquity": 9265.98705107821,
+            "totalReturnPct": -0.07340129489217907,
+            "maxDrawdownPct": 0.08861689426743276,
+            "profitFactor": 0.4578249520649568,
+            "expectancyR": -0.28733284180349716,
+            "totalFees": 329.79695748423535,
+            "totalSlippage": 156.9934876245826,
+            "totalFunding": 28.4578513116804,
+            "closedTrades": 26,
+            "wins": 3,
+            "losses": 23,
+            "bes": 0,
+            "trendSlopePerDay": -0.2658245967905243,
+            "trendR2": 0.8461117351248508
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9845.509912375763,
+                "totalReturnPct": -0.015449008762423727,
+                "maxDrawdownPct": 0.020774289797948545,
+                "profitFactor": 0.5103243018557637,
+                "expectancyR": -0.21860304370547648,
+                "totalFees": 46.12087117650728,
+                "totalSlippage": 21.908635390459978,
+                "totalFunding": 1.5335826668747952,
+                "closedTrades": 7,
+                "wins": 1,
+                "losses": 6,
+                "bes": 0,
+                "trendSlopePerDay": -0.23231286363948436,
+                "trendR2": 0.6991258387722803
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9502.358903506727,
+                "totalReturnPct": -0.049764109649327294,
+                "maxDrawdownPct": 0.049764109649327294,
+                "profitFactor": 0.20587677993912154,
+                "expectancyR": -0.5067967217402981,
+                "totalFees": 170.83654479736398,
+                "totalSlippage": 81.41072590984272,
+                "totalFunding": 11.237267710274363,
+                "closedTrades": 10,
+                "wins": 1,
+                "losses": 9,
+                "bes": 0,
+                "trendSlopePerDay": -0.38968015936808276,
+                "trendR2": 0.7733624010480143
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 9904.26029402959,
+                "totalReturnPct": -0.009573970597041079,
+                "maxDrawdownPct": 0.02533146862159709,
+                "profitFactor": 0.7874278118156256,
+                "expectancyR": -0.09694059594995642,
+                "totalFees": 123.43337579944415,
+                "totalSlippage": 58.71573660577677,
+                "totalFunding": 16.953138962711098,
+                "closedTrades": 9,
+                "wins": 1,
+                "losses": 8,
+                "bes": 0,
+                "trendSlopePerDay": 0.12765773942916545,
+                "trendR2": 0.05827999373392339
+              }
+            }
+          ]
+        }
+      },
+      "concentration": {
+        "symbolsWithTrades": 22,
+        "symbolsProfitable": 3,
+        "symbolsWithWins": 3,
+        "top5PositivePnlShare": 1,
+        "topPositiveSymbols": [
+          {
+            "symbol": "WINUSDT",
+            "pnl": 363.3399442269144,
+            "trades": 1,
+            "wins": 1
+          },
+          {
+            "symbol": "BANDUSDT",
+            "pnl": 167.2682096624975,
+            "trades": 1,
+            "wins": 1
+          },
+          {
+            "symbol": "XRPUSDT",
+            "pnl": 137.0167326917819,
+            "trades": 1,
+            "wins": 1
+          }
+        ]
+      },
+      "bySide": {
+        "BUY": {
+          "trades": 10,
+          "wins": 1,
+          "losses": 9,
+          "bes": 0,
+          "pnl": -312.53628954749047,
+          "expectancyR": -0.31529533001302557
+        },
+        "SELL": {
+          "trades": 16,
+          "wins": 2,
+          "losses": 14,
+          "bes": 0,
+          "pnl": -128.8322692405492,
+          "expectancyR": -0.0759640255124994
+        }
+      },
+      "monthly": [
+        {
+          "month": "2020-09",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -104.52979734713055,
+          "returnPct": -0.010452979734713055,
+          "balanceEnd": 9895.47020265287
+        },
+        {
+          "month": "2020-10",
+          "trades": 2,
+          "wins": 1,
+          "losses": 1,
+          "bes": 0,
+          "pnl": 148.48238112164168,
+          "returnPct": 0.015005085971744438,
+          "balanceEnd": 10043.952583774511
+        },
+        {
+          "month": "2020-12",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -20.22123202262367,
+          "returnPct": -0.0020132743413474523,
+          "balanceEnd": 10023.731351751887
+        },
+        {
+          "month": "2021-01",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -17.64134200066308,
+          "returnPct": -0.0017599575828196785,
+          "balanceEnd": 10006.090009751224
+        },
+        {
+          "month": "2021-02",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -16.636341195740638,
+          "returnPct": -0.0016626215814097257,
+          "balanceEnd": 9989.453668555483
+        },
+        {
+          "month": "2021-07",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -105.41878493839404,
+          "returnPct": -0.010553008045898274,
+          "balanceEnd": 9884.034883617089
+        },
+        {
+          "month": "2022-06",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -105.7742776662772,
+          "returnPct": -0.010701528162511789,
+          "balanceEnd": 9778.26060595081
+        },
+        {
+          "month": "2022-12",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -30.579542199435544,
+          "returnPct": -0.003127298752993511,
+          "balanceEnd": 9747.681063751375
+        },
+        {
+          "month": "2023-03",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -107.65496467188117,
+          "returnPct": -0.011044161577281887,
+          "balanceEnd": 9640.026099079494
+        },
+        {
+          "month": "2023-11",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -24.780898467964278,
+          "returnPct": -0.0025706256615146044,
+          "balanceEnd": 9615.245200611529
+        },
+        {
+          "month": "2024-03",
+          "trades": 2,
+          "wins": 1,
+          "losses": 1,
+          "bes": 0,
+          "pnl": 118.35857181387185,
+          "returnPct": 0.012309469945326433,
+          "balanceEnd": 9733.6037724254
+        },
+        {
+          "month": "2024-04",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -104.17758967335685,
+          "returnPct": -0.010702879643455846,
+          "balanceEnd": 9629.426182752044
+        },
+        {
+          "month": "2024-07",
+          "trades": 3,
+          "wins": 0,
+          "losses": 3,
+          "bes": 0,
+          "pnl": -90.88540715738284,
+          "returnPct": -0.009438299378645657,
+          "balanceEnd": 9538.540775594662
+        },
+        {
+          "month": "2024-09",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -99.60353762671184,
+          "returnPct": -0.010442219619331894,
+          "balanceEnd": 9438.93723796795
+        },
+        {
+          "month": "2024-10",
+          "trades": 2,
+          "wins": 0,
+          "losses": 2,
+          "bes": 0,
+          "pnl": -39.84060340714339,
+          "returnPct": -0.00422087809280957,
+          "balanceEnd": 9399.096634560807
+        },
+        {
+          "month": "2025-04",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -21.645265793656254,
+          "returnPct": -0.0023029091661921908,
+          "balanceEnd": 9377.45136876715
+        },
+        {
+          "month": "2025-06",
+          "trades": 1,
+          "wins": 1,
+          "losses": 0,
+          "bes": 0,
+          "pnl": 363.3399442269144,
+          "returnPct": 0.03874612940538049,
+          "balanceEnd": 9740.791312994064
+        },
+        {
+          "month": "2026-02",
+          "trades": 2,
+          "wins": 0,
+          "losses": 2,
+          "bes": 0,
+          "pnl": -136.60563725023678,
+          "returnPct": -0.014024080062982868,
+          "balanceEnd": 9604.185675743827
+        },
+        {
+          "month": "2026-06",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -23.42684290776407,
+          "returnPct": -0.0024392326115612816,
+          "balanceEnd": 9580.758832836063
+        },
+        {
+          "month": "2026-10",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -22.12739162410541,
+          "returnPct": -0.0023095656628229033,
+          "balanceEnd": 9558.631441211957
+        }
+      ],
+      "criteria": {
+        "positiveQuartersBase": 1,
+        "positiveQuartersModerado": 0,
+        "minClosedPerQuarterBase": 0,
+        "worstQuarterDdBasis": 0.03495476413130509,
+        "top5Share": 1,
+        "basePositive": false,
+        "moderadoPositive": false,
+        "quarterlyPass": false,
+        "concentrationPass": false,
+        "verdict": "descartado",
+        "reasons": [
+          "base no positiva",
+          "combinado moderado no positivo",
+          "solo 1/4 trimestres positivos",
+          "top 5 símbolos concentran 100% del P&L positivo"
+        ]
+      }
+    },
+    {
+      "id": "base1-spot",
+      "label": "Base 1.0 en spot 2017-2019",
+      "config": {
+        "slopeMinRatio": 0.029583,
+        "slopePersist": 3,
+        "slopeFreshness": null,
+        "bePolicy": "partial-half",
+        "minRr": 3.3542,
+        "includeFollow": false,
+        "ultraGridGate": true,
+        "timeframe": "5m",
+        "candles": "ha",
+        "cascade": "dynamic",
+        "microN": 41,
+        "microAtrLen": 34,
+        "microLevels": 6,
+        "microMultBase": 1.518571,
+        "slExtensionPct": 0.33
+      },
+      "signals": 85,
+      "scenarios": {
+        "base": {
+          "id": "base",
+          "label": "Base (comisiones reales, sin slippage/funding)",
+          "year": {
+            "finalEquity": 9696.769758562672,
+            "totalReturnPct": -0.0303230241437328,
+            "maxDrawdownPct": 0.14574283604959778,
+            "profitFactor": 0.8912948354741594,
+            "expectancyR": -0.04753758647412338,
+            "totalFees": 805.6326119679479,
+            "totalSlippage": 0,
+            "totalFunding": 0,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.18630522306877492,
+            "trendR2": 0.2852007378877793
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10063.68242605034,
+                "totalReturnPct": 0.006368242605033993,
+                "maxDrawdownPct": 0.0407541616989965,
+                "profitFactor": 1.0991367836855694,
+                "expectancyR": 0.05752924682495715,
+                "totalFees": 81.74311572880033,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.003211657283931786,
+                "trendR2": 0.000024028153126412647
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9245.175286091078,
+                "totalReturnPct": -0.07548247139089218,
+                "maxDrawdownPct": 0.10944918409711846,
+                "profitFactor": 0.49634684217609165,
+                "expectancyR": -0.3459484517734537,
+                "totalFees": 565.4621450953994,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.4693264264022528,
+                "trendR2": 0.24858977919848568
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10422.094592500047,
+                "totalReturnPct": 0.042209459250004695,
+                "maxDrawdownPct": 0.028710315433675592,
+                "profitFactor": 1.6147171106834195,
+                "expectancyR": 0.25829595491983076,
+                "totalFees": 166.40746515768907,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.66933851802401,
+                "trendR2": 0.3319809169252277
+              }
+            }
+          ]
+        },
+        "fees+20": {
+          "id": "fees+20",
+          "label": "Comisiones +20 %",
+          "year": {
+            "finalEquity": 9535.693883923,
+            "totalReturnPct": -0.046430611607699936,
+            "maxDrawdownPct": 0.1551161371770053,
+            "profitFactor": 0.8405964029008155,
+            "expectancyR": -0.07925100751265929,
+            "totalFees": 960.1827349720162,
+            "totalSlippage": 0,
+            "totalFunding": 0,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.24685861766842368,
+            "trendR2": 0.3950397546504366
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10047.710934009016,
+                "totalReturnPct": 0.004771093400901555,
+                "maxDrawdownPct": 0.04196881024238746,
+                "profitFactor": 1.072964543826622,
+                "expectancyR": 0.045284158122205334,
+                "totalFees": 98.02125526111686,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.026499203068243344,
+                "trendR2": 0.0016512613237268544
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9135.48393127502,
+                "totalReturnPct": -0.08645160687249809,
+                "maxDrawdownPct": 0.11810401179448526,
+                "profitFactor": 0.45813249214188856,
+                "expectancyR": -0.39900447418625035,
+                "totalFees": 675.9153296552055,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.5465152131949595,
+                "trendR2": 0.30011107631807415
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10388.518334231341,
+                "totalReturnPct": 0.03885183342313412,
+                "maxDrawdownPct": 0.029253351991440354,
+                "profitFactor": 1.5437758507041217,
+                "expectancyR": 0.23931482269709145,
+                "totalFees": 199.38979801899382,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.6304176727732237,
+                "trendR2": 0.3068399298606234
+              }
+            }
+          ]
+        },
+        "fees+50": {
+          "id": "fees+50",
+          "label": "Comisiones +50 %",
+          "year": {
+            "finalEquity": 9298.23562055235,
+            "totalReturnPct": -0.07017643794476498,
+            "maxDrawdownPct": 0.16905660462271735,
+            "profitFactor": 0.773219865957442,
+            "expectancyR": -0.12682113907046316,
+            "totalFees": 1188.024835746842,
+            "totalSlippage": 0,
+            "totalFunding": 0,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.3363847278043557,
+            "trendR2": 0.5202212219147078
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10023.796973290879,
+                "totalReturnPct": 0.002379697329087867,
+                "maxDrawdownPct": 0.043788197364848604,
+                "profitFactor": 1.035457745088265,
+                "expectancyR": 0.026916525068077832,
+                "totalFees": 122.3945555488191,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.06136911720303678,
+                "trendR2": 0.008936219170083368
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 8972.582667873501,
+                "totalReturnPct": -0.10274173321264989,
+                "maxDrawdownPct": 0.13100487456089777,
+                "profitFactor": 0.40925564679346754,
+                "expectancyR": -0.4785885078054452,
+                "totalFees": 839.9723988867132,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.6604711912712123,
+                "trendR2": 0.3669072566228924
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10338.340150175729,
+                "totalReturnPct": 0.03383401501757289,
+                "maxDrawdownPct": 0.030067515802565548,
+                "profitFactor": 1.447498542504452,
+                "expectancyR": 0.2108431243629825,
+                "totalFees": 248.67759076007266,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.572269777124336,
+                "trendR2": 0.26845589955813887
+              }
+            }
+          ]
+        },
+        "slip-0.01": {
+          "id": "slip-0.01",
+          "label": "Slippage salida 0,01 %",
+          "year": {
+            "finalEquity": 9581.451490003652,
+            "totalReturnPct": -0.0418548509996348,
+            "maxDrawdownPct": 0.15244569104090647,
+            "profitFactor": 0.8545567361261095,
+            "expectancyR": -0.07019639355694189,
+            "totalFees": 801.74316857064,
+            "totalSlippage": 114.5331369660387,
+            "totalFunding": 0,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.22964417437001458,
+            "trendR2": 0.36579753490620354
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10052.277340725728,
+                "totalReturnPct": 0.0052277340725728205,
+                "maxDrawdownPct": 0.041620158967237524,
+                "profitFactor": 1.0803536105788345,
+                "expectancyR": 0.04878492490326465,
+                "totalFees": 81.6989214113875,
+                "totalSlippage": 11.670591688702066,
+                "totalFunding": 0,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.01983473728178042,
+                "trendR2": 0.0009229472180335877
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9166.682941317988,
+                "totalReturnPct": -0.08333170586820124,
+                "maxDrawdownPct": 0.11563842156179126,
+                "profitFactor": 0.4685145285419394,
+                "expectancyR": -0.3838694171217266,
+                "totalFees": 563.913946216795,
+                "totalSlippage": 80.5818671141811,
+                "totalFunding": 0,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.5245993685688495,
+                "trendR2": 0.2859493344577917
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10398.115394914043,
+                "totalReturnPct": 0.03981153949140426,
+                "maxDrawdownPct": 0.029105048912490113,
+                "profitFactor": 1.5634665728442223,
+                "expectancyR": 0.2447476875279157,
+                "totalFees": 166.23862521649198,
+                "totalSlippage": 23.722579695989502,
+                "totalFunding": 0,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.6415469932724569,
+                "trendR2": 0.3140687889295863
+              }
+            }
+          ]
+        },
+        "slip-0.02": {
+          "id": "slip-0.02",
+          "label": "Slippage salida 0,02 %",
+          "year": {
+            "finalEquity": 9467.270498294365,
+            "totalReturnPct": -0.05327295017056349,
+            "maxDrawdownPct": 0.15911595992319613,
+            "profitFactor": 0.8203349575058563,
+            "expectancyR": -0.09285520063976034,
+            "totalFees": 797.8766516386797,
+            "totalSlippage": 227.9532975928511,
+            "totalFunding": 0,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.27262651851014313,
+            "trendR2": 0.4356103528354356
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10040.88401190607,
+                "totalReturnPct": 0.004088401190606964,
+                "maxDrawdownPct": 0.042485456502272076,
+                "profitFactor": 1.0620581235690547,
+                "expectancyR": 0.04004060298156568,
+                "totalFees": 81.65475500732755,
+                "totalSlippage": 23.3292257065061,
+                "totalFunding": 0,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.03644114383267065,
+                "trendR2": 0.0031330689090236226
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9088.637468010254,
+                "totalReturnPct": -0.09113625319897456,
+                "maxDrawdownPct": 0.121805464170688,
+                "profitFactor": 0.4431823837828622,
+                "expectancyR": -0.4217903824699953,
+                "totalFees": 562.3706223402861,
+                "totalSlippage": 160.71557788928266,
+                "totalFunding": 0,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.5793733114489087,
+                "trendR2": 0.32059240635780734
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10374.186595981033,
+                "totalReturnPct": 0.037418659598103296,
+                "maxDrawdownPct": 0.02949967077537471,
+                "profitFactor": 1.5151244438365683,
+                "expectancyR": 0.23119942013600017,
+                "totalFees": 166.06999155606312,
+                "totalSlippage": 47.39468948924033,
+                "totalFunding": 0,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.6138185674868362,
+                "trendR2": 0.29594367989023135
+              }
+            }
+          ]
+        },
+        "slip-0.05": {
+          "id": "slip-0.05",
+          "label": "Slippage salida 0,05 %",
+          "year": {
+            "finalEquity": 9131.451137886776,
+            "totalReturnPct": -0.08685488621132245,
+            "maxDrawdownPct": 0.17893252487867817,
+            "profitFactor": 0.7304335885594323,
+            "expectancyR": -0.1608316218882095,
+            "totalFees": 786.4132602052576,
+            "totalSlippage": 561.634041218506,
+            "totalFunding": 0,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.39946059420556523,
+            "trendR2": 0.5846678646189305
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10006.774455136198,
+                "totalReturnPct": 0.0006774455136197503,
+                "maxDrawdownPct": 0.04507715570820686,
+                "profitFactor": 1.0099133145270072,
+                "expectancyR": 0.013807637216481426,
+                "totalFees": 81.52242309511777,
+                "totalSlippage": 58.23349243609087,
+                "totalFunding": 0,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.08616046621769731,
+                "trendR2": 0.01766504898017953
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 8857.16154349006,
+                "totalReturnPct": -0.11428384565099405,
+                "maxDrawdownPct": 0.140174015074216,
+                "profitFactor": 0.37923947533578034,
+                "expectancyR": -0.535553278514791,
+                "totalFees": 557.7697516403938,
+                "totalSlippage": 398.44855662519063,
+                "totalFunding": 0,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.7407194968522993,
+                "trendR2": 0.40675643105756043
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10302.701627779983,
+                "totalReturnPct": 0.030270162777998304,
+                "maxDrawdownPct": 0.031206365896066485,
+                "profitFactor": 1.3852651997100298,
+                "expectancyR": 0.19055461796024972,
+                "totalFees": 165.56532574546205,
+                "totalSlippage": 118.109166317756,
+                "totalFunding": 0,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.5310107435894285,
+                "trendR2": 0.240803479649166
+              }
+            }
+          ]
+        },
+        "funding-0.01": {
+          "id": "funding-0.01",
+          "label": "Funding 0,01 % por 8 h",
+          "year": {
+            "finalEquity": 9507.46212224658,
+            "totalReturnPct": -0.04925378777534206,
+            "maxDrawdownPct": 0.16052022053331383,
+            "profitFactor": 0.83192478802973,
+            "expectancyR": -0.08419557416556261,
+            "totalFees": 798.229962621169,
+            "totalSlippage": 0,
+            "totalFunding": 189.83566026529138,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.26673657301778675,
+            "trendR2": 0.4040869751183139
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10058.84939895193,
+                "totalReturnPct": 0.00588493989519302,
+                "maxDrawdownPct": 0.04104020142865481,
+                "profitFactor": 1.091301034613758,
+                "expectancyR": 0.053798218051362125,
+                "totalFees": 81.72460669582196,
+                "totalSlippage": 0,
+                "totalFunding": 4.9634526985139455,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.009528401503561053,
+                "trendR2": 0.00021283641112043912
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 9080.67810920946,
+                "totalReturnPct": -0.09193218907905393,
+                "maxDrawdownPct": 0.12459335551152362,
+                "profitFactor": 0.4414138041899434,
+                "expectancyR": -0.42441129971997726,
+                "totalFees": 561.3179238007816,
+                "totalSlippage": 0,
+                "totalFunding": 171.7073458935515,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.531758723089053,
+                "trendR2": 0.2663701517013476
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10408.736557331029,
+                "totalReturnPct": 0.0408736557331029,
+                "maxDrawdownPct": 0.02871031543367559,
+                "profitFactor": 1.5922253558600756,
+                "expectancyR": 0.25055893544485514,
+                "totalFees": 166.2821967279603,
+                "totalSlippage": 0,
+                "totalFunding": 13.306566789003622,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.6521387663956407,
+                "trendR2": 0.324150690456432
+              }
+            }
+          ]
+        },
+        "moderado": {
+          "id": "moderado",
+          "label": "Combinado moderado (+20 % fees, slip 0,02 %, funding 0,01 %/8 h)",
+          "year": {
+            "finalEquity": 9125.01323292419,
+            "totalReturnPct": -0.08749867670758103,
+            "maxDrawdownPct": 0.1830152027041296,
+            "profitFactor": 0.7285519323948786,
+            "expectancyR": -0.1612288873639935,
+            "totalFees": 942.2004948541966,
+            "totalSlippage": 224.32220913816016,
+            "totalFunding": 188.50312049453865,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.4109717873499662,
+            "trendR2": 0.5746092452269755
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 10020.130201089598,
+                "totalReturnPct": 0.0020130201089597903,
+                "maxDrawdownPct": 0.043983361561744844,
+                "profitFactor": 1.0299345324673816,
+                "expectancyR": 0.024065159662656703,
+                "totalFees": 97.89315209021284,
+                "totalSlippage": 23.307221694521875,
+                "totalFunding": 4.955213434194328,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.06597512691894648,
+                "trendR2": 0.010372862830558627
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 8817.905580477078,
+                "totalReturnPct": -0.11820944195229222,
+                "maxDrawdownPct": 0.14542826510792312,
+                "profitFactor": 0.370483648137747,
+                "expectancyR": -0.5533136002851581,
+                "totalFees": 667.2795613414615,
+                "totalSlippage": 158.91297784730025,
+                "totalFunding": 171.47870149805914,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -0.7150298318753937,
+                "trendR2": 0.3634817127170463
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10327.487879324775,
+                "totalReturnPct": 0.032748787932477534,
+                "maxDrawdownPct": 0.030042385230581323,
+                "profitFactor": 1.432284067581279,
+                "expectancyR": 0.20447941104301648,
+                "totalFees": 198.83586485954032,
+                "totalSlippage": 47.288071901415215,
+                "totalFunding": 13.268981069698462,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.5580061765169458,
+                "trendR2": 0.2617599500899098
+              }
+            }
+          ]
+        },
+        "duro": {
+          "id": "duro",
+          "label": "Combinado duro (+50 % fees, slip 0,05 %, funding 0,02 %/8 h)",
+          "year": {
+            "finalEquity": 8398.889616060507,
+            "totalReturnPct": -0.16011103839394927,
+            "maxDrawdownPct": 0.23059724480269822,
+            "profitFactor": 0.5760007728019371,
+            "expectancyR": -0.31344538733154054,
+            "totalFees": 1138.4173544055484,
+            "totalSlippage": 542.0164364314837,
+            "totalFunding": 372.13970856028607,
+            "closedTrades": 52,
+            "wins": 9,
+            "losses": 43,
+            "bes": 0,
+            "trendSlopePerDay": -0.6959045770093136,
+            "trendR2": 0.7154733760757085
+          },
+          "quarters": [
+            {
+              "index": 1,
+              "label": "T1 2017-09-01 → 2019-12-24",
+              "startMs": 1504224000000,
+              "endMs": 1577188800000,
+              "metrics": {
+                "finalEquity": 10000,
+                "totalReturnPct": 0,
+                "maxDrawdownPct": 0,
+                "profitFactor": null,
+                "expectancyR": null,
+                "totalFees": 0,
+                "totalSlippage": 0,
+                "totalFunding": 0,
+                "closedTrades": 0,
+                "wins": 0,
+                "losses": 0,
+                "bes": 0,
+                "trendSlopePerDay": 0,
+                "trendR2": 0
+              }
+            },
+            {
+              "index": 2,
+              "label": "T2 2019-12-24 → 2022-04-17",
+              "startMs": 1577188800000,
+              "endMs": 1650153600000,
+              "metrics": {
+                "finalEquity": 9957.519886906099,
+                "totalReturnPct": -0.004248011309390131,
+                "maxDrawdownPct": 0.04866682289087865,
+                "profitFactor": 0.9406916844137884,
+                "expectancyR": -0.024262928603601717,
+                "totalFees": 122.0090202031277,
+                "totalSlippage": 58.10290794912417,
+                "totalFunding": 9.883881076413065,
+                "closedTrades": 13,
+                "wins": 3,
+                "losses": 10,
+                "bes": 0,
+                "trendSlopePerDay": -0.1565383290546559,
+                "trendR2": 0.058120432547569524
+              }
+            },
+            {
+              "index": 3,
+              "label": "T3 2022-04-17 → 2024-08-08",
+              "startMs": 1650153600000,
+              "endMs": 1723118400000,
+              "metrics": {
+                "finalEquity": 8274.536690540042,
+                "totalReturnPct": -0.17254633094599575,
+                "maxDrawdownPct": 0.19105850761919554,
+                "profitFactor": 0.2690193545864194,
+                "expectancyR": -0.8251462020388467,
+                "totalFees": 816.3234706237831,
+                "totalSlippage": 388.75975414885596,
+                "totalFunding": 341.9447308554377,
+                "closedTrades": 22,
+                "wins": 3,
+                "losses": 19,
+                "bes": 0,
+                "trendSlopePerDay": -1.0349931478589092,
+                "trendR2": 0.4404049718686441
+              }
+            },
+            {
+              "index": 4,
+              "label": "T4 2024-08-08 → 2026-12-01",
+              "startMs": 1723118400000,
+              "endMs": 1796083200000,
+              "metrics": {
+                "finalEquity": 10193.586322929934,
+                "totalReturnPct": 0.019358632292993387,
+                "maxDrawdownPct": 0.03465106681888882,
+                "profitFactor": 1.2248102892605208,
+                "expectancyR": 0.1276161397330204,
+                "totalFees": 247.0482702160922,
+                "totalSlippage": 117.49082501558891,
+                "totalFunding": 26.414202160108182,
+                "closedTrades": 17,
+                "wins": 3,
+                "losses": 14,
+                "bes": 0,
+                "trendSlopePerDay": 0.4013094763271291,
+                "trendR2": 0.1589422532271942
+              }
+            }
+          ]
+        }
+      },
+      "concentration": {
+        "symbolsWithTrades": 36,
+        "symbolsProfitable": 9,
+        "symbolsWithWins": 9,
+        "top5PositivePnlShare": 0.8025291961367614,
+        "topPositiveSymbols": [
+          {
+            "symbol": "WINUSDT",
+            "pnl": 406.39599233053997,
+            "trades": 1,
+            "wins": 1
+          },
+          {
+            "symbol": "XLMUSDT",
+            "pnl": 364.1505319177991,
+            "trades": 2,
+            "wins": 1
+          },
+          {
+            "symbol": "ARPAUSDT",
+            "pnl": 333.8078031961353,
+            "trades": 3,
+            "wins": 1
+          },
+          {
+            "symbol": "TRXUSDT",
+            "pnl": 314.0924265549582,
+            "trades": 1,
+            "wins": 1
+          },
+          {
+            "symbol": "IOTAUSDT",
+            "pnl": 258.6522806309815,
+            "trades": 3,
+            "wins": 1
+          }
+        ]
+      },
+      "bySide": {
+        "BUY": {
+          "trades": 23,
+          "wins": 6,
+          "losses": 17,
+          "bes": 0,
+          "pnl": 99.57312498955983,
+          "expectancyR": 0.06286557650227372
+        },
+        "SELL": {
+          "trades": 29,
+          "wins": 3,
+          "losses": 26,
+          "bes": 0,
+          "pnl": -402.80336642688957,
+          "expectancyR": -0.13509871573126586
+        }
+      },
+      "monthly": [
+        {
+          "month": "2020-07",
+          "trades": 1,
+          "wins": 1,
+          "losses": 0,
+          "bes": 0,
+          "pnl": 367.34589626306786,
+          "returnPct": 0.03673458962630678,
+          "balanceEnd": 10367.345896263068
+        },
+        {
+          "month": "2020-08",
+          "trades": 1,
+          "wins": 1,
+          "losses": 0,
+          "bes": 0,
+          "pnl": 123.89839610199093,
+          "returnPct": 0.01195083074701408,
+          "balanceEnd": 10491.24429236506
+        },
+        {
+          "month": "2020-09",
+          "trades": 2,
+          "wins": 0,
+          "losses": 2,
+          "bes": 0,
+          "pnl": -221.79775040939572,
+          "returnPct": -0.02114122445616939,
+          "balanceEnd": 10269.446541955664
+        },
+        {
+          "month": "2020-10",
+          "trades": 2,
+          "wins": 1,
+          "losses": 1,
+          "bes": 0,
+          "pnl": 196.65572136789402,
+          "returnPct": 0.019149592976063525,
+          "balanceEnd": 10466.102263323557
+        },
+        {
+          "month": "2020-12",
+          "trades": 2,
+          "wins": 0,
+          "losses": 2,
+          "bes": 0,
+          "pnl": -132.42908411401953,
+          "returnPct": -0.012653142572291864,
+          "balanceEnd": 10333.673179209538
+        },
+        {
+          "month": "2021-01",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -16.508310059991175,
+          "returnPct": -0.001597525852975927,
+          "balanceEnd": 10317.164869149547
+        },
+        {
+          "month": "2021-02",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -15.47202075980442,
+          "returnPct": -0.0014996388015538027,
+          "balanceEnd": 10301.692848389743
+        },
+        {
+          "month": "2021-07",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -108.95045738973289,
+          "returnPct": -0.010575976103457884,
+          "balanceEnd": 10192.74239100001
+        },
+        {
+          "month": "2021-08",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -109.6717407840931,
+          "returnPct": -0.010759787364088695,
+          "balanceEnd": 10083.070650215917
+        },
+        {
+          "month": "2022-02",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -19.388224165576972,
+          "returnPct": -0.0019228491833647714,
+          "balanceEnd": 10063.68242605034
+        },
+        {
+          "month": "2022-06",
+          "trades": 3,
+          "wins": 0,
+          "losses": 3,
+          "bes": 0,
+          "pnl": -460.18424341019426,
+          "returnPct": -0.04572722229578555,
+          "balanceEnd": 9603.498182640145
+        },
+        {
+          "month": "2022-12",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -29.428650673565805,
+          "returnPct": -0.0030643678078434776,
+          "balanceEnd": 9574.06953196658
+        },
+        {
+          "month": "2023-01",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -104.47690344858927,
+          "returnPct": -0.010912486388338251,
+          "balanceEnd": 9469.59262851799
+        },
+        {
+          "month": "2023-03",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -105.19593902999824,
+          "returnPct": -0.011108813563235783,
+          "balanceEnd": 9364.396689487992
+        },
+        {
+          "month": "2023-05",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -115.29715623061173,
+          "returnPct": -0.012312288773503008,
+          "balanceEnd": 9249.09953325738
+        },
+        {
+          "month": "2023-08",
+          "trades": 2,
+          "wins": 0,
+          "losses": 2,
+          "bes": 0,
+          "pnl": -54.06089544070335,
+          "returnPct": -0.005844990125396995,
+          "balanceEnd": 9195.038637816677
+        },
+        {
+          "month": "2023-09",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -116.89375211058366,
+          "returnPct": -0.01271269830556575,
+          "balanceEnd": 9078.144885706093
+        },
+        {
+          "month": "2023-10",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -93.82940943969969,
+          "returnPct": -0.010335747073990622,
+          "balanceEnd": 8984.315476266394
+        },
+        {
+          "month": "2023-11",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -22.09488075977623,
+          "returnPct": -0.0024592725865586126,
+          "balanceEnd": 8962.220595506618
+        },
+        {
+          "month": "2023-12",
+          "trades": 3,
+          "wins": 2,
+          "losses": 1,
+          "bes": 0,
+          "pnl": 506.4386680013431,
+          "returnPct": 0.05650816810459406,
+          "balanceEnd": 9468.659263507961
+        },
+        {
+          "month": "2024-03",
+          "trades": 2,
+          "wins": 1,
+          "losses": 1,
+          "bes": 0,
+          "pnl": 124.39087362793163,
+          "returnPct": 0.01313711584356317,
+          "balanceEnd": 9593.050137135893
+        },
+        {
+          "month": "2024-04",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -103.02960538614944,
+          "returnPct": -0.010740025738769882,
+          "balanceEnd": 9490.020531749744
+        },
+        {
+          "month": "2024-06",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -99.84036695252962,
+          "returnPct": -0.010520563851100681,
+          "balanceEnd": 9390.180164797213
+        },
+        {
+          "month": "2024-07",
+          "trades": 3,
+          "wins": 0,
+          "losses": 3,
+          "bes": 0,
+          "pnl": -86.12935955824702,
+          "returnPct": -0.009172279769576394,
+          "balanceEnd": 9304.050805238967
+        },
+        {
+          "month": "2024-09",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -97.4211822738952,
+          "returnPct": -0.010470835156987626,
+          "balanceEnd": 9206.629622965072
+        },
+        {
+          "month": "2024-10",
+          "trades": 2,
+          "wins": 0,
+          "losses": 2,
+          "bes": 0,
+          "pnl": -39.12846295530273,
+          "returnPct": -0.004250031179455775,
+          "balanceEnd": 9167.50116000977
+        },
+        {
+          "month": "2024-11",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -25.651742531690566,
+          "returnPct": -0.0027981171841665988,
+          "balanceEnd": 9141.849417478079
+        },
+        {
+          "month": "2025-01",
+          "trades": 1,
+          "wins": 1,
+          "losses": 0,
+          "bes": 0,
+          "pnl": 155.852065712785,
+          "returnPct": 0.017048198739175822,
+          "balanceEnd": 9297.701483190864
+        },
+        {
+          "month": "2025-02",
+          "trades": 2,
+          "wins": 1,
+          "losses": 1,
+          "bes": 0,
+          "pnl": 453.6181066652882,
+          "returnPct": 0.04878819861934433,
+          "balanceEnd": 9751.319589856152
+        },
+        {
+          "month": "2025-04",
+          "trades": 2,
+          "wins": 0,
+          "losses": 2,
+          "bes": 0,
+          "pnl": -126.2952040118105,
+          "returnPct": -0.01295160135487607,
+          "balanceEnd": 9625.024385844341
+        },
+        {
+          "month": "2025-05",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -104.96576577170927,
+          "returnPct": -0.01090550647602347,
+          "balanceEnd": 9520.058620072632
+        },
+        {
+          "month": "2025-06",
+          "trades": 1,
+          "wins": 1,
+          "losses": 0,
+          "bes": 0,
+          "pnl": 406.39599233053997,
+          "returnPct": 0.042688391799780685,
+          "balanceEnd": 9926.454612403171
+        },
+        {
+          "month": "2026-02",
+          "trades": 3,
+          "wins": 0,
+          "losses": 3,
+          "bes": 0,
+          "pnl": -156.11094207194284,
+          "returnPct": -0.015726757252975416,
+          "balanceEnd": 9770.343670331229
+        },
+        {
+          "month": "2026-05",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -30.086513845361267,
+          "returnPct": -0.0030793710907756934,
+          "balanceEnd": 9740.257156485868
+        },
+        {
+          "month": "2026-06",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -22.22999228068548,
+          "returnPct": -0.0022822798128982573,
+          "balanceEnd": 9718.027164205183
+        },
+        {
+          "month": "2026-10",
+          "trades": 1,
+          "wins": 0,
+          "losses": 1,
+          "bes": 0,
+          "pnl": -21.25740564251062,
+          "returnPct": -0.0021874198624190835,
+          "balanceEnd": 9696.769758562672
+        }
+      ],
+      "criteria": {
+        "positiveQuartersBase": 2,
+        "positiveQuartersModerado": 2,
+        "minClosedPerQuarterBase": 0,
+        "worstQuarterDdBasis": 0.10944918409711846,
+        "top5Share": 0.8025291961367614,
+        "basePositive": false,
+        "moderadoPositive": false,
+        "quarterlyPass": false,
+        "concentrationPass": false,
+        "verdict": "descartado",
+        "reasons": [
+          "base no positiva",
+          "combinado moderado no positivo",
+          "solo 2/4 trimestres positivos",
+          "top 5 símbolos concentran 80% del P&L positivo"
+        ]
+      }
+    }
+  ]
+}
