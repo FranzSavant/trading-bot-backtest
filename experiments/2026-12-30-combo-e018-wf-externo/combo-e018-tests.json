@@ -1,0 +1,2016 @@
+{
+  "generatedAt": "2026-12-30T10:20:59.052Z",
+  "protocol": "Replica exacta de combo_analysis.mjs: simulateAccount riesgo 1%, comisiones base (maker 0.0002, taker 0.0005), 2000 remuestreos sign-flip y Reality Check, 5000 bootstrap por lado, ventanas anuales moviles (2020-03-01 a 2026-12-27) y folds expansivos con MIN_OPS=10. Candidato: combo ultra-grid-off + entry-shift 0.18.",
+  "candidate": {
+    "id": "combo-e018",
+    "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e018",
+    "ops": 183,
+    "wins": 55,
+    "losses": 128,
+    "tp": 55,
+    "sl": 128,
+    "be": 0,
+    "mean": 0.655025452339201,
+    "sum": 119.86965777807377,
+    "ret": 2.0234067989169953,
+    "dd": 0.10225687577956824,
+    "finalEquity": 30234.06798916995,
+    "fees": 2250.9887495620933
+  },
+  "combo20": {
+    "id": "combo",
+    "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T000000Z-combo-ugoff-ref020\\sample-combo",
+    "ops": 185,
+    "wins": 56,
+    "losses": 129,
+    "tp": 56,
+    "sl": 129,
+    "be": 0,
+    "mean": 0.6360677886824212,
+    "sum": 117.67254090624792,
+    "ret": 1.9650646739541495,
+    "dd": 0.10411337406763252,
+    "finalEquity": 29650.646739541495,
+    "fees": 2233.0196189562557
+  },
+  "control": {
+    "id": "ctrl",
+    "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ctrl",
+    "ops": 103,
+    "wins": 30,
+    "losses": 73,
+    "tp": 30,
+    "sl": 73,
+    "be": 0,
+    "mean": 0.719668160200784,
+    "sum": 74.12582050068075,
+    "ret": 0.9760661504676503,
+    "dd": 0.11181671662416716,
+    "finalEquity": 19760.661504676504,
+    "fees": 1110.6869317650928
+  },
+  "ref020": {
+    "id": "ref020",
+    "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-020",
+    "ops": 118,
+    "wins": 38,
+    "losses": 80,
+    "tp": 38,
+    "sl": 80,
+    "be": 0,
+    "mean": 0.7142742209061598,
+    "sum": 84.28435806692686,
+    "ret": 1.173120826848396,
+    "dd": 0.09856371246755406,
+    "finalEquity": 21731.20826848396,
+    "fees": 1196.778484629102
+  },
+  "ultragridoff": {
+    "id": "ultragridoff",
+    "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ultragridoff",
+    "ops": 161,
+    "wins": 45,
+    "losses": 116,
+    "tp": 45,
+    "sl": 116,
+    "be": 0,
+    "mean": 0.6743545194278425,
+    "sum": 108.57107762788264,
+    "ret": 1.713662329382417,
+    "dd": 0.10644057656723188,
+    "finalEquity": 27136.62329382417,
+    "fees": 2065.607450273632
+  },
+  "familyCombo6": [
+    {
+      "id": "combo-e018",
+      "label": "Combo ultra-grid-off + ref-018 (ultra 3x sin rejilla + entry-shift 0.18)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e018",
+      "ops": 183,
+      "wins": 55,
+      "losses": 128,
+      "tp": 55,
+      "sl": 128,
+      "be": 0,
+      "mean": 0.655025452339201,
+      "sum": 119.86965777807377,
+      "ret": 2.0234067989169953,
+      "dd": 0.10225687577956824,
+      "finalEquity": 30234.06798916995,
+      "fees": 2250.9887495620933
+    },
+    {
+      "id": "combo-e015",
+      "label": "Combo + entry-shift 0.15",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e015",
+      "ops": 178,
+      "wins": 53,
+      "losses": 125,
+      "tp": 53,
+      "sl": 125,
+      "be": 0,
+      "mean": 0.6644314904646335,
+      "sum": 118.26880530270475,
+      "ret": 1.9688490238177518,
+      "dd": 0.09212293900655973,
+      "finalEquity": 29688.490238177517,
+      "fees": 2197.7351712001496
+    },
+    {
+      "id": "combo-e022",
+      "label": "Combo + entry-shift 0.22",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e022",
+      "ops": 185,
+      "wins": 56,
+      "losses": 129,
+      "tp": 56,
+      "sl": 129,
+      "be": 0,
+      "mean": 0.62396361260918,
+      "sum": 115.4332683326983,
+      "ret": 1.9071307939773687,
+      "dd": 0.105951334408079,
+      "finalEquity": 29071.307939773687,
+      "fees": 2189.5020095131213
+    },
+    {
+      "id": "combo-e025",
+      "label": "Combo + entry-shift 0.25",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e025",
+      "ops": 187,
+      "wins": 56,
+      "losses": 131,
+      "tp": 56,
+      "sl": 131,
+      "be": 0,
+      "mean": 0.5915539326586137,
+      "sum": 110.62058540716076,
+      "ret": 1.7813854751932403,
+      "dd": 0.09901812407845112,
+      "finalEquity": 27813.854751932402,
+      "fees": 2137.934172971743
+    },
+    {
+      "id": "combo",
+      "label": "Combo ultra-grid-off + ref-020 (ultra 3x sin rejilla + entry-shift 0.20)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T000000Z-combo-ugoff-ref020\\sample-combo",
+      "ops": 185,
+      "wins": 56,
+      "losses": 129,
+      "tp": 56,
+      "sl": 129,
+      "be": 0,
+      "mean": 0.6360677886824212,
+      "sum": 117.67254090624792,
+      "ret": 1.9650646739541495,
+      "dd": 0.10411337406763252,
+      "finalEquity": 29650.646739541495,
+      "fees": 2233.0196189562557
+    },
+    {
+      "id": "ultragridoff",
+      "label": "Ultra 3x solo pendiente (sin rejilla, entry-shift 0)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ultragridoff",
+      "ops": 161,
+      "wins": 45,
+      "losses": 116,
+      "tp": 45,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.6743545194278425,
+      "sum": 108.57107762788264,
+      "ret": 1.713662329382417,
+      "dd": 0.10644057656723188,
+      "finalEquity": 27136.62329382417,
+      "fees": 2065.607450273632
+    }
+  ],
+  "familyCandidates4": [
+    {
+      "id": "ctrl",
+      "label": "Base 2.0 control",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ctrl",
+      "ops": 103,
+      "wins": 30,
+      "losses": 73,
+      "tp": 30,
+      "sl": 73,
+      "be": 0,
+      "mean": 0.719668160200784,
+      "sum": 74.12582050068075,
+      "ret": 0.9760661504676503,
+      "dd": 0.11181671662416716,
+      "finalEquity": 19760.661504676504,
+      "fees": 1110.6869317650928
+    },
+    {
+      "id": "ref020",
+      "label": "ref-020 (ultra-grid ON + shift 0.20)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-020",
+      "ops": 118,
+      "wins": 38,
+      "losses": 80,
+      "tp": 38,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.7142742209061598,
+      "sum": 84.28435806692686,
+      "ret": 1.173120826848396,
+      "dd": 0.09856371246755406,
+      "finalEquity": 21731.20826848396,
+      "fees": 1196.778484629102
+    },
+    {
+      "id": "ultragridoff",
+      "label": "Ultra 3x solo pendiente (sin rejilla, entry-shift 0)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ultragridoff",
+      "ops": 161,
+      "wins": 45,
+      "losses": 116,
+      "tp": 45,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.6743545194278425,
+      "sum": 108.57107762788264,
+      "ret": 1.713662329382417,
+      "dd": 0.10644057656723188,
+      "finalEquity": 27136.62329382417,
+      "fees": 2065.607450273632
+    },
+    {
+      "id": "combo-e018",
+      "label": "Combo ultra-grid-off + ref-018 (ultra 3x sin rejilla + entry-shift 0.18)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e018",
+      "ops": 183,
+      "wins": 55,
+      "losses": 128,
+      "tp": 55,
+      "sl": 128,
+      "be": 0,
+      "mean": 0.655025452339201,
+      "sum": 119.86965777807377,
+      "ret": 2.0234067989169953,
+      "dd": 0.10225687577956824,
+      "finalEquity": 30234.06798916995,
+      "fees": 2250.9887495620933
+    }
+  ],
+  "familyBroad32": [
+    {
+      "id": "ctrl",
+      "label": "Base 2.0 control",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ctrl",
+      "ops": 103,
+      "wins": 30,
+      "losses": 73,
+      "tp": 30,
+      "sl": 73,
+      "be": 0,
+      "mean": 0.719668160200784,
+      "sum": 74.12582050068075,
+      "ret": 0.9760661504676503,
+      "dd": 0.11181671662416716,
+      "finalEquity": 19760.661504676504,
+      "fees": 1110.6869317650928
+    },
+    {
+      "id": "supergridoff",
+      "label": "Sin rejilla de super",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-supergridoff",
+      "ops": 113,
+      "wins": 31,
+      "losses": 82,
+      "tp": 31,
+      "sl": 82,
+      "be": 0,
+      "mean": 0.6249826113681364,
+      "sum": 70.62303508459941,
+      "ret": 0.9075158471940616,
+      "dd": 0.1065912032559502,
+      "finalEquity": 19075.158471940616,
+      "fees": 1175.806849388172
+    },
+    {
+      "id": "supergateoff",
+      "label": "Sin compuerta de super",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-supergateoff",
+      "ops": 203,
+      "wins": 47,
+      "losses": 156,
+      "tp": 47,
+      "sl": 156,
+      "be": 0,
+      "mean": 0.28290104167842417,
+      "sum": 57.42891146072011,
+      "ret": 0.49962594925452414,
+      "dd": 0.34397086413508515,
+      "finalEquity": 14996.259492545241,
+      "fees": 4980.576573315731
+    },
+    {
+      "id": "macrostructoff",
+      "label": "Sin logica estructural macro",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-macrostructoff",
+      "ops": 104,
+      "wins": 30,
+      "losses": 74,
+      "tp": 30,
+      "sl": 74,
+      "be": 0,
+      "mean": 0.7022728778452786,
+      "sum": 73.03637929590897,
+      "ret": 0.954538071590909,
+      "dd": 0.11181671662416709,
+      "finalEquity": 19545.38071590909,
+      "fees": 1109.170449341638
+    },
+    {
+      "id": "ultragridoff",
+      "label": "Ultra 3x solo pendiente (sin rejilla, entry-shift 0)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ultragridoff",
+      "ops": 161,
+      "wins": 45,
+      "losses": 116,
+      "tp": 45,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.6743545194278425,
+      "sum": 108.57107762788264,
+      "ret": 1.713662329382417,
+      "dd": 0.10644057656723188,
+      "finalEquity": 27136.62329382417,
+      "fees": 2065.607450273632
+    },
+    {
+      "id": "ultraoff",
+      "label": "Sin ultra",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T230000Z-grifo-super-ultra\\sample-ultraoff",
+      "ops": 155,
+      "wins": 30,
+      "losses": 125,
+      "tp": 30,
+      "sl": 125,
+      "be": 0,
+      "mean": 0.2894554266810091,
+      "sum": 44.865591135556414,
+      "ret": 0.5068255943507258,
+      "dd": 0.1088439518645142,
+      "finalEquity": 15068.255943507258,
+      "fees": 1321.7025228616635
+    },
+    {
+      "id": "ref-015",
+      "label": "entry-shift 0.15 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T120000Z-grifo6-refine\\sample-ref-015",
+      "ops": 115,
+      "wins": 35,
+      "losses": 80,
+      "tp": 35,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.713575782735067,
+      "sum": 82.0612150145327,
+      "ret": 1.117733669517739,
+      "dd": 0.10726286289453599,
+      "finalEquity": 21177.33669517739,
+      "fees": 1171.651661478268
+    },
+    {
+      "id": "ref-025",
+      "label": "entry-shift 0.25 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T120000Z-grifo6-refine\\sample-ref-025",
+      "ops": 119,
+      "wins": 38,
+      "losses": 81,
+      "tp": 38,
+      "sl": 81,
+      "be": 0,
+      "mean": 0.6777684890084787,
+      "sum": 80.65445019200897,
+      "ret": 1.1059216739684623,
+      "dd": 0.09112744914879777,
+      "finalEquity": 21059.216739684623,
+      "fees": 1159.4591248890163
+    },
+    {
+      "id": "ref-030",
+      "label": "entry-shift 0.30 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T120000Z-grifo6-refine\\sample-ref-030",
+      "ops": 121,
+      "wins": 38,
+      "losses": 83,
+      "tp": 38,
+      "sl": 83,
+      "be": 0,
+      "mean": 0.6239165080646393,
+      "sum": 75.49389747582136,
+      "ret": 1.008641753681672,
+      "dd": 0.08088888747956534,
+      "finalEquity": 20086.41753681672,
+      "fees": 1103.3176551770157
+    },
+    {
+      "id": "ref-035",
+      "label": "entry-shift 0.35 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T120000Z-grifo6-refine\\sample-ref-035",
+      "ops": 123,
+      "wins": 39,
+      "losses": 84,
+      "tp": 39,
+      "sl": 84,
+      "be": 0,
+      "mean": 0.5972083794375077,
+      "sum": 73.45663067081345,
+      "ret": 0.9754541633680849,
+      "dd": 0.06005058780152679,
+      "finalEquity": 19754.54163368085,
+      "fees": 1068.948274276155
+    },
+    {
+      "id": "ref-017",
+      "label": "entry-shift 0.17 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-017",
+      "ops": 116,
+      "wins": 36,
+      "losses": 80,
+      "tp": 36,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.7286631513176027,
+      "sum": 84.52492555284192,
+      "ret": 1.1732266313242017,
+      "dd": 0.10857443090363399,
+      "finalEquity": 21732.266313242017,
+      "fees": 1200.7279151821247
+    },
+    {
+      "id": "ref-018",
+      "label": "entry-shift 0.18 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-018",
+      "ops": 117,
+      "wins": 37,
+      "losses": 80,
+      "tp": 37,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.7320670498310808,
+      "sum": 85.65184483023646,
+      "ret": 1.1994487458375744,
+      "dd": 0.09764674788161715,
+      "finalEquity": 21994.487458375745,
+      "fees": 1197.7823770529183
+    },
+    {
+      "id": "ref-019",
+      "label": "entry-shift 0.19 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-019",
+      "ops": 118,
+      "wins": 38,
+      "losses": 80,
+      "tp": 38,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.7250886934253532,
+      "sum": 85.56046582419168,
+      "ret": 1.1988673157622793,
+      "dd": 0.09810819819706873,
+      "finalEquity": 21988.673157622794,
+      "fees": 1212.6708990602253
+    },
+    {
+      "id": "ref-020",
+      "label": "entry-shift 0.20 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-020",
+      "ops": 118,
+      "wins": 38,
+      "losses": 80,
+      "tp": 38,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.7142742209061598,
+      "sum": 84.28435806692686,
+      "ret": 1.173120826848396,
+      "dd": 0.09856371246755406,
+      "finalEquity": 21731.20826848396,
+      "fees": 1196.778484629102
+    },
+    {
+      "id": "ref-021",
+      "label": "entry-shift 0.21 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-021",
+      "ops": 118,
+      "wins": 38,
+      "losses": 80,
+      "tp": 38,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.7035963264129665,
+      "sum": 83.02436651673005,
+      "ret": 1.1479646771424137,
+      "dd": 0.09901340598163118,
+      "finalEquity": 21479.646771424137,
+      "fees": 1181.2804307912932
+    },
+    {
+      "id": "ref-022",
+      "label": "entry-shift 0.22 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-022",
+      "ops": 118,
+      "wins": 38,
+      "losses": 80,
+      "tp": 38,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.7056896170787723,
+      "sum": 83.27137481529513,
+      "ret": 1.1554802995747373,
+      "dd": 0.09947771159258545,
+      "finalEquity": 21554.802995747374,
+      "fees": 1181.3071564863465
+    },
+    {
+      "id": "ref-023",
+      "label": "entry-shift 0.23 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T130000Z-grifo6-ref-vecinos\\sample-ref-023",
+      "ops": 118,
+      "wins": 38,
+      "losses": 80,
+      "tp": 38,
+      "sl": 80,
+      "be": 0,
+      "mean": 0.6952018325010815,
+      "sum": 82.03381623512762,
+      "ret": 1.1309629753649886,
+      "dd": 0.0999157470971637,
+      "finalEquity": 21309.629753649886,
+      "fees": 1166.1878978610155
+    },
+    {
+      "id": "shift-050",
+      "label": "entry-shift 0.050 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T110000Z-grifo6-entry-shift\\sample-shift-050",
+      "ops": 143,
+      "wins": 44,
+      "losses": 99,
+      "tp": 44,
+      "sl": 99,
+      "be": 0,
+      "mean": 0.4545765584939378,
+      "sum": 65.00444786463311,
+      "ret": 0.8283704932225774,
+      "dd": 0.09025016397490304,
+      "finalEquity": 18283.704932225774,
+      "fees": 1131.7697867212873
+    },
+    {
+      "id": "shift-075",
+      "label": "entry-shift 0.075 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T110000Z-grifo6-entry-shift\\sample-shift-075",
+      "ops": 176,
+      "wins": 55,
+      "losses": 121,
+      "tp": 55,
+      "sl": 121,
+      "be": 0,
+      "mean": 0.3344143279560668,
+      "sum": 58.856921720267756,
+      "ret": 0.7158236059989919,
+      "dd": 0.11988742907094592,
+      "finalEquity": 17158.23605998992,
+      "fees": 1209.416480765427
+    },
+    {
+      "id": "shift-100",
+      "label": "entry-shift 0.100 (ultra-grid ON)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T110000Z-grifo6-entry-shift\\sample-shift-100",
+      "ops": 215,
+      "wins": 67,
+      "losses": 148,
+      "tp": 67,
+      "sl": 148,
+      "be": 0,
+      "mean": 0.1832978069563377,
+      "sum": 39.40902849561261,
+      "ret": 0.41720681377509644,
+      "dd": 0.17185270773786124,
+      "finalEquity": 14172.068137750965,
+      "fees": 1201.5091652981437
+    },
+    {
+      "id": "ug-10x",
+      "label": "ultra=10x sin rejilla",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T215000Z-ugoff-neighbors\\sample-ug-10x",
+      "ops": 131,
+      "wins": 28,
+      "losses": 103,
+      "tp": 28,
+      "sl": 103,
+      "be": 0,
+      "mean": 0.36841357360376725,
+      "sum": 48.26217814209351,
+      "ret": 0.5519475871312154,
+      "dd": 0.09040164075880486,
+      "finalEquity": 15519.475871312154,
+      "fees": 1340.1289677874038
+    },
+    {
+      "id": "ug-n3000",
+      "label": "ultra n=3000 / atr=1075 / mult=58.8",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T215000Z-ugoff-neighbors\\sample-ug-n3000",
+      "ops": 153,
+      "wins": 38,
+      "losses": 115,
+      "tp": 38,
+      "sl": 115,
+      "be": 0,
+      "mean": 0.5238651744473382,
+      "sum": 80.15137169044273,
+      "ret": 1.1003741294391325,
+      "dd": 0.08723244004470802,
+      "finalEquity": 21003.741294391326,
+      "fees": 1637.4159720077394
+    },
+    {
+      "id": "ug-n4200",
+      "label": "ultra n=4200 / atr=1075 / mult=58.8",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T215000Z-ugoff-neighbors\\sample-ug-n4200",
+      "ops": 154,
+      "wins": 38,
+      "losses": 116,
+      "tp": 38,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.5305178311443358,
+      "sum": 81.69974599622772,
+      "ret": 1.1140778439644312,
+      "dd": 0.07847463915956325,
+      "finalEquity": 21140.778439644313,
+      "fees": 1735.5832740153132
+    },
+    {
+      "id": "ug-atr900",
+      "label": "ultra n=3600 / atr=900 / mult=58.8",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T215000Z-ugoff-neighbors\\sample-ug-atr900",
+      "ops": 161,
+      "wins": 45,
+      "losses": 116,
+      "tp": 45,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.6743545194278425,
+      "sum": 108.57107762788264,
+      "ret": 1.713662329382417,
+      "dd": 0.10644057656723188,
+      "finalEquity": 27136.62329382417,
+      "fees": 2065.607450273632
+    },
+    {
+      "id": "ug-atr1250",
+      "label": "ultra n=3600 / atr=1250 / mult=58.8",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T215000Z-ugoff-neighbors\\sample-ug-atr1250",
+      "ops": 161,
+      "wins": 45,
+      "losses": 116,
+      "tp": 45,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.6743545194278425,
+      "sum": 108.57107762788264,
+      "ret": 1.713662329382417,
+      "dd": 0.10644057656723188,
+      "finalEquity": 27136.62329382417,
+      "fees": 2065.607450273632
+    },
+    {
+      "id": "ug-mult50",
+      "label": "ultra n=3600 / atr=1075 / mult=50",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T215000Z-ugoff-neighbors\\sample-ug-mult50",
+      "ops": 161,
+      "wins": 45,
+      "losses": 116,
+      "tp": 45,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.6743545194278425,
+      "sum": 108.57107762788264,
+      "ret": 1.713662329382417,
+      "dd": 0.10644057656723188,
+      "finalEquity": 27136.62329382417,
+      "fees": 2065.607450273632
+    },
+    {
+      "id": "ug-mult65",
+      "label": "ultra n=3600 / atr=1075 / mult=65",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261229T215000Z-ugoff-neighbors\\sample-ug-mult65",
+      "ops": 161,
+      "wins": 45,
+      "losses": 116,
+      "tp": 45,
+      "sl": 116,
+      "be": 0,
+      "mean": 0.6743545194278425,
+      "sum": 108.57107762788264,
+      "ret": 1.713662329382417,
+      "dd": 0.10644057656723188,
+      "finalEquity": 27136.62329382417,
+      "fees": 2065.607450273632
+    },
+    {
+      "id": "combo",
+      "label": "Combo ultra-grid-off + ref-020 (ultra 3x sin rejilla + entry-shift 0.20)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T000000Z-combo-ugoff-ref020\\sample-combo",
+      "ops": 185,
+      "wins": 56,
+      "losses": 129,
+      "tp": 56,
+      "sl": 129,
+      "be": 0,
+      "mean": 0.6360677886824212,
+      "sum": 117.67254090624792,
+      "ret": 1.9650646739541495,
+      "dd": 0.10411337406763252,
+      "finalEquity": 29650.646739541495,
+      "fees": 2233.0196189562557
+    },
+    {
+      "id": "combo-e015",
+      "label": "Combo + entry-shift 0.15",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e015",
+      "ops": 178,
+      "wins": 53,
+      "losses": 125,
+      "tp": 53,
+      "sl": 125,
+      "be": 0,
+      "mean": 0.6644314904646335,
+      "sum": 118.26880530270475,
+      "ret": 1.9688490238177518,
+      "dd": 0.09212293900655973,
+      "finalEquity": 29688.490238177517,
+      "fees": 2197.7351712001496
+    },
+    {
+      "id": "combo-e018",
+      "label": "Combo ultra-grid-off + ref-018 (ultra 3x sin rejilla + entry-shift 0.18)",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e018",
+      "ops": 183,
+      "wins": 55,
+      "losses": 128,
+      "tp": 55,
+      "sl": 128,
+      "be": 0,
+      "mean": 0.655025452339201,
+      "sum": 119.86965777807377,
+      "ret": 2.0234067989169953,
+      "dd": 0.10225687577956824,
+      "finalEquity": 30234.06798916995,
+      "fees": 2250.9887495620933
+    },
+    {
+      "id": "combo-e022",
+      "label": "Combo + entry-shift 0.22",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e022",
+      "ops": 185,
+      "wins": 56,
+      "losses": 129,
+      "tp": 56,
+      "sl": 129,
+      "be": 0,
+      "mean": 0.62396361260918,
+      "sum": 115.4332683326983,
+      "ret": 1.9071307939773687,
+      "dd": 0.105951334408079,
+      "finalEquity": 29071.307939773687,
+      "fees": 2189.5020095131213
+    },
+    {
+      "id": "combo-e025",
+      "label": "Combo + entry-shift 0.25",
+      "dir": "C:\\Users\\usuario\\Desktop\\trading-backtest\\runs\\20261230T003000Z-combo-neighbors\\sample-combo-e025",
+      "ops": 187,
+      "wins": 56,
+      "losses": 131,
+      "tp": 56,
+      "sl": 131,
+      "be": 0,
+      "mean": 0.5915539326586137,
+      "sum": 110.62058540716076,
+      "ret": 1.7813854751932403,
+      "dd": 0.09901812407845112,
+      "finalEquity": 27813.854751932402,
+      "fees": 2137.934172971743
+    }
+  ],
+  "multipleTesting": {
+    "comboFamily6": {
+      "note": "Familia combo 6: combo-e018 (candidato), combo 0.20 control, vecinos entry-shift 0.15/0.22/0.25 y ultra-grid-off shift 0.",
+      "mean": {
+        "statistic": "mean E[R] por operacion",
+        "familySize": 6,
+        "bestId": "ultragridoff",
+        "bestStat": 0.674,
+        "bestOps": 161,
+        "candStat": 0.655,
+        "candOps": 183,
+        "candSignFlipP": 0,
+        "familySignFlipP": 0,
+        "candRealityCheckP": 0.001,
+        "familyRealityCheckP": 0.001
+      },
+      "sum": {
+        "statistic": "suma de R (R totales)",
+        "familySize": 6,
+        "bestId": "combo-e018",
+        "bestStat": 119.9,
+        "bestOps": 183,
+        "candStat": 119.9,
+        "candOps": 183,
+        "candSignFlipP": 0,
+        "familySignFlipP": 0,
+        "candRealityCheckP": 0.0005,
+        "familyRealityCheckP": 0.0005
+      }
+    },
+    "candidates4": {
+      "note": "Candidatos titulares de la linea: Base 2.0 control, ref-020, ultra-grid-off y combo-e018.",
+      "mean": {
+        "statistic": "mean E[R] por operacion",
+        "familySize": 4,
+        "bestId": "ctrl",
+        "bestStat": 0.72,
+        "bestOps": 103,
+        "candStat": 0.655,
+        "candOps": 183,
+        "candSignFlipP": 0.0025,
+        "familySignFlipP": 0,
+        "candRealityCheckP": 0.0005,
+        "familyRealityCheckP": 0
+      },
+      "sum": {
+        "statistic": "suma de R (R totales)",
+        "familySize": 4,
+        "bestId": "combo-e018",
+        "bestStat": 119.9,
+        "bestOps": 183,
+        "candStat": 119.9,
+        "candOps": 183,
+        "candSignFlipP": 0,
+        "familySignFlipP": 0,
+        "candRealityCheckP": 0,
+        "familyRealityCheckP": 0
+      }
+    },
+    "ficha6": {
+      "note": "Las 6 variantes de la ficha super/ultra (ablaciones sobre Base 2.0).",
+      "mean": {
+        "statistic": "mean E[R] por operacion",
+        "familySize": 6,
+        "bestId": "ctrl",
+        "bestStat": 0.72,
+        "bestOps": 103,
+        "candStat": null,
+        "candOps": null,
+        "candSignFlipP": null,
+        "familySignFlipP": 0.0005,
+        "candRealityCheckP": null,
+        "familyRealityCheckP": 0.0015
+      },
+      "sum": {
+        "statistic": "suma de R (R totales)",
+        "familySize": 6,
+        "bestId": "ultragridoff",
+        "bestStat": 108.6,
+        "bestOps": 161,
+        "candStat": null,
+        "candOps": null,
+        "candSignFlipP": null,
+        "familySignFlipP": 0.001,
+        "candRealityCheckP": null,
+        "familyRealityCheckP": 0.004
+      }
+    },
+    "refFractions14": {
+      "note": "Las 14 fracciones positivas unicas de entry-shift probadas sobre Base 2.0 con ultra-grid ON (0.15..1.00).",
+      "mean": {
+        "statistic": "mean E[R] por operacion",
+        "familySize": 14,
+        "bestId": "ref-018",
+        "bestStat": 0.732,
+        "bestOps": 117,
+        "candStat": null,
+        "candOps": null,
+        "candSignFlipP": null,
+        "familySignFlipP": 0,
+        "candRealityCheckP": null,
+        "familyRealityCheckP": 0.001
+      },
+      "sum": {
+        "statistic": "suma de R (R totales)",
+        "familySize": 14,
+        "bestId": "ref-018",
+        "bestStat": 85.7,
+        "bestOps": 117,
+        "candStat": null,
+        "candOps": null,
+        "candSignFlipP": null,
+        "familySignFlipP": 0,
+        "candRealityCheckP": null,
+        "familyRealityCheckP": 0
+      }
+    },
+    "broad32": {
+      "note": "Familia amplia honesta (32 configs): ficha super/ultra 6 + fracciones entry-shift 14 + vecinos ultra sin rejilla 7 + combo y sus 4 vecinos.",
+      "mean": {
+        "statistic": "mean E[R] por operacion",
+        "familySize": 32,
+        "bestId": "ref-018",
+        "bestStat": 0.732,
+        "bestOps": 117,
+        "candStat": 0.655,
+        "candOps": 183,
+        "candSignFlipP": 0.0045,
+        "familySignFlipP": 0.0005,
+        "candRealityCheckP": 0.008,
+        "familyRealityCheckP": 0.002
+      },
+      "sum": {
+        "statistic": "suma de R (R totales)",
+        "familySize": 32,
+        "bestId": "combo-e018",
+        "bestStat": 119.9,
+        "bestOps": 183,
+        "candStat": 119.9,
+        "candOps": 183,
+        "candSignFlipP": 0.0005,
+        "familySignFlipP": 0.0005,
+        "candRealityCheckP": 0.0015,
+        "familyRealityCheckP": 0.0015
+      }
+    }
+  },
+  "bootstrap": {
+    "overall": {
+      "n": 185,
+      "mean": 0.6360677886824218,
+      "p05": 0.41072016966240527,
+      "p50": 0.6356612386431332,
+      "p95": 0.8706497539886047,
+      "probLe0": 0
+    },
+    "bySide": {
+      "BUY": {
+        "n": 42,
+        "mean": 0.45946106047960567,
+        "p05": 0.007852322652649554,
+        "p50": 0.4420104453441376,
+        "p95": 0.9210073111290349,
+        "probLe0": 0.0478
+      },
+      "SELL": {
+        "n": 143,
+        "mean": 0.6879382962664649,
+        "p05": 0.42583586819222013,
+        "p50": 0.6880250136940037,
+        "p95": 0.9611165309269494,
+        "probLe0": 0
+      }
+    },
+    "bySidePnl": {
+      "BUY": {
+        "ops": 42,
+        "pnl": 2622.2717550867537,
+        "E": 0.45946106047960567
+      },
+      "SELL": {
+        "ops": 143,
+        "pnl": 17028.374984454753,
+        "E": 0.6879382962664649
+      }
+    },
+    "dropTop": {
+      "5": 0.49013938635408283,
+      "10": 0.3752691054775192,
+      "20": 0.15761919250277556
+    },
+    "refDrops": {
+      "base": {
+        "ops": 103,
+        "drop": {
+          "5": 0.4688399889168961,
+          "10": 0.23481927194985566,
+          "20": -0.19292613045094312
+        },
+        "boot": {
+          "n": 103,
+          "mean": 0.7196681602007831,
+          "p05": 0.3868239393631311,
+          "p50": 0.723696829612026,
+          "p95": 1.0765708030370285,
+          "probLe0": 0.0004
+        }
+      },
+      "ref020": {
+        "ops": 118,
+        "drop": {
+          "5": 0.510495912374645,
+          "10": 0.33611751350057184,
+          "20": -0.007680482516381397
+        },
+        "boot": {
+          "n": 118,
+          "mean": 0.7142742209061596,
+          "p05": 0.43067266833447354,
+          "p50": 0.7163155466120794,
+          "p95": 1.0183975060584336,
+          "probLe0": 0
+        }
+      },
+      "ugoff": {
+        "ops": 161,
+        "drop": {
+          "5": 0.4917764231501998,
+          "10": 0.3404402105246046,
+          "20": 0.06276710673717059
+        },
+        "boot": {
+          "n": 161,
+          "mean": 0.6743545194278431,
+          "p05": 0.4103278754842511,
+          "p50": 0.6727134736930068,
+          "p95": 0.9536998026594092,
+          "probLe0": 0
+        }
+      }
+    }
+  },
+  "wins": {
+    "positive": 5,
+    "vsBase": 4,
+    "vsRef": 5,
+    "vsUgoff": 3,
+    "vsCombo20": 6,
+    "detail": [
+      {
+        "label": "2020-03-01 -> 2021-03-01",
+        "comboE018": -0.010679512696464189,
+        "combo20": -0.011377444478497818,
+        "base": -0.0017272194929015313,
+        "ref020": -0.011377444478497818,
+        "ugoff": -0.0017272194929015313
+      },
+      {
+        "label": "2021-03-01 -> 2022-03-01",
+        "comboE018": -0.0007208264226323081,
+        "combo20": -0.001698427517462187,
+        "base": 0.0031936251630919287,
+        "ref020": 0.0018244527429525988,
+        "ugoff": 0.0008998837297867795
+      },
+      {
+        "label": "2022-03-01 -> 2023-03-01",
+        "comboE018": 0.0015492151311585986,
+        "combo20": 0.00025326816453743957,
+        "base": 0.029781797966355952,
+        "ref020": 0.017018149225335583,
+        "ugoff": 0.01696635840769286
+      },
+      {
+        "label": "2023-03-01 -> 2024-03-01",
+        "comboE018": 0.2349404590500384,
+        "combo20": 0.22975999455066104,
+        "base": 0.08188062451978166,
+        "ref020": 0.13192081800759062,
+        "ugoff": 0.14181069776767344
+      },
+      {
+        "label": "2024-03-01 -> 2025-03-01",
+        "comboE018": 0.2769153923978129,
+        "combo20": 0.2834523815826198,
+        "base": 0.15078896100041203,
+        "ref020": 0.2578535341503079,
+        "ugoff": 0.19546171700130818
+      },
+      {
+        "label": "2025-03-01 -> 2026-03-01",
+        "comboE018": 0.4935446959636656,
+        "combo20": 0.4725209444947428,
+        "base": 0.3847985798981703,
+        "ref020": 0.3450400554830014,
+        "ugoff": 0.5604157677889824
+      },
+      {
+        "label": "2026-03-01 -> 2026-12-27",
+        "comboE018": 0.2965046725459444,
+        "combo20": 0.2923207569464861,
+        "base": 0.11137502912340005,
+        "ref020": 0.12655315618767254,
+        "ugoff": 0.25383168412161233
+      }
+    ]
+  },
+  "frozen": {
+    "combo-e018": {
+      "windows": [
+        {
+          "label": "2020-03-01 -> 2021-03-01",
+          "ops": 7,
+          "E": -0.1506893620143326,
+          "ret": -0.010679512696464189,
+          "DD": 0.021250480445167464
+        },
+        {
+          "label": "2021-03-01 -> 2022-03-01",
+          "ops": 7,
+          "E": 0.0038964774527074047,
+          "ret": -0.0007208264226323081,
+          "DD": 0.02641325021277338
+        },
+        {
+          "label": "2022-03-01 -> 2023-03-01",
+          "ops": 11,
+          "E": 0.020438794230182297,
+          "ret": 0.0015492151311585986,
+          "DD": 0.03710536412677851
+        },
+        {
+          "label": "2023-03-01 -> 2024-03-01",
+          "ops": 13,
+          "E": 1.6600906989558732,
+          "ret": 0.2349404590500384,
+          "DD": 0.01546091302126914
+        },
+        {
+          "label": "2024-03-01 -> 2025-03-01",
+          "ops": 32,
+          "E": 0.8364297694293856,
+          "ret": 0.2769153923978129,
+          "DD": 0.04166380857776766
+        },
+        {
+          "label": "2025-03-01 -> 2026-03-01",
+          "ops": 45,
+          "E": 0.9688873444008288,
+          "ret": 0.4935446959636656,
+          "DD": 0.06121022452738645
+        },
+        {
+          "label": "2026-03-01 -> 2026-12-27",
+          "ops": 68,
+          "E": 0.4224341033421935,
+          "ret": 0.2965046725459444,
+          "DD": 0.09319867260379129
+        }
+      ]
+    },
+    "combo-020": {
+      "windows": [
+        {
+          "label": "2020-03-01 -> 2021-03-01",
+          "ops": 7,
+          "E": -0.1608105288201315,
+          "ret": -0.011377444478497818,
+          "DD": 0.021427178806394224
+        },
+        {
+          "label": "2021-03-01 -> 2022-03-01",
+          "ops": 7,
+          "E": -0.010458036148157022,
+          "ret": -0.001698427517462187,
+          "DD": 0.026598319507969294
+        },
+        {
+          "label": "2022-03-01 -> 2023-03-01",
+          "ops": 11,
+          "E": 0.008539387117089731,
+          "ret": 0.00025326816453743957,
+          "DD": 0.03726635827233065
+        },
+        {
+          "label": "2023-03-01 -> 2024-03-01",
+          "ops": 13,
+          "E": 1.6267187675840757,
+          "ret": 0.22975999455066104,
+          "DD": 0.015455611263316224
+        },
+        {
+          "label": "2024-03-01 -> 2025-03-01",
+          "ops": 33,
+          "E": 0.8248248705510024,
+          "ret": 0.2834523815826198,
+          "DD": 0.03471478812348894
+        },
+        {
+          "label": "2025-03-01 -> 2026-03-01",
+          "ops": 46,
+          "E": 0.9155720047059692,
+          "ret": 0.4725209444947428,
+          "DD": 0.061609931908035
+        },
+        {
+          "label": "2026-03-01 -> 2026-12-27",
+          "ops": 68,
+          "E": 0.416097215874813,
+          "ret": 0.2923207569464861,
+          "DD": 0.09385448918163104
+        }
+      ]
+    },
+    "control-base": {
+      "windows": [
+        {
+          "label": "2020-03-01 -> 2021-03-01",
+          "ops": 6,
+          "E": -0.02512279758646521,
+          "ret": -0.0017272194929015313,
+          "DD": 0.017660821890724068
+        },
+        {
+          "label": "2021-03-01 -> 2022-03-01",
+          "ops": 6,
+          "E": 0.07562740027711305,
+          "ret": 0.0031936251630919287,
+          "DD": 0.022231548156497444
+        },
+        {
+          "label": "2022-03-01 -> 2023-03-01",
+          "ops": 8,
+          "E": 0.376807673389915,
+          "ret": 0.029781797966355952,
+          "DD": 0.01806217067388589
+        },
+        {
+          "label": "2023-03-01 -> 2024-03-01",
+          "ops": 6,
+          "E": 1.3346886703747602,
+          "ret": 0.08188062451978166,
+          "DD": 0.01551465197469205
+        },
+        {
+          "label": "2024-03-01 -> 2025-03-01",
+          "ops": 18,
+          "E": 0.8514583667367528,
+          "ret": 0.15078896100041203,
+          "DD": 0.04546381396773124
+        },
+        {
+          "label": "2025-03-01 -> 2026-03-01",
+          "ops": 25,
+          "E": 1.3863429482692669,
+          "ret": 0.3847985798981703,
+          "DD": 0.043139697221226216
+        },
+        {
+          "label": "2026-03-01 -> 2026-12-27",
+          "ops": 34,
+          "E": 0.3769227990345807,
+          "ret": 0.11137502912340005,
+          "DD": 0.11181671662416731
+        }
+      ]
+    },
+    "ref-020": {
+      "windows": [
+        {
+          "label": "2020-03-01 -> 2021-03-01",
+          "ops": 7,
+          "E": -0.1608105288201315,
+          "ret": -0.011377444478497818,
+          "DD": 0.021427178806394224
+        },
+        {
+          "label": "2021-03-01 -> 2022-03-01",
+          "ops": 6,
+          "E": 0.046406701774861836,
+          "ret": 0.0018244527429525988,
+          "DD": 0.023163307823942384
+        },
+        {
+          "label": "2022-03-01 -> 2023-03-01",
+          "ops": 8,
+          "E": 0.2186014924096065,
+          "ret": 0.017018149225335583,
+          "DD": 0.0189695769903508
+        },
+        {
+          "label": "2023-03-01 -> 2024-03-01",
+          "ops": 7,
+          "E": 1.8139153891801334,
+          "ret": 0.13192081800759062,
+          "DD": 0.015455611263316146
+        },
+        {
+          "label": "2024-03-01 -> 2025-03-01",
+          "ops": 22,
+          "E": 1.1424381220894206,
+          "ret": 0.2578535341503079,
+          "DD": 0.02597377905028011
+        },
+        {
+          "label": "2025-03-01 -> 2026-03-01",
+          "ops": 31,
+          "E": 1.0121647952708446,
+          "ret": 0.3450400554830014,
+          "DD": 0.04644108605774289
+        },
+        {
+          "label": "2026-03-01 -> 2026-12-27",
+          "ops": 37,
+          "E": 0.38309796094911847,
+          "ret": 0.12655315618767254,
+          "DD": 0.09856371246755423
+        }
+      ]
+    },
+    "ultra-grid-off": {
+      "windows": [
+        {
+          "label": "2020-03-01 -> 2021-03-01",
+          "ops": 6,
+          "E": -0.02512279758646521,
+          "ret": -0.0017272194929015313,
+          "DD": 0.017660821890724068
+        },
+        {
+          "label": "2021-03-01 -> 2022-03-01",
+          "ops": 7,
+          "E": 0.03216006591046201,
+          "ret": 0.0008998837297867795,
+          "DD": 0.024467156471699267
+        },
+        {
+          "label": "2022-03-01 -> 2023-03-01",
+          "ops": 10,
+          "E": 0.17682968629717535,
+          "ret": 0.01696635840769286,
+          "DD": 0.03342918974062473
+        },
+        {
+          "label": "2023-03-01 -> 2024-03-01",
+          "ops": 11,
+          "E": 1.2269684114509838,
+          "ret": 0.14181069776767344,
+          "DD": 0.01783936446867472
+        },
+        {
+          "label": "2024-03-01 -> 2025-03-01",
+          "ops": 29,
+          "E": 0.6630056848077044,
+          "ret": 0.19546171700130818,
+          "DD": 0.049428742383405846
+        },
+        {
+          "label": "2025-03-01 -> 2026-03-01",
+          "ops": 38,
+          "E": 1.2834403716201546,
+          "ret": 0.5604157677889824,
+          "DD": 0.05858331784770145
+        },
+        {
+          "label": "2026-03-01 -> 2026-12-27",
+          "ops": 60,
+          "E": 0.42056409303510633,
+          "ret": 0.25383168412161233,
+          "DD": 0.10644057656723148
+        }
+      ]
+    }
+  },
+  "folds": {
+    "combo6": [
+      {
+        "id": "fold1",
+        "testStart": "2021-03-01",
+        "testEnd": "2022-03-01",
+        "eligCount": 0,
+        "chosenE": "ultragridoff",
+        "chosenBal": "ultragridoff",
+        "top3": [
+          "ultragridoff -0.025 (6)",
+          "combo-e015 -0.135 (7)",
+          "combo-e018 -0.151 (7)"
+        ]
+      },
+      {
+        "id": "fold2",
+        "testStart": "2022-03-01",
+        "testEnd": "2023-03-01",
+        "eligCount": 6,
+        "chosenE": "ultragridoff",
+        "chosenBal": "ultragridoff",
+        "top3": [
+          "ultragridoff +0.006 (13)",
+          "combo-e018 -0.073 (14)",
+          "combo -0.086 (14)"
+        ]
+      },
+      {
+        "id": "fold3",
+        "testStart": "2023-03-01",
+        "testEnd": "2024-03-01",
+        "eligCount": 6,
+        "chosenE": "ultragridoff",
+        "chosenBal": "ultragridoff",
+        "top3": [
+          "ultragridoff +0.080 (23)",
+          "combo-e022 -0.026 (25)",
+          "combo-e018 -0.032 (25)"
+        ]
+      },
+      {
+        "id": "fold4",
+        "testStart": "2024-03-01",
+        "testEnd": "2025-03-01",
+        "eligCount": 6,
+        "chosenE": "combo-e015",
+        "chosenBal": "combo-e015",
+        "top3": [
+          "combo-e015 +0.557 (38)",
+          "combo-e018 +0.547 (38)",
+          "combo-e022 +0.528 (38)"
+        ]
+      },
+      {
+        "id": "fold5",
+        "testStart": "2025-03-01",
+        "testEnd": "2026-03-01",
+        "eligCount": 6,
+        "chosenE": "combo-e018",
+        "chosenBal": "combo-e018",
+        "top3": [
+          "combo-e018 +0.679 (70)",
+          "combo-e022 +0.666 (71)",
+          "combo +0.666 (71)"
+        ]
+      },
+      {
+        "id": "fold6",
+        "testStart": "2026-03-01",
+        "testEnd": "2026-12-27",
+        "eligCount": 6,
+        "chosenE": "ultragridoff",
+        "chosenBal": "combo-e018",
+        "top3": [
+          "ultragridoff +0.825 (101)",
+          "combo-e015 +0.793 (113)",
+          "combo-e018 +0.793 (115)"
+        ]
+      }
+    ],
+    "broad32": [
+      {
+        "id": "fold1",
+        "testStart": "2021-03-01",
+        "testEnd": "2022-03-01",
+        "eligCount": 3,
+        "chosenE": "supergateoff",
+        "chosenBal": "supergateoff",
+        "top3": [
+          "ug-n3000 +0.199 (5)",
+          "shift-050 +0.003 (9)",
+          "ctrl -0.025 (6)"
+        ]
+      },
+      {
+        "id": "fold2",
+        "testStart": "2022-03-01",
+        "testEnd": "2023-03-01",
+        "eligCount": 31,
+        "chosenE": "ultraoff",
+        "chosenBal": "ultraoff",
+        "top3": [
+          "ultraoff +0.394 (10)",
+          "ug-n3000 +0.206 (11)",
+          "shift-075 +0.096 (20)"
+        ]
+      },
+      {
+        "id": "fold3",
+        "testStart": "2023-03-01",
+        "testEnd": "2024-03-01",
+        "eligCount": 32,
+        "chosenE": "ctrl",
+        "chosenBal": "shift-075",
+        "top3": [
+          "ctrl +0.166 (20)",
+          "macrostructoff +0.166 (20)",
+          "shift-050 +0.145 (26)"
+        ]
+      },
+      {
+        "id": "fold4",
+        "testStart": "2024-03-01",
+        "testEnd": "2025-03-01",
+        "eligCount": 32,
+        "chosenE": "ug-10x",
+        "chosenBal": "combo-e015",
+        "top3": [
+          "ug-10x +0.579 (21)",
+          "combo-e015 +0.557 (38)",
+          "combo-e018 +0.547 (38)"
+        ]
+      },
+      {
+        "id": "fold5",
+        "testStart": "2025-03-01",
+        "testEnd": "2026-03-01",
+        "eligCount": 32,
+        "chosenE": "ref-017",
+        "chosenBal": "combo-e018",
+        "top3": [
+          "ref-017 +0.800 (49)",
+          "ref-018 +0.789 (49)",
+          "ref-019 +0.786 (50)"
+        ]
+      },
+      {
+        "id": "fold6",
+        "testStart": "2026-03-01",
+        "testEnd": "2026-12-27",
+        "eligCount": 32,
+        "chosenE": "ref-017",
+        "chosenBal": "combo-e018",
+        "top3": [
+          "ref-017 +0.898 (80)",
+          "ctrl +0.889 (69)",
+          "ref-018 +0.885 (80)"
+        ]
+      }
+    ]
+  },
+  "chains": {
+    "fixedComboE018": {
+      "finalEquity": 30234.06798916995,
+      "ret": 2.0234067989169953,
+      "ops": 183,
+      "E": 0.6550254523392011,
+      "folds": [
+        {
+          "ret": -0.010679512696464189,
+          "ops": 7,
+          "E": -0.1506893620143326,
+          "DD": 0.021250480445167464
+        },
+        {
+          "ret": -0.0007208264226324167,
+          "ops": 7,
+          "E": 0.0038964774527074125,
+          "DD": 0.0264132502127736
+        },
+        {
+          "ret": 0.0015492151311579355,
+          "ops": 11,
+          "E": 0.02043879423018229,
+          "DD": 0.03710536412677901
+        },
+        {
+          "ret": 0.23494045905003821,
+          "ops": 13,
+          "E": 1.6600906989558735,
+          "DD": 0.015460913021269078
+        },
+        {
+          "ret": 0.2769153923978129,
+          "ops": 32,
+          "E": 0.8364297694293857,
+          "DD": 0.04166380857776773
+        },
+        {
+          "ret": 0.49354469596366646,
+          "ops": 45,
+          "E": 0.9688873444008289,
+          "DD": 0.06121022452738657
+        },
+        {
+          "ret": 0.29650467254594365,
+          "ops": 68,
+          "E": 0.42243410334219356,
+          "DD": 0.09319867260379142
+        }
+      ]
+    },
+    "fixedCombo20": {
+      "finalEquity": 29650.646739541495,
+      "ret": 1.9650646739541493,
+      "ops": 185,
+      "E": 0.636067788682421,
+      "folds": [
+        {
+          "ret": -0.011377444478497818,
+          "ops": 7,
+          "E": -0.1608105288201315,
+          "DD": 0.021427178806394224
+        },
+        {
+          "ret": -0.0016984275174623388,
+          "ops": 7,
+          "E": -0.010458036148157022,
+          "DD": 0.02659831950796946
+        },
+        {
+          "ret": 0.00025326816453844945,
+          "ops": 11,
+          "E": 0.008539387117089776,
+          "DD": 0.03726635827233011
+        },
+        {
+          "ret": 0.22975999455066082,
+          "ops": 13,
+          "E": 1.6267187675840757,
+          "DD": 0.01545561126331619
+        },
+        {
+          "ret": 0.2834523815826181,
+          "ops": 33,
+          "E": 0.8248248705510023,
+          "DD": 0.034714788123488785
+        },
+        {
+          "ret": 0.472520944494743,
+          "ops": 46,
+          "E": 0.9155720047059692,
+          "DD": 0.06160993190803493
+        },
+        {
+          "ret": 0.2923207569464868,
+          "ops": 68,
+          "E": 0.4160972158748129,
+          "DD": 0.0938544891816308
+        }
+      ]
+    },
+    "fixedBase": {
+      "finalEquity": 19760.661504676504,
+      "ret": 0.9760661504676504,
+      "ops": 103,
+      "E": 0.7196681602007838,
+      "folds": [
+        {
+          "ret": -0.0017272194929015313,
+          "ops": 6,
+          "E": -0.02512279758646521,
+          "DD": 0.017660821890724068
+        },
+        {
+          "ret": 0.0031936251630925163,
+          "ops": 6,
+          "E": 0.07562740027711323,
+          "DD": 0.022231548156496982
+        },
+        {
+          "ret": 0.029781797966355886,
+          "ops": 8,
+          "E": 0.37680767338991494,
+          "DD": 0.018062170673885863
+        },
+        {
+          "ret": 0.08188062451978156,
+          "ops": 6,
+          "E": 1.3346886703747607,
+          "DD": 0.015514651974692054
+        },
+        {
+          "ret": 0.15078896100041286,
+          "ops": 18,
+          "E": 0.8514583667367528,
+          "DD": 0.04546381396773078
+        },
+        {
+          "ret": 0.3847985798981697,
+          "ops": 25,
+          "E": 1.3863429482692666,
+          "DD": 0.043139697221226216
+        },
+        {
+          "ret": 0.11137502912340058,
+          "ops": 34,
+          "E": 0.3769227990345807,
+          "DD": 0.11181671662416716
+        }
+      ]
+    },
+    "fixedRef020": {
+      "finalEquity": 21731.20826848396,
+      "ret": 1.173120826848396,
+      "ops": 118,
+      "E": 0.7142742209061598,
+      "folds": [
+        {
+          "ret": -0.011377444478497818,
+          "ops": 7,
+          "E": -0.1608105288201315,
+          "DD": 0.021427178806394224
+        },
+        {
+          "ret": 0.0018244527429525882,
+          "ops": 6,
+          "E": 0.04640670177486184,
+          "DD": 0.023163307823942412
+        },
+        {
+          "ret": 0.017018149225335594,
+          "ops": 8,
+          "E": 0.2186014924096065,
+          "DD": 0.018969576990350973
+        },
+        {
+          "ret": 0.13192081800758973,
+          "ops": 7,
+          "E": 1.8139153891801334,
+          "DD": 0.01545561126331645
+        },
+        {
+          "ret": 0.2578535341503076,
+          "ops": 22,
+          "E": 1.1424381220894206,
+          "DD": 0.02597377905028013
+        },
+        {
+          "ret": 0.345040055483001,
+          "ops": 31,
+          "E": 1.0121647952708446,
+          "DD": 0.046441086057742796
+        },
+        {
+          "ret": 0.12655315618767207,
+          "ops": 37,
+          "E": 0.38309796094911835,
+          "DD": 0.09856371246755406
+        }
+      ]
+    },
+    "fixedUltraGridOff": {
+      "finalEquity": 27136.623293824166,
+      "ret": 1.7136623293824167,
+      "ops": 161,
+      "E": 0.6743545194278431,
+      "folds": [
+        {
+          "ret": -0.0017272194929015313,
+          "ops": 6,
+          "E": -0.02512279758646521,
+          "DD": 0.017660821890724068
+        },
+        {
+          "ret": 0.000899883729786807,
+          "ops": 7,
+          "E": 0.03216006591046214,
+          "DD": 0.024467156471699354
+        },
+        {
+          "ret": 0.01696635840769254,
+          "ops": 10,
+          "E": 0.17682968629717533,
+          "DD": 0.03342918974062482
+        },
+        {
+          "ret": 0.1418106977676734,
+          "ops": 11,
+          "E": 1.2269684114509838,
+          "DD": 0.01783936446867471
+        },
+        {
+          "ret": 0.19546171700130918,
+          "ops": 29,
+          "E": 0.6630056848077046,
+          "DD": 0.049428742383405444
+        },
+        {
+          "ret": 0.560415767788982,
+          "ops": 38,
+          "E": 1.283440371620155,
+          "DD": 0.05858331784770154
+        },
+        {
+          "ret": 0.25383168412161317,
+          "ops": 60,
+          "E": 0.42056409303510633,
+          "DD": 0.10644057656723188
+        }
+      ]
+    },
+    "wfE_combo6": {
+      "finalEquity": 26917.67237633081,
+      "ret": 1.6917672376330812,
+      "ops": 164,
+      "E": 0.657963021738853,
+      "folds": [
+        {
+          "fold": "fold1",
+          "id": "ultragridoff",
+          "ret": 0.0008998837297867795,
+          "ops": 7,
+          "E": 0.03216006591046201,
+          "DD": 0.024467156471699267
+        },
+        {
+          "fold": "fold2",
+          "id": "ultragridoff",
+          "ret": 0.016966358407693286,
+          "ops": 10,
+          "E": 0.17682968629717524,
+          "DD": 0.03342918974062476
+        },
+        {
+          "fold": "fold3",
+          "id": "ultragridoff",
+          "ret": 0.14181069776767363,
+          "ops": 11,
+          "E": 1.2269684114509838,
+          "DD": 0.01783936446867463
+        },
+        {
+          "fold": "fold4",
+          "id": "combo-e015",
+          "ret": 0.2367693270192634,
+          "ops": 31,
+          "E": 0.7607125688620134,
+          "DD": 0.05913057138760157
+        },
+        {
+          "fold": "fold5",
+          "id": "combo-e018",
+          "ret": 0.49354469596366757,
+          "ops": 45,
+          "E": 0.9688873444008288,
+          "DD": 0.061210224527386274
+        },
+        {
+          "fold": "fold6",
+          "id": "ultragridoff",
+          "ret": 0.2538316841216135,
+          "ops": 60,
+          "E": 0.42056409303510645,
+          "DD": 0.10644057656723131
+        }
+      ]
+    },
+    "wfBal_combo6": {
+      "finalEquity": 27833.790174494257,
+      "ret": 1.783379017449426,
+      "ops": 172,
+      "E": 0.6476605175019458,
+      "folds": [
+        {
+          "fold": "fold1",
+          "id": "ultragridoff",
+          "ret": 0.0008998837297867795,
+          "ops": 7,
+          "E": 0.03216006591046201,
+          "DD": 0.024467156471699267
+        },
+        {
+          "fold": "fold2",
+          "id": "ultragridoff",
+          "ret": 0.016966358407693286,
+          "ops": 10,
+          "E": 0.17682968629717524,
+          "DD": 0.03342918974062476
+        },
+        {
+          "fold": "fold3",
+          "id": "ultragridoff",
+          "ret": 0.14181069776767363,
+          "ops": 11,
+          "E": 1.2269684114509838,
+          "DD": 0.01783936446867463
+        },
+        {
+          "fold": "fold4",
+          "id": "combo-e015",
+          "ret": 0.2367693270192634,
+          "ops": 31,
+          "E": 0.7607125688620134,
+          "DD": 0.05913057138760157
+        },
+        {
+          "fold": "fold5",
+          "id": "combo-e018",
+          "ret": 0.49354469596366757,
+          "ops": 45,
+          "E": 0.9688873444008288,
+          "DD": 0.061210224527386274
+        },
+        {
+          "fold": "fold6",
+          "id": "combo-e018",
+          "ret": 0.29650467254594315,
+          "ops": 68,
+          "E": 0.42243410334219345,
+          "DD": 0.09319867260379139
+        }
+      ]
+    },
+    "wfE_broad32": {
+      "finalEquity": 15724.940652619562,
+      "ret": 0.5724940652619561,
+      "ops": 114,
+      "E": 0.4392004487569707,
+      "folds": [
+        {
+          "fold": "fold1",
+          "id": "supergateoff",
+          "ret": -0.0015370533995024743,
+          "ops": 13,
+          "E": 0.0039033215268275156,
+          "DD": 0.03757490177385633
+        },
+        {
+          "fold": "fold2",
+          "id": "ultraoff",
+          "ret": -0.03311717458651744,
+          "ops": 10,
+          "E": -0.3316777659655473,
+          "DD": 0.047528129906586156
+        },
+        {
+          "fold": "fold3",
+          "id": "ctrl",
+          "ret": 0.08188062451978173,
+          "ops": 6,
+          "E": 1.3346886703747607,
+          "DD": 0.01551465197469204
+        },
+        {
+          "fold": "fold4",
+          "id": "ug-10x",
+          "ret": -0.0028313794974888676,
+          "ops": 18,
+          "E": 0.00022318935225880873,
+          "DD": 0.050792266594073154
+        },
+        {
+          "fold": "fold5",
+          "id": "ref-017",
+          "ret": 0.3608378221568089,
+          "ops": 31,
+          "E": 1.0515845677030986,
+          "DD": 0.04580075723337443
+        },
+        {
+          "fold": "fold6",
+          "id": "ref-017",
+          "ret": 0.1095040674729743,
+          "ops": 36,
+          "E": 0.3534337391310025,
+          "DD": 0.10857443090363376
+        }
+      ]
+    },
+    "wfBal_broad32": {
+      "finalEquity": 25583.94845946113,
+      "ret": 1.558394845946113,
+      "ops": 178,
+      "E": 0.5786558122759229,
+      "folds": [
+        {
+          "fold": "fold1",
+          "id": "supergateoff",
+          "ret": -0.0015370533995024743,
+          "ops": 13,
+          "E": 0.0039033215268275156,
+          "DD": 0.03757490177385633
+        },
+        {
+          "fold": "fold2",
+          "id": "ultraoff",
+          "ret": -0.03311717458651744,
+          "ops": 10,
+          "E": -0.3316777659655473,
+          "DD": 0.047528129906586156
+        },
+        {
+          "fold": "fold3",
+          "id": "shift-075",
+          "ret": 0.10657475172679533,
+          "ops": 11,
+          "E": 0.941748173172011,
+          "DD": 0.021050052869493338
+        },
+        {
+          "fold": "fold4",
+          "id": "combo-e015",
+          "ret": 0.23676932701926387,
+          "ops": 31,
+          "E": 0.7607125688620134,
+          "DD": 0.05913057138760144
+        },
+        {
+          "fold": "fold5",
+          "id": "combo-e018",
+          "ret": 0.49354469596366746,
+          "ops": 45,
+          "E": 0.9688873444008288,
+          "DD": 0.06121022452738605
+        },
+        {
+          "fold": "fold6",
+          "id": "combo-e018",
+          "ret": 0.29650467254594315,
+          "ops": 68,
+          "E": 0.4224341033421935,
+          "DD": 0.09319867260379117
+        }
+      ]
+    }
+  }
+}
