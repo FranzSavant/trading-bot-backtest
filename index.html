@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card lhs" href="experiments/2026-12-29-comparativa-base-3-0/index.html">
+    <a class="card risk" href="experiments/2026-12-29-noche-estres-base-3-0-nicho/index.html">
+      <div class="card-top">
+        <div class="date">2026-12-29</div>
+        <div class="badges"><span class="tag">Estrés</span><span class="tag">Riesgo</span><span class="tag">Concentración</span><span class="tag">Base 3.0</span><span class="tag">Nicho</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Noche de estrés y preparación Base 3.0 de nicho: el combo aguanta costos, pero 88 % de su R viene de 2024-2026 y el servicio vivo no tiene ultra ni entrada desplazada</h2>
+      <p class="desc">Trabajo nocturno sobre el combo ultra-grid-off + ref-020 (185 ops, señales existentes, sin tocar la estrategia viva). Estrés: sobrevive a fees +100 % (E +0,567 / +161,8 %), slippage salida 0,10 % (E +0,538 / +148,4 %), funding 0,05 %/8h (E +0,609 / +182,3 %) y combinado duro (E +0,491 / +128,2 % / DD 14,6 %); rompe en fees ~+1.200 %, slippage 0,50-0,80 % y funding ~1,20 %/8h. Riesgo: a 0,25 %/op histórico +33,4 % / DD 2,7 %; MC 1 año DD p99 3,2 %, P(neg) 12,4 %, 5 años p10/p50/p90 $11.047/$12.330/$13.945, mediana 9 años para duplicar; a 1 % 5 años mediana $22.112 y DD p99 13,1 %. Concentración: top 5/10/20 = 18,9/32,1/54,7 % de R; leave-top-20 E +0,137; 2020-2022 plano (-1,0 %), 2024-2026 = 88,1 % del R total; 30/58 meses positivos; racha máx. SL 16. Ancla 18 %: 6/6 positivo y 4/4 en los seis, supera al 20 % en E, ret y DD en todos los skips. Micro-filtros exploratorios sobre caudal abierto: solo Londres + día de semana queda E&gt;0 en train y test (base 93 ops E +0,259; ref-020 106 ops E +0,282), no adoptado. Brecha viva: el servicio manual no tiene ultra, ni entry-shift, ni BE partial-half, ni slExtension 0,395, ni slopeMinRatio, y ejecuta fijo a 1 %. Base 2.0 sigue congelada; combo candidato, no firmado. Gráficos interactivos de capital, drawdown y proyección.</p>
+      <div class="metrics"><div class="m"><div class="ml">Estrés combo (duro)</div><div class="mv">E +0,491 · ret +128,2 % · DD 14,6 % · P(E≤0) 0,1 %</div></div><div class="m"><div class="ml">Umbral de ruptura</div><div class="mv">fees ~+1.200 % · slippage 0,50-0,80 % · funding ~1,20 %/8h</div></div><div class="m"><div class="ml">Riesgo 0,25 %/op</div><div class="mv">hist +33,4 % · DD 2,7 % · MC 1a DD p99 3,2 % · 5a mediana $12.330 · 9 años a 2x</div></div><div class="m"><div class="ml">Riesgo 1 %/op</div><div class="mv">hist +196,5 % · DD 10,4 % · 1a DD p99 13,1 % · 5a mediana $22.112 · P(2x 5a) 63,5 %</div></div><div class="m"><div class="ml">Concentración</div><div class="mv">142 símbolos · 52 positivos · top5/10/20 18,9/32,1/54,7 % · drop20 E +0,137</div></div><div class="m"><div class="ml">Dependencia temporal</div><div class="mv">2020-2022 -1,0 % · 2024-2026 88,1 % del R · 30/58 meses + · racha SL 16</div></div><div class="m"><div class="ml">Ancla 18 % vs 20 %</div><div class="mv">18 % supera a 20 % en E, ret y DD en los 6 skips · 6/6 positivo y 4/4</div></div><div class="m"><div class="ml">Micro-filtros (exploratorio)</div><div class="mv">Londres+día de semana E +0,259/+0,282 en train y test · no adoptado</div></div><div class="m"><div class="ml">Brecha viva / veredicto</div><div class="mv">vivo sin ultra, entry-shift ni partial-half · Base 2.0 congelada · combo candidato</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card lhs" href="experiments/2026-12-29-comparativa-base-3-0/index.html">
       <div class="card-top">
         <div class="date">2026-12-29</div>
         <div class="badges"><span class="tag">Gráficos</span><span class="tag">Historial de cuenta</span><span class="tag">Comparativa</span><span class="tag">Base 3.0</span><span class="tag">Nicho</span><span class="tag hot">Vigente</span></div>
@@ -678,7 +688,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2026-12-30T02:16:34.657Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2026-12-30T02:50:11.572Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
