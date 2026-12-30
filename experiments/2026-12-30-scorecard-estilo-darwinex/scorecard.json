@@ -1,0 +1,273 @@
+{
+  "generatedAt": "2026-12-30T11:40:52.015Z",
+  "note": "Scorecard estilo Darwinex calculado desde el backtest; PROXY no oficial. El D-Score real usa la cotización del DARWIN en 5 años; Ex real exige D-Periods en vivo (15 días hábiles + 18 decisiones representativas); fórmulas de cada atributo en la página.",
+  "attributes": [
+    [
+      "Ex",
+      "Experiencia"
+    ],
+    [
+      "Mc",
+      "Correlación mercado"
+    ],
+    [
+      "Rs",
+      "Estabilidad riesgo"
+    ],
+    [
+      "Ra",
+      "Ajuste riesgo"
+    ],
+    [
+      "Os",
+      "Apertura estrategia"
+    ],
+    [
+      "Cs",
+      "Cierre estrategia"
+    ],
+    [
+      "R+",
+      "Consistencia ganancia"
+    ],
+    [
+      "R-",
+      "Consistencia pérdida"
+    ],
+    [
+      "Dc",
+      "Consistencia duración"
+    ],
+    [
+      "La",
+      "Aversión a pérdida"
+    ],
+    [
+      "Pf",
+      "Performance"
+    ],
+    [
+      "Cp",
+      "Capacidad"
+    ]
+  ],
+  "score": {
+    "base": {
+      "label": "Base 2.0",
+      "color": "#6f776f",
+      "dscoreProxy": 67,
+      "attrs": {
+        "Ex": 4.8,
+        "Mc": 8.1,
+        "Rs": 2.7,
+        "Ra": 10,
+        "Os": 8.2,
+        "Cs": 7.1,
+        "R+": 6.6,
+        "R-": 2.6,
+        "Dc": 4.4,
+        "La": 8.5,
+        "Pf": 9.9,
+        "Cp": 8
+      }
+    },
+    "ref020": {
+      "label": "ref-020 (20 %)",
+      "color": "#b8791f",
+      "dscoreProxy": 69,
+      "attrs": {
+        "Ex": 5.5,
+        "Mc": 8.4,
+        "Rs": 2.5,
+        "Ra": 10,
+        "Os": 8.1,
+        "Cs": 7.1,
+        "R+": 6.2,
+        "R-": 3.8,
+        "Dc": 4.9,
+        "La": 8.4,
+        "Pf": 9.9,
+        "Cp": 8.1
+      }
+    },
+    "ugoff": {
+      "label": "Ultra sin rejilla",
+      "color": "#5b7fa6",
+      "dscoreProxy": 72,
+      "attrs": {
+        "Ex": 7.5,
+        "Mc": 7.9,
+        "Rs": 4.2,
+        "Ra": 10,
+        "Os": 8.3,
+        "Cs": 6.6,
+        "R+": 6.3,
+        "R-": 2.4,
+        "Dc": 4.6,
+        "La": 8.6,
+        "Pf": 9.9,
+        "Cp": 9.9
+      }
+    },
+    "combo": {
+      "label": "Combo 20 %",
+      "color": "#1f7a4d",
+      "dscoreProxy": 73,
+      "attrs": {
+        "Ex": 8.6,
+        "Mc": 8.4,
+        "Rs": 3.1,
+        "Ra": 10,
+        "Os": 8.2,
+        "Cs": 6.5,
+        "R+": 6.1,
+        "R-": 3.7,
+        "Dc": 5.1,
+        "La": 8.4,
+        "Pf": 9.9,
+        "Cp": 10
+      }
+    },
+    "combo18": {
+      "label": "Combo 18 %",
+      "color": "#7a5f9d",
+      "dscoreProxy": 74,
+      "attrs": {
+        "Ex": 8.5,
+        "Mc": 8.3,
+        "Rs": 3.4,
+        "Ra": 10,
+        "Os": 8.2,
+        "Cs": 6.6,
+        "R+": 6.3,
+        "R-": 3.6,
+        "Dc": 5,
+        "La": 8.4,
+        "Pf": 9.9,
+        "Cp": 10
+      }
+    }
+  },
+  "rawMetrics": {
+    "base": {
+      "ops": 103,
+      "tp": 30,
+      "sl": 73,
+      "expectancyR": 0.72,
+      "totalReturnPct": 97.6,
+      "maxDrawdownPct": 11.2,
+      "finalEquity": 19761,
+      "dailyCorr": -0.031,
+      "monthlyCorr": -0.193,
+      "var95Pct": 1.34,
+      "breachShare": 0,
+      "mddCV": 0.731,
+      "avgMfe": 2.93,
+      "avgMae": 0.62,
+      "capture": 0.707,
+      "avgWinR": 3.83,
+      "avgLossR": 0.56,
+      "holdCv": 1.66,
+      "tradedSymbols": 165,
+      "top5SymShare": 25.2,
+      "exOpsProxy": 48,
+      "pctile": 99
+    },
+    "ref020": {
+      "ops": 118,
+      "tp": 38,
+      "sl": 80,
+      "expectancyR": 0.714,
+      "totalReturnPct": 117.3,
+      "maxDrawdownPct": 9.9,
+      "finalEquity": 21731,
+      "dailyCorr": -0.034,
+      "monthlyCorr": -0.161,
+      "var95Pct": 1.41,
+      "breachShare": 0,
+      "mddCV": 0.747,
+      "avgMfe": 2.88,
+      "avgMae": 0.66,
+      "capture": 0.707,
+      "avgWinR": 3.34,
+      "avgLossR": 0.53,
+      "holdCv": 1.42,
+      "tradedSymbols": 165,
+      "top5SymShare": 24.6,
+      "exOpsProxy": 55,
+      "pctile": 99
+    },
+    "ugoff": {
+      "ops": 161,
+      "tp": 45,
+      "sl": 116,
+      "expectancyR": 0.674,
+      "totalReturnPct": 171.4,
+      "maxDrawdownPct": 10.6,
+      "finalEquity": 27137,
+      "dailyCorr": -0.043,
+      "monthlyCorr": -0.213,
+      "var95Pct": 1.44,
+      "breachShare": 0,
+      "mddCV": 0.582,
+      "avgMfe": 3.01,
+      "avgMae": 0.63,
+      "capture": 0.657,
+      "avgWinR": 3.81,
+      "avgLossR": 0.54,
+      "holdCv": 1.54,
+      "tradedSymbols": 243,
+      "top5SymShare": 21.1,
+      "exOpsProxy": 75,
+      "pctile": 99
+    },
+    "combo": {
+      "ops": 185,
+      "tp": 56,
+      "sl": 129,
+      "expectancyR": 0.636,
+      "totalReturnPct": 196.5,
+      "maxDrawdownPct": 10.4,
+      "finalEquity": 29651,
+      "dailyCorr": -0.043,
+      "monthlyCorr": -0.164,
+      "var95Pct": 2.03,
+      "breachShare": 0,
+      "mddCV": 0.691,
+      "avgMfe": 2.91,
+      "avgMae": 0.66,
+      "capture": 0.653,
+      "avgWinR": 3.32,
+      "avgLossR": 0.53,
+      "holdCv": 1.36,
+      "tradedSymbols": 243,
+      "top5SymShare": 19.8,
+      "exOpsProxy": 86,
+      "pctile": 99
+    },
+    "combo18": {
+      "ops": 183,
+      "tp": 55,
+      "sl": 128,
+      "expectancyR": 0.655,
+      "totalReturnPct": 202.3,
+      "maxDrawdownPct": 10.2,
+      "finalEquity": 30234,
+      "dailyCorr": -0.043,
+      "monthlyCorr": -0.166,
+      "var95Pct": 2.01,
+      "breachShare": 0,
+      "mddCV": 0.665,
+      "avgMfe": 2.95,
+      "avgMae": 0.65,
+      "capture": 0.657,
+      "avgWinR": 3.41,
+      "avgLossR": 0.53,
+      "holdCv": 1.39,
+      "tradedSymbols": 243,
+      "top5SymShare": 19.9,
+      "exOpsProxy": 85,
+      "pctile": 99
+    }
+  }
+}
