@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:52:31.998Z",
+  "generatedAt": "2026-12-30T14:07:07.224Z",
   "note": "Dashboard estilo terminal inspirado en Darwinex, generado desde las senales del backtest (riesgo 1 %, fees reales, 2020-03 a 2026-12). D-Score y atributos son proxies, no valores oficiales.",
   "strategies": {
     "s0": {
