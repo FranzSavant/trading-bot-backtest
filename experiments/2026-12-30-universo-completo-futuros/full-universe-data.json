@@ -1,0 +1,523 @@
+{
+  "generatedAt": "2026-12-30T17:23:54.474Z",
+  "stats": {
+    "old520": {
+      "label": "520 sobrevivientes",
+      "signals": 365,
+      "ops": 185,
+      "tp": 56,
+      "sl": 129,
+      "be": 0,
+      "sumR": 117.67,
+      "E": 0.636,
+      "retPct": 196.5,
+      "ddPct": 10.4,
+      "finalEquity": 29651,
+      "symbols": 142,
+      "symbolsPos": 52,
+      "top5": 18,
+      "top10": 30.4,
+      "drop5": 0.49,
+      "drop10": 0.375,
+      "drop20": 0.158,
+      "boot": {
+        "p05": 0.412,
+        "p50": 0.634,
+        "p95": 0.864,
+        "probLe0": 0
+      }
+    },
+    "fullCrypto": {
+      "label": "935 universo completo, solo cripto",
+      "signals": 432,
+      "ops": 220,
+      "tp": 60,
+      "sl": 160,
+      "be": 0,
+      "sumR": 113.74,
+      "E": 0.517,
+      "retPct": 181,
+      "ddPct": 10.4,
+      "finalEquity": 28097,
+      "symbols": 170,
+      "symbolsPos": 56,
+      "top5": 16.9,
+      "top10": 28.6,
+      "drop5": 0.392,
+      "drop10": 0.294,
+      "drop20": 0.11,
+      "boot": {
+        "p05": 0.313,
+        "p50": 0.512,
+        "p95": 0.723,
+        "probLe0": 0
+      }
+    },
+    "fullAll": {
+      "label": "935 universo completo (con TradFi)",
+      "signals": 452,
+      "ops": 227,
+      "tp": 61,
+      "sl": 166,
+      "be": 0,
+      "sumR": 111.21,
+      "E": 0.49,
+      "retPct": 173.8,
+      "ddPct": 12.3,
+      "finalEquity": 27381,
+      "symbols": 177,
+      "symbolsPos": 57,
+      "top5": 16.7,
+      "top10": 28.3,
+      "drop5": 0.368,
+      "drop10": 0.273,
+      "drop20": 0.094,
+      "boot": {
+        "p05": 0.289,
+        "p50": 0.487,
+        "p95": 0.688,
+        "probLe0": 0
+      }
+    },
+    "tradfi": {
+      "label": "TradFi (acciones)",
+      "signals": 20,
+      "ops": 7,
+      "tp": 1,
+      "sl": 6,
+      "be": 0,
+      "sumR": -2.53,
+      "E": -0.362,
+      "retPct": -2.5,
+      "ddPct": 2.9,
+      "finalEquity": 9746,
+      "symbols": 7,
+      "symbolsPos": 1,
+      "top5": 100,
+      "top10": 100,
+      "drop5": -1.196,
+      "drop10": null,
+      "drop20": null,
+      "boot": {
+        "p05": -0.971,
+        "p50": -0.376,
+        "p95": 0.454,
+        "probLe0": 0.7752
+      }
+    },
+    "delisted": {
+      "label": "símbolos deslistados",
+      "signals": 67,
+      "ops": 35,
+      "tp": 4,
+      "sl": 31,
+      "be": 0,
+      "sumR": -3.93,
+      "E": -0.112,
+      "retPct": -4.2,
+      "ddPct": 10.4,
+      "finalEquity": 9582,
+      "symbols": 28,
+      "symbolsPos": 4,
+      "top5": 96.8,
+      "top10": 96.8,
+      "drop5": -0.515,
+      "drop10": -0.56,
+      "drop20": -0.721,
+      "boot": {
+        "p05": -0.41,
+        "p50": -0.123,
+        "p95": 0.225,
+        "probLe0": 0.7208
+      }
+    },
+    "seg2020": {
+      "label": "2020-03 a 2022-12",
+      "signals": 67,
+      "ops": 35,
+      "tp": 5,
+      "sl": 30,
+      "be": 0,
+      "sumR": -3.61,
+      "E": -0.103,
+      "retPct": -3.8,
+      "ddPct": 7.1,
+      "finalEquity": 9623,
+      "symbols": 29,
+      "symbolsPos": 5,
+      "top5": 86.3,
+      "top10": 86.3,
+      "drop5": -0.536,
+      "drop10": -0.586,
+      "drop20": -0.768,
+      "boot": {
+        "p05": -0.403,
+        "p50": -0.114,
+        "p95": 0.229,
+        "probLe0": 0.7152
+      }
+    },
+    "seg2326": {
+      "label": "2023-01 a 2026-12",
+      "signals": 365,
+      "ops": 185,
+      "tp": 55,
+      "sl": 130,
+      "be": 0,
+      "sumR": 117.35,
+      "E": 0.634,
+      "retPct": 192,
+      "ddPct": 10.4,
+      "finalEquity": 29199,
+      "symbols": 153,
+      "symbolsPos": 51,
+      "top5": 18.4,
+      "top10": 30.9,
+      "drop5": 0.488,
+      "drop10": 0.373,
+      "drop20": 0.157,
+      "boot": {
+        "p05": 0.403,
+        "p50": 0.632,
+        "p95": 0.867,
+        "probLe0": 0
+      }
+    },
+    "seg2426": {
+      "label": "2024-01 a 2026-12",
+      "signals": 331,
+      "ops": 172,
+      "tp": 49,
+      "sl": 123,
+      "be": 0,
+      "sumR": 103.27,
+      "E": 0.6,
+      "retPct": 154.3,
+      "ddPct": 10.4,
+      "finalEquity": 25427,
+      "symbols": 144,
+      "symbolsPos": 47,
+      "top5": 19,
+      "top10": 32.2,
+      "drop5": 0.442,
+      "drop10": 0.317,
+      "drop20": 0.083,
+      "boot": {
+        "p05": 0.367,
+        "p50": 0.598,
+        "p95": 0.853,
+        "probLe0": 0
+      }
+    },
+    "seg2526": {
+      "label": "2025-01 a 2026-12",
+      "signals": 263,
+      "ops": 137,
+      "tp": 40,
+      "sl": 97,
+      "be": 0,
+      "sumR": 93.67,
+      "E": 0.684,
+      "retPct": 132.3,
+      "ddPct": 10.4,
+      "finalEquity": 23228,
+      "symbols": 123,
+      "symbolsPos": 40,
+      "top5": 18.4,
+      "top10": 33.2,
+      "drop5": 0.501,
+      "drop10": 0.349,
+      "drop20": 0.064,
+      "boot": {
+        "p05": 0.404,
+        "p50": 0.682,
+        "p95": 0.961,
+        "probLe0": 0
+      }
+    }
+  },
+  "byYear": {
+    "2020": {
+      "old": {
+        "ops": 5,
+        "E": -0.105,
+        "retPct": -0.5,
+        "ddPct": 1.6
+      },
+      "full": {
+        "ops": 5,
+        "E": -0.105,
+        "retPct": -0.5,
+        "ddPct": 1.6
+      },
+      "avgActive": 39,
+      "maxActive": 80,
+      "opsPer100": 12.82
+    },
+    "2021": {
+      "old": {
+        "ops": 7,
+        "E": 0.09,
+        "retPct": 0.5,
+        "ddPct": 2.2
+      },
+      "full": {
+        "ops": 10,
+        "E": 0.266,
+        "retPct": 2.6,
+        "ddPct": 2.6
+      },
+      "avgActive": 114,
+      "maxActive": 134,
+      "opsPer100": 8.77
+    },
+    "2022": {
+      "old": {
+        "ops": 12,
+        "E": -0.075,
+        "retPct": -1,
+        "ddPct": 3.7
+      },
+      "full": {
+        "ops": 20,
+        "E": -0.287,
+        "retPct": -5.7,
+        "ddPct": 7.1
+      },
+      "avgActive": 144,
+      "maxActive": 153,
+      "opsPer100": 13.89
+    },
+    "2023": {
+      "old": {
+        "ops": 11,
+        "E": 1.345,
+        "retPct": 15.7,
+        "ddPct": 1.5
+      },
+      "full": {
+        "ops": 13,
+        "E": 1.083,
+        "retPct": 14.8,
+        "ddPct": 1.5
+      },
+      "avgActive": 197,
+      "maxActive": 251,
+      "opsPer100": 6.6
+    },
+    "2024": {
+      "old": {
+        "ops": 26,
+        "E": 0.457,
+        "retPct": 12.1,
+        "ddPct": 3.5
+      },
+      "full": {
+        "ops": 35,
+        "E": 0.274,
+        "retPct": 9.5,
+        "ddPct": 8
+      },
+      "avgActive": 293,
+      "maxActive": 369,
+      "opsPer100": 11.95
+    },
+    "2025": {
+      "old": {
+        "ops": 51,
+        "E": 1.026,
+        "retPct": 60.3,
+        "ddPct": 6.2
+      },
+      "full": {
+        "ops": 64,
+        "E": 0.847,
+        "retPct": 61.2,
+        "ddPct": 7.3
+      },
+      "avgActive": 487,
+      "maxActive": 607,
+      "opsPer100": 13.14
+    },
+    "2026": {
+      "old": {
+        "ops": 73,
+        "E": 0.54,
+        "retPct": 44.1,
+        "ddPct": 10.4
+      },
+      "full": {
+        "ops": 73,
+        "E": 0.54,
+        "retPct": 44.1,
+        "ddPct": 10.4
+      },
+      "avgActive": 644,
+      "maxActive": 658,
+      "opsPer100": 11.34
+    }
+  },
+  "buckets": [
+    {
+      "activeRange": "0-100",
+      "signals": 14,
+      "ops": 7,
+      "tp": 1,
+      "sl": 6,
+      "E": -0.161,
+      "sumR": -1.13,
+      "retPct": -1.1,
+      "ddPct": 2.1,
+      "boot": {
+        "p05": -0.53,
+        "p50": -0.164,
+        "p95": 0.344,
+        "probLe0": 0.7778
+      }
+    },
+    {
+      "activeRange": "100-150",
+      "signals": 45,
+      "ops": 22,
+      "tp": 3,
+      "sl": 19,
+      "E": -0.067,
+      "sumR": -1.48,
+      "retPct": -1.7,
+      "ddPct": 5.4,
+      "boot": {
+        "p05": -0.508,
+        "p50": -0.084,
+        "p95": 0.458,
+        "probLe0": 0.6114
+      }
+    },
+    {
+      "activeRange": "150-200",
+      "signals": 21,
+      "ops": 9,
+      "tp": 2,
+      "sl": 7,
+      "E": 0.066,
+      "sumR": 0.6,
+      "retPct": 0.6,
+      "ddPct": 2,
+      "boot": {
+        "p05": -0.428,
+        "p50": 0.057,
+        "p95": 0.648,
+        "probLe0": 0.4726
+      }
+    },
+    {
+      "activeRange": "200-250",
+      "signals": 21,
+      "ops": 10,
+      "tp": 5,
+      "sl": 5,
+      "E": 1.248,
+      "sumR": 12.48,
+      "retPct": 13,
+      "ddPct": 1.5,
+      "boot": {
+        "p05": 0.323,
+        "p50": 1.246,
+        "p95": 2.193,
+        "probLe0": 0.0116
+      }
+    },
+    {
+      "activeRange": "250-300",
+      "signals": 43,
+      "ops": 23,
+      "tp": 5,
+      "sl": 18,
+      "E": 0.134,
+      "sumR": 3.09,
+      "retPct": 2.7,
+      "ddPct": 8,
+      "boot": {
+        "p05": -0.407,
+        "p50": 0.103,
+        "p95": 0.794,
+        "probLe0": 0.3806
+      }
+    },
+    {
+      "activeRange": "300-400",
+      "signals": 48,
+      "ops": 24,
+      "tp": 11,
+      "sl": 13,
+      "E": 1.331,
+      "sumR": 31.95,
+      "retPct": 34.5,
+      "ddPct": 2.9,
+      "boot": {
+        "p05": 0.614,
+        "p50": 1.322,
+        "p95": 2.075,
+        "probLe0": 0.0004
+      }
+    },
+    {
+      "activeRange": "400-500",
+      "signals": 26,
+      "ops": 14,
+      "tp": 3,
+      "sl": 11,
+      "E": 0.371,
+      "sumR": 5.2,
+      "retPct": 5,
+      "ddPct": 3,
+      "boot": {
+        "p05": -0.338,
+        "p50": 0.362,
+        "p95": 1.16,
+        "probLe0": 0.2136
+      }
+    },
+    {
+      "activeRange": "500-650",
+      "signals": 137,
+      "ops": 70,
+      "tp": 16,
+      "sl": 54,
+      "E": 0.364,
+      "sumR": 25.48,
+      "retPct": 23.4,
+      "ddPct": 10.4,
+      "boot": {
+        "p05": 0.032,
+        "p50": 0.357,
+        "p95": 0.7,
+        "probLe0": 0.0326
+      }
+    },
+    {
+      "activeRange": "650-800",
+      "signals": 77,
+      "ops": 41,
+      "tp": 14,
+      "sl": 27,
+      "E": 0.916,
+      "sumR": 37.55,
+      "retPct": 42,
+      "ddPct": 5,
+      "boot": {
+        "p05": 0.395,
+        "p50": 0.915,
+        "p95": 1.437,
+        "probLe0": 0.0012
+      }
+    }
+  ],
+  "power": {
+    "sdR": 1.84,
+    "nFor_0.3R": 296,
+    "nFor_0.5R": 107,
+    "nFor_0.6R": 74
+  },
+  "delistedSymbols": 47,
+  "delistedSignals": 67
+}
