@@ -66,7 +66,17 @@
   </header>
   <div style="background:#3a1e18;color:#f2ead9;padding:14px 18px;margin:0 0 22px;font-size:14px;border-left:4px solid #e0715d"><strong>Aviso de lectura (walk-forward 2026-12-28):</strong> los resultados de las páginas anteriores son <strong>en muestra / sin validación fuera de muestra</strong>. El walk-forward con reglas congeladas muestra que el edge de M5 es frágil y dependiente de régimen (2023-2026, cargado a 2025); ver <a href="experiments/2026-12-28-walk-forward-reglas-congeladas/index.html" style="color:#f2ead9;text-decoration:underline">Walk-forward: veredicto</a>.</div>
   <section class="cards">
-    <a class="card lhs" href="experiments/2027-01-01-entrada-50-habitacion/index.html">
+    <a class="card validation" href="experiments/2027-01-01-sesgo-macro-micro-grifos/index.html">
+      <div class="card-top">
+        <div class="date">2027-01-01</div>
+        <div class="badges"><span class="tag">Macro</span><span class="tag">Micro</span><span class="tag">Grifos</span><span class="tag">Breakout</span><span class="tag">Base 3.0</span><span class="tag">Universo completo</span><span class="tag hot">Vigente</span></div>
+      </div>
+      <h2>Sesgo macro+micro probado con tres grifos de caudal: abren operaciones pero no rescatan la variante</h2>
+      <p class="desc">Sobre la variante Base 3.0 con macro y micro low/high se probaron breakoutPct 0,40 (204 señales, 105 ops, E 0,278, ret +31,0 %, DD 8,9 %), breakoutPct 0,50 (244, 132, E 0,230, ret +32,5 %, DD 10,1 %) y deathThresholdPct 0,50 (213, 107, E 0,330, ret +39,3 %, DD 7,2 %). Base 3.0 sigue muy arriba: 432 señales, 220 ops, E 0,517, ret +181,0 %, DD 10,4 %. Los grifos suman caudal pero el sesgo macro+micro pierde por calidad; no se adopta.</p>
+      <div class="metrics"><div class="m"><div class="ml">Base 3.0</div><div class="mv">432 señales · 220 ops · E +0,517 · ret +181,0 % · DD 10,4 %</div></div><div class="m"><div class="ml">Sesgo macro+micro</div><div class="mv">179 señales · 89 ops · E +0,312 · ret +29,6 % · DD 7,2 %</div></div><div class="m"><div class="ml">Breakout 0,40 / 0,50</div><div class="mv">105 / 132 ops · E +0,278 / +0,230 · ret +31,0 % / +32,5 %</div></div><div class="m"><div class="ml">Vida 0,50</div><div class="mv">107 ops · E +0,330 · ret +39,3 % · DD 7,2 %</div></div><div class="m"><div class="ml">Veredicto</div><div class="mv">abren caudal, no rescatan la variante · no se adopta</div></div></div>
+      <div class="open">Abrir experimento <span>→</span></div>
+    </a>
+<a class="card lhs" href="experiments/2027-01-01-entrada-50-habitacion/index.html">
       <div class="card-top">
         <div class="date">2027-01-01</div>
         <div class="badges"><span class="tag">Entrada</span><span class="tag">Habitación</span><span class="tag">Base 3.0</span><span class="tag">Universo completo</span><span class="tag">En muestra</span><span class="tag hot">Vigente</span></div>
@@ -748,7 +758,7 @@
     </a>
   </section>
   <footer>
-    <span>Generado 2027-01-01T20:18:10.221Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
+    <span>Generado 2027-01-01T20:48:41.221Z UTC · el experimento vigente es “12 meses sin Seguir · con comisiones reales”; el LHS es exploratorio.</span>
     <span>Datos crudos descargables dentro de cada experimento.</span>
   </footer>
 </main>
