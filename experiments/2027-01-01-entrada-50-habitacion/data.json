@@ -1,0 +1,25 @@
+{
+  "base": {
+    "signals": 432,
+    "filled": 220,
+    "E": 0.517,
+    "retPct": 181,
+    "ddPct": 10.4
+  },
+  "variant": {
+    "signals": 432,
+    "filled": 165,
+    "E": 0.339,
+    "retPct": 54.1,
+    "ddPct": 21.6
+  },
+  "byYear": [
+    "<tr><td>2020</td><td class=\"r\">10</td><td class=\"r\">5</td><td class=\"r\">1/4</td><td class=\"r\">-0.105</td><td class=\"r\">-0.5%</td><td class=\"r\">10</td><td class=\"r\">5</td><td class=\"r\">1/4</td><td class=\"r\">0.184</td><td class=\"r\">0.9%</td></tr>",
+    "<tr><td>2021</td><td class=\"r\">24</td><td class=\"r\">10</td><td class=\"r\">2/8</td><td class=\"r\">0.266</td><td class=\"r\">2.6%</td><td class=\"r\">24</td><td class=\"r\">7</td><td class=\"r\">0/7</td><td class=\"r\">-0.908</td><td class=\"r\">-6.2%</td></tr>",
+    "<tr><td>2022</td><td class=\"r\">33</td><td class=\"r\">20</td><td class=\"r\">2/18</td><td class=\"r\">-0.287</td><td class=\"r\">-5.7%</td><td class=\"r\">33</td><td class=\"r\">16</td><td class=\"r\">1/15</td><td class=\"r\">-0.399</td><td class=\"r\">-6.3%</td></tr>",
+    "<tr><td>2023</td><td class=\"r\">34</td><td class=\"r\">13</td><td class=\"r\">6/7</td><td class=\"r\">1.083</td><td class=\"r\">14.8%</td><td class=\"r\">34</td><td class=\"r\">10</td><td class=\"r\">3/7</td><td class=\"r\">1.067</td><td class=\"r\">10.9%</td></tr>",
+    "<tr><td>2024</td><td class=\"r\">68</td><td class=\"r\">35</td><td class=\"r\">9/26</td><td class=\"r\">0.274</td><td class=\"r\">9.5%</td><td class=\"r\">68</td><td class=\"r\">26</td><td class=\"r\">3/23</td><td class=\"r\">-0.12</td><td class=\"r\">-3.4%</td></tr>",
+    "<tr><td>2025</td><td class=\"r\">122</td><td class=\"r\">64</td><td class=\"r\">21/43</td><td class=\"r\">0.847</td><td class=\"r\">61.2%</td><td class=\"r\">122</td><td class=\"r\">48</td><td class=\"r\">12/36</td><td class=\"r\">0.962</td><td class=\"r\">46.5%</td></tr>",
+    "<tr><td>2026</td><td class=\"r\">141</td><td class=\"r\">73</td><td class=\"r\">19/54</td><td class=\"r\">0.54</td><td class=\"r\">44.1%</td><td class=\"r\">141</td><td class=\"r\">53</td><td class=\"r\">7/46</td><td class=\"r\">0.264</td><td class=\"r\">10.7%</td></tr>"
+  ]
+}
