@@ -1,0 +1,86 @@
+{
+  "full": [
+    {
+      "label": "Base 3.0 (macro y micro fijas)",
+      "signals": 432,
+      "filled": 220,
+      "tp": 60,
+      "sl": 160,
+      "E": 0.5169916885214482,
+      "ret": 180.97100404911143,
+      "dd": 10.411521247547844
+    },
+    {
+      "label": "Base 3.0 + micros optimizadas por símbolo",
+      "signals": 1290,
+      "filled": 741,
+      "tp": 108,
+      "sl": 633,
+      "E": -0.08332425670559848,
+      "ret": -49.651184260311354,
+      "dd": 60.73054830674732
+    },
+    {
+      "label": "Solo macro + micro fija (Base 3.0)",
+      "signals": 1133,
+      "filled": 556,
+      "tp": 110,
+      "sl": 446,
+      "E": 0.14144768182945613,
+      "ret": 90.09295093510406,
+      "dd": 25.33574027478929
+    },
+    {
+      "label": "Solo macro + micros optimizadas (sin súper ni ultra)",
+      "signals": 4284,
+      "filled": 2494,
+      "tp": 426,
+      "sl": 2068,
+      "E": -0.025942468590930346,
+      "ret": -61.77153773024451,
+      "dd": 73.17419365152534
+    }
+  ],
+  "subset": [
+    {
+      "label": "Base 3.0 (macro y micro fijas) (520 símbolos con micro optimizada)",
+      "signals": 365,
+      "filled": 185,
+      "tp": 56,
+      "sl": 129,
+      "E": 0.636067788682421,
+      "ret": 196.5113781443762,
+      "dd": 10.411521247547773
+    },
+    {
+      "label": "Base 3.0 + micros optimizadas por símbolo (520 símbolos con micro optimizada)",
+      "signals": 1223,
+      "filled": 706,
+      "tp": 104,
+      "sl": 602,
+      "E": -0.08188230139846907,
+      "ret": -47.41141818369872,
+      "dd": 59.10337584726293
+    },
+    {
+      "label": "Solo macro + micro fija (Base 3.0) (520 símbolos con micro optimizada)",
+      "signals": 911,
+      "filled": 458,
+      "tp": 99,
+      "sl": 359,
+      "E": 0.21380180029051538,
+      "ret": 133.3511229413939,
+      "dd": 19.619460540163917
+    },
+    {
+      "label": "Solo macro + micros optimizadas (sin súper ni ultra) (520 símbolos con micro optimizada)",
+      "signals": 4062,
+      "filled": 2396,
+      "tp": 415,
+      "sl": 1981,
+      "E": -0.018958348593448183,
+      "ret": -53.179803065778216,
+      "dd": 65.8722845482486
+    }
+  ]
+}
