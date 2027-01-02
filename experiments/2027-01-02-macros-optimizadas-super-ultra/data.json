@@ -1,0 +1,46 @@
+{
+  "full": [
+    {
+      "label": "Base 3.0 (macro fija 400/10,63/233)",
+      "signals": 432,
+      "filled": 220,
+      "tp": 60,
+      "sl": 160,
+      "E": 0.5169916885214482,
+      "ret": 180.97100404911143,
+      "dd": 10.411521247547844
+    },
+    {
+      "label": "Macros optimizadas por símbolo + súper/ultra derivadas",
+      "signals": 394,
+      "filled": 208,
+      "tp": 46,
+      "sl": 162,
+      "E": 0.25541876100939154,
+      "ret": 62.10067259401516,
+      "dd": 10.440658672937277
+    }
+  ],
+  "subset": [
+    {
+      "label": "Base 3.0 en los 198 símbolos optimizados",
+      "signals": 150,
+      "filled": 65,
+      "tp": 22,
+      "sl": 43,
+      "E": 0.9360244209341543,
+      "ret": 76.96438687897574,
+      "dd": 5.428071715619422
+    },
+    {
+      "label": "Macros optimizadas + súper/ultra derivadas (198 símbolos)",
+      "signals": 112,
+      "filled": 53,
+      "tp": 8,
+      "sl": 45,
+      "E": 0.004349399546318432,
+      "ret": -0.30433367887259005,
+      "dd": 8.954557988971402
+    }
+  ]
+}
