@@ -1,0 +1,66 @@
+{
+  "full": [
+    {
+      "label": "Base 3.0",
+      "signals": 432,
+      "filled": 220,
+      "tp": 60,
+      "sl": 160,
+      "E": 0.5169916885214482,
+      "ret": 180.97100404911143,
+      "dd": 10.411521247547844
+    },
+    {
+      "label": "Macros optimizadas por símbolo (todo proporcional)",
+      "signals": 746,
+      "filled": 366,
+      "tp": 64,
+      "sl": 302,
+      "E": -0.024382424632335153,
+      "ret": -14.583545072029702,
+      "dd": 35.05279393823415
+    },
+    {
+      "label": "Macros del optimizador estructural (todo proporcional)",
+      "signals": 277,
+      "filled": 133,
+      "tp": 28,
+      "sl": 105,
+      "E": -0.0016369562741779733,
+      "ret": -3.789991754198327,
+      "dd": 25.676889060061875
+    }
+  ],
+  "subset": [
+    {
+      "label": "Base 3.0 (198 símbolos)",
+      "signals": 150,
+      "filled": 65,
+      "tp": 22,
+      "sl": 43,
+      "E": 0.9360244209341543,
+      "ret": 76.9617082890635,
+      "dd": 5.428071715619448
+    },
+    {
+      "label": "Macros optimizadas por símbolo (todo proporcional) (198 símbolos)",
+      "signals": 472,
+      "filled": 236,
+      "tp": 36,
+      "sl": 200,
+      "E": -0.05024459518254098,
+      "ret": -13.466427888448907,
+      "dd": 18.55829245817762
+    },
+    {
+      "label": "Macros del optimizador estructural (todo proporcional) (198 símbolos)",
+      "signals": 3,
+      "filled": 3,
+      "tp": 0,
+      "sl": 3,
+      "E": -1.0504907440368856,
+      "ret": -3.1211700856909554,
+      "dd": 3.1211700856909554
+    }
+  ]
+}
